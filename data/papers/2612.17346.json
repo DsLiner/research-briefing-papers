@@ -1,0 +1,22 @@
+{
+  "id": "2612.17346",
+  "title": "Code as Pixels: Language Model Programs for Better Image Diffusion",
+  "category": "agents",
+  "url": "https://arxiv.org/abs/2612.17346",
+  "source": "Hugging Face Trending",
+  "originalDate": "2026-12-10",
+  "publishedAt": "2026-12-12",
+  "summary": "연구 질문은 frozen diffusion 모델을 재학습하지 않고도 글자·개수·공간 배치 같은 정밀 제어와 사실적 렌더링을 함께 얻을 수 있는가이다. Code as Pixels는 중간 denoising 단계의 one-step clean estimate를 coding agent가 Python으로 직접 수정하고 mask를 만든 뒤, 수정 영역만 re-noise하여 frozen flow가 국소 denoising을 재개한다. 저자 보고로 단일 text-to-image에서 7개 중 6개 벤치마크의 open-source 최고를 기록했고, MiniMax-H3-Image에 test-time scaling을 적용한 설정은 GEditBench v2 Elo 1134.1로 Nano-Banana-3의 1133.6을 소폭 넘었다. 외부 VLM agent의 다회 호출은 지연을 늘리고, 복잡한 장면의 visual grounding 및 현재의 2D 정지영상 범위가 한계다.",
+  "steps": [
+    "frozen diffusion의 중간 step에서 clean latent 추정치를 pixel canvas로 decode한다.",
+    "coding agent가 Python으로 필요한 객체·글자·배치를 수정하고 변경 영역 mask를 계산한다.",
+    "mask 안만 re-noise해 frozen flow denoising을 재개하고, 바깥 pixel은 유지해 multi-turn drift를 줄인다."
+  ],
+  "guide": {
+    "question": "AI 그림에서 글자와 개수를 정확히 맞추려면?",
+    "answer": "그림이 완성되기 전에 AI가 코드를 짜서 글자나 물체 배치를 고칩니다. 고친 부분만 다시 자연스럽게 다듬어 기존 그림 생성 모델을 추가로 훈련할 필요가 없습니다.",
+    "example": "생일 카드에 초가 네 개만 그려졌다면 다섯 번째 초의 위치를 코드로 지정하고, 그 주변의 불빛과 그림자를 다시 그립니다.",
+    "finding": "문장으로 이미지를 한 번 생성하는 평가에서 Code as Pixels는 7개 시험 중 6개에서 연구진이 비교한 공개 모델 가운데 최고 성적을 냈습니다.",
+    "limit": "복잡한 그림에서는 고칠 대상을 잘못 짚을 수 있고, 점검과 수정을 반복할수록 시간이 더 걸립니다."
+  }
+}

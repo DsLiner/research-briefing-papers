@@ -1,30 +1,2540 @@
 [
   {
+    "id": "2612.41443",
+    "title": "PixRenderer: VAE-Free Streaming Generative Reference Rendering",
+    "category": "runtime",
+    "url": "https://arxiv.org/abs/2612.41443",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-12-24",
+    "publishedAt": "2026-12-26"
+  },
+  {
     "id": "2612.41291",
     "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
     "category": "agents",
     "url": "https://arxiv.org/abs/2612.41291",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-12-24",
     "publishedAt": "2026-12-26"
+  },
+  {
+    "id": "2612.39625",
+    "title": "Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence",
+    "category": "agents",
+    "url": "https://arxiv.org/abs/2612.39625",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-12-23",
+    "publishedAt": "2026-12-25"
+  },
+  {
+    "id": "2612.39353",
+    "title": "Multivac-RSI: Enabling General Recursive Self-Improvement with a Unified Loop and Gate",
+    "category": "evolution",
+    "url": "https://arxiv.org/abs/2612.39353",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-12-23",
+    "publishedAt": "2026-12-26"
+  },
+  {
+    "id": "2612.38977",
+    "title": "CalibFlow: Self-Calibrated Spectral Flow for Training-Free Model Merging",
+    "category": "other",
+    "url": "https://arxiv.org/abs/2612.38977",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-12-23",
+    "publishedAt": "2026-12-26"
+  },
+  {
+    "id": "2612.37744",
+    "title": "Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE",
+    "category": "runtime",
+    "url": "https://arxiv.org/abs/2612.37744",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-12-22",
+    "publishedAt": "2026-12-24"
+  },
+  {
+    "id": "2612.37522",
+    "title": "Whole-Body Coordination in Mobile Manipulation: When, How, and to What End?",
+    "category": "other",
+    "url": "https://arxiv.org/abs/2612.37522",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-12-22",
+    "publishedAt": "2026-12-25"
+  },
+  {
+    "id": "2612.37438",
+    "title": "Roll-JEPA: Compressing the World Without Losing Control",
+    "category": "other",
+    "url": "https://arxiv.org/abs/2612.37438",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-12-23",
+    "publishedAt": "2026-12-25"
+  },
+  {
+    "id": "2612.37079",
+    "title": "Parallelizing Flows for One-Pass Action Generation",
+    "category": "runtime",
+    "url": "https://arxiv.org/abs/2612.37079",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-12-22",
+    "publishedAt": "2026-12-26"
+  },
+  {
+    "id": "2612.36899",
+    "title": "WorkX: A Privacy-first and Cost-efficient AI Assistant",
+    "category": "runtime",
+    "url": "https://arxiv.org/abs/2612.36899",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-12-22",
+    "publishedAt": "2026-12-24"
+  },
+  {
+    "id": "2612.35593",
+    "title": "MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction",
+    "category": "agents",
+    "url": "https://arxiv.org/abs/2612.35593",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-12-21",
+    "publishedAt": "2026-12-24"
+  },
+  {
+    "id": "2612.35478",
+    "title": "DMap: Efficient Dense Matching and Bundle Adjustment for Accurate 3D Reconstruction",
+    "category": "runtime",
+    "url": "https://arxiv.org/abs/2612.35478",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-12-21",
+    "publishedAt": "2026-12-25"
+  },
+  {
+    "id": "2612.35410",
+    "title": "BeyondDRC: Stress-Testing LLM Agents Against Human Experts in Analog IC Layout",
+    "category": "benchmark",
+    "url": "https://arxiv.org/abs/2612.35410",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-12-21",
+    "publishedAt": "2026-12-24"
+  },
+  {
+    "id": "2612.35234",
+    "title": "Keep Moving, Robot",
+    "category": "runtime",
+    "url": "https://arxiv.org/abs/2612.35234",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-12-21",
+    "publishedAt": "2026-12-23"
+  },
+  {
+    "id": "2612.35146",
+    "title": "Datum: A Simple yet Surprisingly Strong Baseline for Native Robot-Use Agents",
+    "category": "agents",
+    "url": "https://arxiv.org/abs/2612.35146",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-12-21",
+    "publishedAt": "2026-12-23"
+  },
+  {
+    "id": "2612.35038",
+    "title": "Measuring progress in embodied AI for autonomous scientific experimentation",
+    "category": "benchmark",
+    "url": "https://arxiv.org/abs/2612.35038",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-12-21",
+    "publishedAt": "2026-12-24"
+  },
+  {
+    "id": "2612.34550",
+    "title": "Ichnia: From General to Medical Deep Research",
+    "category": "agents",
+    "url": "https://arxiv.org/abs/2612.34550",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-12-21",
+    "publishedAt": "2026-12-23"
+  },
+  {
+    "id": "2612.31967",
+    "title": "Organizational AGI: From Autonomous Agents to Self-Evolving Organizations",
+    "category": "agents",
+    "url": "https://arxiv.org/abs/2612.31967",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-12-24",
+    "publishedAt": "2026-12-26"
+  },
+  {
+    "id": "2612.31363",
+    "title": "Delta3R: Delta Memory for Streaming 3D Reconstruction",
+    "category": "runtime",
+    "url": "https://arxiv.org/abs/2612.31363",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-12-18",
+    "publishedAt": "2026-12-23"
+  },
+  {
+    "id": "2612.29558",
+    "title": "ActionMeshV2: Self-Supervised 3D Shape Factorization for Long 4D Generation",
+    "category": "other",
+    "url": "https://arxiv.org/abs/2612.29558",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-12-17",
+    "publishedAt": "2026-12-22"
+  },
+  {
+    "id": "2612.29408",
+    "title": "AutoCV-Bench: Can Frontier Models Autonomously Solve Computer Vision Problems?",
+    "category": "benchmark",
+    "url": "https://arxiv.org/abs/2612.29408",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-12-18",
+    "publishedAt": "2026-12-19"
+  },
+  {
+    "id": "2612.29160",
+    "title": "ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices",
+    "category": "runtime",
+    "url": "https://arxiv.org/abs/2612.29160",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-12-18",
+    "publishedAt": "2026-12-19"
+  },
+  {
+    "id": "2612.29132",
+    "title": "Recurva: Explicit Recursive Self-Improvement via Nested Loops",
+    "category": "evolution",
+    "url": "https://arxiv.org/abs/2612.29132",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-12-18",
+    "publishedAt": "2026-12-19"
+  },
+  {
+    "id": "2612.29130",
+    "title": "StereoGraft: Training-Free Text-To-Stereo Video Generation Via Stereo Branching",
+    "category": "other",
+    "url": "https://arxiv.org/abs/2612.29130",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-12-18",
+    "publishedAt": "2026-12-19"
+  },
+  {
+    "id": "2612.29072",
+    "title": "PEAR-Go: Learning to Use Robots Efficiently",
+    "category": "rl",
+    "url": "https://arxiv.org/abs/2612.29072",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-12-18",
+    "publishedAt": "2026-12-19"
+  },
+  {
+    "id": "2612.28290",
+    "title": "Training at the Capability Frontier: Self-Improving Search Agents via Policy-Guided Task Synthesis",
+    "category": "agents",
+    "url": "https://arxiv.org/abs/2612.28290",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-12-17",
+    "publishedAt": "2026-12-23"
+  },
+  {
+    "id": "2612.27404",
+    "title": "COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks",
+    "category": "benchmark",
+    "url": "https://arxiv.org/abs/2612.27404",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-12-17",
+    "publishedAt": "2026-12-19"
+  },
+  {
+    "id": "2612.27220",
+    "title": "DeFormer: Latent-Based Music Source Separation Beyond Four Stems",
+    "category": "other",
+    "url": "https://arxiv.org/abs/2612.27220",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-12-16",
+    "publishedAt": "2026-12-19"
+  },
+  {
+    "id": "2612.26709",
+    "title": "AuraWorld: An Agent Harness for Self-Evolving Code to World",
+    "category": "evolution",
+    "url": "https://arxiv.org/abs/2612.26709",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-12-16",
+    "publishedAt": "2026-12-18"
+  },
+  {
+    "id": "2612.26075",
+    "title": "Harmonizing Past and Present: Streaming Video Understanding via Complementary On-Policy Self-Distillation",
+    "category": "other",
+    "url": "https://arxiv.org/abs/2612.26075",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-12-16",
+    "publishedAt": "2026-12-18"
+  },
+  {
+    "id": "2612.24780",
+    "title": "Unlimited SVG Works: Trace On - Projection of Visual Worlds into SVG-Anything",
+    "category": "rl",
+    "url": "https://arxiv.org/abs/2612.24780",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-12-15",
+    "publishedAt": "2026-12-17"
+  },
+  {
+    "id": "2612.22951",
+    "title": "Just-in-Time Worlds: An Agentic World Model That Grows Where You Go",
+    "category": "agents",
+    "url": "https://arxiv.org/abs/2612.22951",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-12-14",
+    "publishedAt": "2026-12-17"
+  },
+  {
+    "id": "2612.22573",
+    "title": "360°-JEPA: Latent Prediction Is All You Need",
+    "category": "other",
+    "url": "https://arxiv.org/abs/2612.22573",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-12-14",
+    "publishedAt": "2026-12-20"
+  },
+  {
+    "id": "2612.22396",
+    "title": "HiDream Video: Advancing Physical and Causal Intelligence from Native Generation to Agentic, Programmable, and Interactive Worlds",
+    "category": "agents",
+    "url": "https://arxiv.org/abs/2612.22396",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-12-14",
+    "publishedAt": "2026-12-17"
+  },
+  {
+    "id": "2612.20556",
+    "title": "vHarness: Formally Verifying AI Agent Harnesses via a Microkernel Architecture",
+    "category": "agents",
+    "url": "https://arxiv.org/abs/2612.20556",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-12-13",
+    "publishedAt": "2026-12-22"
+  },
+  {
+    "id": "2612.20156",
+    "title": "Irodori-TTS v5 Technical Report",
+    "category": "other",
+    "url": "https://arxiv.org/abs/2612.20156",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-12-12",
+    "publishedAt": "2026-12-17"
+  },
+  {
+    "id": "2612.19038",
+    "title": "ArcheOne-3D: Grounding Any 3D Object in the Wild",
+    "category": "other",
+    "url": "https://arxiv.org/abs/2612.19038",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-12-11",
+    "publishedAt": "2026-12-16"
+  },
+  {
+    "id": "2612.18685",
+    "title": "Mosaic4D: Ray-Anchored 4D Mesh Generation",
+    "category": "other",
+    "url": "https://arxiv.org/abs/2612.18685",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-12-11",
+    "publishedAt": "2026-12-16"
+  },
+  {
+    "id": "2612.17346",
+    "title": "Code as Pixels: Language Model Programs for Better Image Diffusion",
+    "category": "agents",
+    "url": "https://arxiv.org/abs/2612.17346",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-12-10",
+    "publishedAt": "2026-12-12"
+  },
+  {
+    "id": "2612.17181",
+    "title": "3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications",
+    "category": "benchmark",
+    "url": "https://arxiv.org/abs/2612.17181",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-12-10",
+    "publishedAt": "2026-12-12"
+  },
+  {
+    "id": "2612.16984",
+    "title": "Can Coding Agents Build Search Engines?",
+    "category": "benchmark",
+    "url": "https://arxiv.org/abs/2612.16984",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-12-10",
+    "publishedAt": "2026-12-13"
+  },
+  {
+    "id": "2612.16424",
+    "title": "Casual Exo2Ego: From Third-Person Recordings to First-Person Videos",
+    "category": "other",
+    "url": "https://arxiv.org/abs/2612.16424",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-12-10",
+    "publishedAt": "2026-12-12"
+  },
+  {
+    "id": "2612.15631",
+    "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
+    "category": "other",
+    "url": "https://arxiv.org/abs/2612.15631",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-12-09",
+    "publishedAt": "2026-12-12"
+  },
+  {
+    "id": "2612.15097",
+    "title": "WeMM-Embedding-Omni: Pushing the Embedding Frontier Across Modalities, Tasks, and Scales",
+    "category": "rag",
+    "url": "https://arxiv.org/abs/2612.15097",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-12-09",
+    "publishedAt": "2026-12-11"
+  },
+  {
+    "id": "2612.14607",
+    "title": "SpatialRT: Over 200x Acceleration for Photorealistic Embodied Simulation",
+    "category": "runtime",
+    "url": "https://arxiv.org/abs/2612.14607",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-12-09",
+    "publishedAt": "2026-12-13"
+  },
+  {
+    "id": "2612.14021",
+    "title": "RobotDLSS: Sim-to-Real Rendering from Reference Images",
+    "category": "other",
+    "url": "https://arxiv.org/abs/2612.14021",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-12-09",
+    "publishedAt": "2026-12-11"
+  },
+  {
+    "id": "2612.13700",
+    "title": "WearAct: Streaming, High-Quality and Interactive Video Virtual Try-On",
+    "category": "rl",
+    "url": "https://arxiv.org/abs/2612.13700",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-12-08",
+    "publishedAt": "2026-12-10"
+  },
+  {
+    "id": "2612.13684",
+    "title": "AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent",
+    "category": "agents",
+    "url": "https://arxiv.org/abs/2612.13684",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-12-08",
+    "publishedAt": "2026-12-10"
+  },
+  {
+    "id": "2612.13532",
+    "title": "Touch in the Loop: Hierarchical Visuo-Tactile World Action Models for Contact-Rich Manipulation",
+    "category": "other",
+    "url": "https://arxiv.org/abs/2612.13532",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-12-08",
+    "publishedAt": "2026-12-18"
+  },
+  {
+    "id": "2612.13082",
+    "title": "OpticsLab: Can LLM Agents Run Laboratory Experiments?",
+    "category": "benchmark",
+    "url": "https://arxiv.org/abs/2612.13082",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-12-09",
+    "publishedAt": "2026-12-11"
+  },
+  {
+    "id": "2612.12838",
+    "title": "RSI-Exam 1.0: Benchmarking Recursive Self-Improvement through Executable Research",
+    "category": "benchmark",
+    "url": "https://arxiv.org/abs/2612.12838",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-12-08",
+    "publishedAt": "2026-12-10"
+  },
+  {
+    "id": "2612.12697",
+    "title": "Loxi-Edit: Real-Time Reference-Guided Character Replacement for Live Video Streams",
+    "category": "runtime",
+    "url": "https://arxiv.org/abs/2612.12697",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-12-09",
+    "publishedAt": "2026-12-15"
+  },
+  {
+    "id": "2612.12517",
+    "title": "Speak Early, Commit Late: An Anchor-Producer Architecture for Thinking While Speaking in a Full-Duplex Voice Model",
+    "category": "agents",
+    "url": "https://arxiv.org/abs/2612.12517",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-12-08",
+    "publishedAt": "2026-12-11"
+  },
+  {
+    "id": "2612.11715",
+    "title": "LoopViM: Looped Visual Memory Transformer",
+    "category": "runtime",
+    "url": "https://arxiv.org/abs/2612.11715",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-12-07",
+    "publishedAt": "2026-12-10"
+  },
+  {
+    "id": "2612.11712",
+    "title": "Code Any Shape: Feedforward 3D Program Generation from a Single Image",
+    "category": "other",
+    "url": "https://arxiv.org/abs/2612.11712",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-12-07",
+    "publishedAt": "2026-12-10"
+  },
+  {
+    "id": "2612.11702",
+    "title": "WorldRender: A Multi-Modal and Multi-Fidelity Dataset for Proxy-Conditioned World Modeling",
+    "category": "benchmark",
+    "url": "https://arxiv.org/abs/2612.11702",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-12-07",
+    "publishedAt": "2026-12-11"
+  },
+  {
+    "id": "2612.11698",
+    "title": "Fantastic Tokens and Where to Edit Them: Fast, Faithful Editing with Sparse Edit Maps",
+    "category": "runtime",
+    "url": "https://arxiv.org/abs/2612.11698",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-12-07",
+    "publishedAt": "2026-12-10"
+  },
+  {
+    "id": "2612.11568",
+    "title": "What Matters Right Now? Unpacking Attention Misalignment in Multi-Turn Human-AI Interaction",
+    "category": "benchmark",
+    "url": "https://arxiv.org/abs/2612.11568",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-12-07",
+    "publishedAt": "2026-12-18"
+  },
+  {
+    "id": "2612.11567",
+    "title": "Armil: Verifiable Recursive Self-Improvement of AI Infrastructure",
+    "category": "runtime",
+    "url": "https://arxiv.org/abs/2612.11567",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-12-07",
+    "publishedAt": "2026-12-10"
+  },
+  {
+    "id": "2612.11533",
+    "title": "LoopMax: Aggressive Speculative Decoding for Looped Transformers",
+    "category": "runtime",
+    "url": "https://arxiv.org/abs/2612.11533",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-12-07",
+    "publishedAt": "2026-12-09"
+  },
+  {
+    "id": "2612.11416",
+    "title": "VLX-Decide: A System One Model for Multimodal Agents across Digital and Physical Environments",
+    "category": "agents",
+    "url": "https://arxiv.org/abs/2612.11416",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-12-07",
+    "publishedAt": "2026-12-11"
+  },
+  {
+    "id": "2612.11222",
+    "title": "Seoul Drive Model: Turning Real-World Streets into Programmable Driving Worlds",
+    "category": "agents",
+    "url": "https://arxiv.org/abs/2612.11222",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-12-07",
+    "publishedAt": "2026-12-09"
+  },
+  {
+    "id": "2612.10354",
+    "title": "Nanolize Code with Agents",
+    "category": "agents",
+    "url": "https://arxiv.org/abs/2612.10354",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-12-07",
+    "publishedAt": "2026-12-09"
+  },
+  {
+    "id": "2612.09708",
+    "title": "ZGCM-1.5-27B: A Fully Open Study of the Gains and Limits of Benchmaxxing in Post-Training",
+    "category": "evolution",
+    "url": "https://arxiv.org/abs/2612.09708",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-12-06",
+    "publishedAt": "2026-12-11"
+  },
+  {
+    "id": "2612.09310",
+    "title": "ECOS: Exploration-Calibrated On-Policy Self-Distillation",
+    "category": "rl",
+    "url": "https://arxiv.org/abs/2612.09310",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-12-06",
+    "publishedAt": "2026-12-10"
+  },
+  {
+    "id": "2612.08518",
+    "title": "EverWorld: Explore, Interact, and Revisit a Persistent World in Long-Horizon Video Generation",
+    "category": "agents",
+    "url": "https://arxiv.org/abs/2612.08518",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-12-05",
+    "publishedAt": "2026-12-14"
+  },
+  {
+    "id": "2612.07890",
+    "title": "CodeV: Taming Video Generation via Agentic Coding",
+    "category": "agents",
+    "url": "https://arxiv.org/abs/2612.07890",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-12-04",
+    "publishedAt": "2026-12-09"
+  },
+  {
+    "id": "2612.06392",
+    "title": "VideoPkg: Bringing Code-as-Action to Small Video Agents",
+    "category": "agents",
+    "url": "https://arxiv.org/abs/2612.06392",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-12-03",
+    "publishedAt": "2026-12-08"
+  },
+  {
+    "id": "2612.06318",
+    "title": "LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration",
+    "category": "runtime",
+    "url": "https://arxiv.org/abs/2612.06318",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-12-03",
+    "publishedAt": "2026-12-25"
+  },
+  {
+    "id": "2612.06207",
+    "title": "Diffusion-Based View Synthesis Revisited",
+    "category": "other",
+    "url": "https://arxiv.org/abs/2612.06207",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-12-03",
+    "publishedAt": "2026-12-06"
+  },
+  {
+    "id": "2612.05654",
+    "title": "TensorLean: Formal Verification of Production GPU Kernels",
+    "category": "runtime",
+    "url": "https://arxiv.org/abs/2612.05654",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-12-03",
+    "publishedAt": "2026-12-05"
+  },
+  {
+    "id": "2612.05429",
+    "title": "Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming",
+    "category": "other",
+    "url": "https://arxiv.org/abs/2612.05429",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-12-03",
+    "publishedAt": "2026-12-09"
+  },
+  {
+    "id": "2612.05410",
+    "title": "Learning to Speak Before Learning to Read: Conversational Speech Pretraining for Text-to-Speech",
+    "category": "other",
+    "url": "https://arxiv.org/abs/2612.05410",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-12-03",
+    "publishedAt": "2026-12-12"
+  },
+  {
+    "id": "2612.05086",
+    "title": "Seoul World Model 2: Agentic Simulation of a Real City from Ground to Sky",
+    "category": "agents",
+    "url": "https://arxiv.org/abs/2612.05086",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-12-03",
+    "publishedAt": "2026-12-05"
+  },
+  {
+    "id": "2612.04855",
+    "title": "BLIP-3D: Fully Open Recipe and Data for Unified Text-to-3D and Image-to-3D Generation",
+    "category": "other",
+    "url": "https://arxiv.org/abs/2612.04855",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-12-03",
+    "publishedAt": "2026-12-08"
+  },
+  {
+    "id": "2612.04759",
+    "title": "Nostos: Towards Place Permanence in Interactive World Generation",
+    "category": "runtime",
+    "url": "https://arxiv.org/abs/2612.04759",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-12-03",
+    "publishedAt": "2026-12-14"
+  },
+  {
+    "id": "2612.04362",
+    "title": "EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments",
+    "category": "benchmark",
+    "url": "https://arxiv.org/abs/2612.04362",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-12-02",
+    "publishedAt": "2026-12-04"
+  },
+  {
+    "id": "2612.04209",
+    "title": "PaddleOCR-VL-1.8: Higher Accuracy, Faster Inference and Broader Language Coverage for Document Parsing",
+    "category": "other",
+    "url": "https://arxiv.org/abs/2612.04209",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-12-02",
+    "publishedAt": "2026-12-04"
+  },
+  {
+    "id": "2612.04177",
+    "title": "JeVLM: System 1.5 Made Easy for VLMs",
+    "category": "runtime",
+    "url": "https://arxiv.org/abs/2612.04177",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-12-02",
+    "publishedAt": "2026-12-04"
+  },
+  {
+    "id": "2612.03907",
+    "title": "Recurloop Transformer: Superposition Across Depth and Tokens",
+    "category": "runtime",
+    "url": "https://arxiv.org/abs/2612.03907",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-12-02",
+    "publishedAt": "2026-12-05"
+  },
+  {
+    "id": "2612.03900",
+    "title": "DiffusionPOND: Scalable and Online Reinforcement Learning for Few-step Diffusion Models",
+    "category": "rl",
+    "url": "https://arxiv.org/abs/2612.03900",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-12-02",
+    "publishedAt": "2026-12-04"
+  },
+  {
+    "id": "2612.03822",
+    "title": "Inverse VFX: Recovering Executable Effect Trees from Text and Video",
+    "category": "other",
+    "url": "https://arxiv.org/abs/2612.03822",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-12-02",
+    "publishedAt": "2026-12-08"
+  },
+  {
+    "id": "2612.03411",
+    "title": "USDCraft v2: Self-Improving Physics-Typed Programmatic Modeling of Everyday Objects for Simulation",
+    "category": "evolution",
+    "url": "https://arxiv.org/abs/2612.03411",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-12-02",
+    "publishedAt": "2026-12-05"
+  },
+  {
+    "id": "2612.03329",
+    "title": "Fantastic ML Discoveries and Where to Find Them: Expert-Verified Evaluation of Agents at the Frontier of ML Research",
+    "category": "benchmark",
+    "url": "https://arxiv.org/abs/2612.03329",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-12-02",
+    "publishedAt": "2026-12-05"
+  },
+  {
+    "id": "2612.03216",
+    "title": "Beers: Unlocking Pixel-Space Generation in Pretrained Vision-Language Model",
+    "category": "other",
+    "url": "https://arxiv.org/abs/2612.03216",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-12-02",
+    "publishedAt": "2026-12-04"
+  },
+  {
+    "id": "2612.02557",
+    "title": "Neso: Unlocking Robot-Use Capability in LLMs Efficiently via Reinforcement Learning",
+    "category": "rl",
+    "url": "https://arxiv.org/abs/2612.02557",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-12-01",
+    "publishedAt": "2026-12-04"
+  },
+  {
+    "id": "2612.02442",
+    "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+    "category": "agents",
+    "url": "https://arxiv.org/abs/2612.02442",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-12-01",
+    "publishedAt": "2026-12-03"
+  },
+  {
+    "id": "2612.02428",
+    "title": "Video Models as Generative Renderers: Foundations, Interfaces, Systems, and Beyond",
+    "category": "other",
+    "url": "https://arxiv.org/abs/2612.02428",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-12-01",
+    "publishedAt": "2026-12-03"
+  },
+  {
+    "id": "2612.02332",
+    "title": "Lumine 2: An Open Generalist Agent for Completing Full-Length AAA Games",
+    "category": "agents",
+    "url": "https://arxiv.org/abs/2612.02332",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-12-01",
+    "publishedAt": "2026-12-05"
+  },
+  {
+    "id": "2612.02077",
+    "title": "LeanWAM: Lean Imagination for Efficient World Action Model Training",
+    "category": "runtime",
+    "url": "https://arxiv.org/abs/2612.02077",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-12-01",
+    "publishedAt": "2026-12-03"
+  },
+  {
+    "id": "2612.02018",
+    "title": "PrevisWorld: Benchmarking Agentic Video Creation through Multi-Level 3D Previsualization",
+    "category": "benchmark",
+    "url": "https://arxiv.org/abs/2612.02018",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-12-01",
+    "publishedAt": "2026-12-04"
+  },
+  {
+    "id": "2612.01618",
+    "title": "WeGen2: Native Pixel-Space Modeling for Unified Multimodal Creation",
+    "category": "other",
+    "url": "https://arxiv.org/abs/2612.01618",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-12-01",
+    "publishedAt": "2026-12-12"
+  },
+  {
+    "id": "2612.01413",
+    "title": "3AGameFactory-GameBench: A Benchmark for Evaluating LLMs' Real-World Game Development Capabilities",
+    "category": "benchmark",
+    "url": "https://arxiv.org/abs/2612.01413",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-12-01",
+    "publishedAt": "2026-12-04"
+  },
+  {
+    "id": "2612.00985",
+    "title": "Manina-4B-HD-1.0: Single-Pass Mobile GUI Grounding at a 1,280-Token Visual Budget",
+    "category": "agents",
+    "url": "https://arxiv.org/abs/2612.00985",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-12-01",
+    "publishedAt": "2026-12-03"
+  },
+  {
+    "id": "2612.00978",
+    "title": "Kairos3.2: Steerability-Centric Scaling of World-Action Pretraining for Reliable Embodied Agents",
+    "category": "agents",
+    "url": "https://arxiv.org/abs/2612.00978",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-12-01",
+    "publishedAt": "2026-12-11"
+  },
+  {
+    "id": "2611.40972",
+    "title": "DriveStreamBench: Evaluating User-Conditioned Watch-and-Notify in Streaming Driving Video",
+    "category": "benchmark",
+    "url": "https://arxiv.org/abs/2611.40972",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-11-30",
+    "publishedAt": "2026-12-02"
+  },
+  {
+    "id": "2611.40962",
+    "title": "InsightPro: Condensed Domain Knowledge as a First Step toward Autonomous Research",
+    "category": "agents",
+    "url": "https://arxiv.org/abs/2611.40962",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-11-30",
+    "publishedAt": "2026-12-03"
+  },
+  {
+    "id": "2611.39988",
+    "title": "FrontierVideo: Benchmarking Coding Agents for Professional Video Production",
+    "category": "benchmark",
+    "url": "https://arxiv.org/abs/2611.39988",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-11-29",
+    "publishedAt": "2026-12-02"
+  },
+  {
+    "id": "2611.39519",
+    "title": "Omni-modal Compression can be Surprisingly Simple",
+    "category": "runtime",
+    "url": "https://arxiv.org/abs/2611.39519",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-11-29",
+    "publishedAt": "2026-12-03"
+  },
+  {
+    "id": "2611.38800",
+    "title": "AAAWorld: How Far Are We From Generating AAA Games With a Single Prompt?",
+    "category": "benchmark",
+    "url": "https://arxiv.org/abs/2611.38800",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-11-28",
+    "publishedAt": "2026-12-02"
+  },
+  {
+    "id": "2611.38444",
+    "title": "Mining and Simulating Engineer Workflows for Agentic CAD Modeling",
+    "category": "agents",
+    "url": "https://arxiv.org/abs/2611.38444",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-11-28",
+    "publishedAt": "2026-12-02"
+  },
+  {
+    "id": "2611.38151",
+    "title": "VideoRSI: Verifiable Self-Improvement for Code-to-Video Generation",
+    "category": "evolution",
+    "url": "https://arxiv.org/abs/2611.38151",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-11-27",
+    "publishedAt": "2026-12-03"
+  },
+  {
+    "id": "2611.37952",
+    "title": "Native Position Reindexing for Sparse Attention",
+    "category": "runtime",
+    "url": "https://arxiv.org/abs/2611.37952",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-11-27",
+    "publishedAt": "2026-12-03"
+  },
+  {
+    "id": "2611.37942",
+    "title": "PocketRL: Training a 7B Language Model with Reinforcement Learning on One RTX 5090",
+    "category": "rl",
+    "url": "https://arxiv.org/abs/2611.37942",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-11-27",
+    "publishedAt": "2026-12-01"
+  },
+  {
+    "id": "2611.37932",
+    "title": "Mundo: Towards Customizable World Models",
+    "category": "agents",
+    "url": "https://arxiv.org/abs/2611.37932",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-11-27",
+    "publishedAt": "2026-12-02"
+  },
+  {
+    "id": "2611.37452",
+    "title": "When Does Temporal Grounding Help Video Reasoning?",
+    "category": "benchmark",
+    "url": "https://arxiv.org/abs/2611.37452",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-11-27",
+    "publishedAt": "2026-12-02"
+  },
+  {
+    "id": "2611.37432",
+    "title": "Native Scalable Memory Models with Transformers",
+    "category": "runtime",
+    "url": "https://arxiv.org/abs/2611.37432",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-11-27",
+    "publishedAt": "2026-12-02"
+  },
+  {
+    "id": "2611.37375",
+    "title": "LightDecision-1: An Open-Vocabulary Probabilistic Multimodal Decision Model",
+    "category": "agents",
+    "url": "https://arxiv.org/abs/2611.37375",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-11-27",
+    "publishedAt": "2026-12-01"
+  },
+  {
+    "id": "2611.37118",
+    "title": "HABI-12K: A Synthetic Indoor World Dataset",
+    "category": "benchmark",
+    "url": "https://arxiv.org/abs/2611.37118",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-11-27",
+    "publishedAt": "2026-12-01"
+  },
+  {
+    "id": "2611.36517",
+    "title": "ZETA: Towards Real-time AGI in the Frontier AAA Game with Zeroth Embodied Task Agent",
+    "category": "agents",
+    "url": "https://arxiv.org/abs/2611.36517",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-11-26",
+    "publishedAt": "2026-12-02"
+  },
+  {
+    "id": "2611.36099",
+    "title": "Reconsolidatable Streaming 3D Reconstruction",
+    "category": "runtime",
+    "url": "https://arxiv.org/abs/2611.36099",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-11-26",
+    "publishedAt": "2026-12-01"
+  },
+  {
+    "id": "2611.35786",
+    "title": "GUI-JEV: Grounded Action Selection for Fast GUI Automation",
+    "category": "agents",
+    "url": "https://arxiv.org/abs/2611.35786",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-11-26",
+    "publishedAt": "2026-12-01"
+  },
+  {
+    "id": "2611.34941",
+    "title": "Improving and Expanding Video Editing Capabilities Without Videos",
+    "category": "other",
+    "url": "https://arxiv.org/abs/2611.34941",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-11-25",
+    "publishedAt": "2026-11-27"
+  },
+  {
+    "id": "2611.34929",
+    "title": "High-Fidelity Image Matting with Pixel-Space Diffusion Transformers",
+    "category": "other",
+    "url": "https://arxiv.org/abs/2611.34929",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-11-25",
+    "publishedAt": "2026-11-28"
+  },
+  {
+    "id": "2611.34923",
+    "title": "Mixture-of-Loops Transformer",
+    "category": "runtime",
+    "url": "https://arxiv.org/abs/2611.34923",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-11-25",
+    "publishedAt": "2026-11-27"
+  },
+  {
+    "id": "2611.34821",
+    "title": "LoopTitan: What Does Parameter Revisit Buy a Mixture-of-Experts?",
+    "category": "runtime",
+    "url": "https://arxiv.org/abs/2611.34821",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-11-25",
+    "publishedAt": "2026-11-29"
+  },
+  {
+    "id": "2611.34575",
+    "title": "Sage-Med: Scaling Medical Multimodal Intelligence",
+    "category": "benchmark",
+    "url": "https://arxiv.org/abs/2611.34575",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-11-25",
+    "publishedAt": "2026-11-27"
+  },
+  {
+    "id": "2611.34466",
+    "title": "EgoUseBench: Benchmarking Computer-Use Agents under Evolving First-Person Contexts",
+    "category": "benchmark",
+    "url": "https://arxiv.org/abs/2611.34466",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-11-25",
+    "publishedAt": "2026-11-27"
+  },
+  {
+    "id": "2611.34232",
+    "title": "OS-Omni: Benchmarking Generalist Computer-Using Agents on Long-Horizon Workflows Across Platforms",
+    "category": "benchmark",
+    "url": "https://arxiv.org/abs/2611.34232",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-11-25",
+    "publishedAt": "2026-11-28"
+  },
+  {
+    "id": "2611.32351",
+    "title": "LookAnything: A Foundation Model for Holistic Gaze Following",
+    "category": "other",
+    "url": "https://arxiv.org/abs/2611.32351",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-11-24",
+    "publishedAt": "2026-11-27"
+  },
+  {
+    "id": "2611.32172",
+    "title": "MediaStormBench-CameraLog: Can Multimodal Models Identify a Camera's Log Curve?",
+    "category": "benchmark",
+    "url": "https://arxiv.org/abs/2611.32172",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-11-24",
+    "publishedAt": "2026-12-01"
+  },
+  {
+    "id": "2611.31201",
+    "title": "Embo-Harness: Towards Understanding Frontier-Model-as-Policy Harness",
+    "category": "agents",
+    "url": "https://arxiv.org/abs/2611.31201",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-11-23",
+    "publishedAt": "2026-11-25"
+  },
+  {
+    "id": "2611.31198",
+    "title": "ToolSmith: An Automatic Tool-Generation Framework for Multimodal Search Agents",
+    "category": "agents",
+    "url": "https://arxiv.org/abs/2611.31198",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-11-23",
+    "publishedAt": "2026-11-26"
+  },
+  {
+    "id": "2611.31184",
+    "title": "On-Policy Codec Distillation for Efficient All-in-One Video Generation",
+    "category": "runtime",
+    "url": "https://arxiv.org/abs/2611.31184",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-11-23",
+    "publishedAt": "2026-11-26"
+  },
+  {
+    "id": "2611.31115",
+    "title": "RUIBench: What Makes a Good Robot-Use Interface?",
+    "category": "benchmark",
+    "url": "https://arxiv.org/abs/2611.31115",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-11-23",
+    "publishedAt": "2026-11-25"
+  },
+  {
+    "id": "2611.30989",
+    "title": "WorldLeague: Benchmarking Physical Agency",
+    "category": "benchmark",
+    "url": "https://arxiv.org/abs/2611.30989",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-11-23",
+    "publishedAt": "2026-11-25"
+  },
+  {
+    "id": "2611.30844",
+    "title": "DyLoMo-DiT: Dynamic Looped Mixture-of-Experts Diffusion Transformers",
+    "category": "runtime",
+    "url": "https://arxiv.org/abs/2611.30844",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-11-23",
+    "publishedAt": "2026-12-21"
+  },
+  {
+    "id": "2611.30662",
+    "title": "WeMM-Ecom: Advancing Multimodal Content Understanding for WeChat E-Commerce",
+    "category": "benchmark",
+    "url": "https://arxiv.org/abs/2611.30662",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-11-23",
+    "publishedAt": "2026-11-26"
+  },
+  {
+    "id": "2611.30013",
+    "title": "3AGameFactory-Motion: Agentic Rigging and Reliable Complex Motion Generation for Diverse 3D Assets",
+    "category": "agents",
+    "url": "https://arxiv.org/abs/2611.30013",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-11-23",
+    "publishedAt": "2026-11-25"
+  },
+  {
+    "id": "2611.29897",
+    "title": "Motion Mamba 2.0: Autoregressive Diffusion Mamba for Long-Horizon Humanoid Control",
+    "category": "runtime",
+    "url": "https://arxiv.org/abs/2611.29897",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-11-23",
+    "publishedAt": "2026-11-25"
+  },
+  {
+    "id": "2611.29238",
+    "title": "GameAnything: From Any Inspirations to Playable Game Worlds",
+    "category": "agents",
+    "url": "https://arxiv.org/abs/2611.29238",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-11-22",
+    "publishedAt": "2026-11-25"
+  },
+  {
+    "id": "2611.27963",
+    "title": "Non-penetrating World Models",
+    "category": "agents",
+    "url": "https://arxiv.org/abs/2611.27963",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-11-20",
+    "publishedAt": "2026-11-24"
+  },
+  {
+    "id": "2611.26603",
+    "title": "Depth Pro 2: Sharp and Temporally Consistent Metric Monocular Depth",
+    "category": "other",
+    "url": "https://arxiv.org/abs/2611.26603",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-11-19",
+    "publishedAt": "2026-11-21"
+  },
+  {
+    "id": "2611.26510",
+    "title": "AutoMaster: Autonomous Post-Training by Making the Same Model a Better Teacher",
+    "category": "evolution",
+    "url": "https://arxiv.org/abs/2611.26510",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-11-19",
+    "publishedAt": "2026-11-21"
+  },
+  {
+    "id": "2611.26414",
+    "title": "ZeroVLN: Learning to Navigate without Supervised Fine-Tuning of the VLM Brain",
+    "category": "rl",
+    "url": "https://arxiv.org/abs/2611.26414",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-11-19",
+    "publishedAt": "2026-11-21"
+  },
+  {
+    "id": "2611.26409",
+    "title": "WeMM-Video: Pushing the Frontiers of Open-Source Omni-Modal Video Understanding",
+    "category": "other",
+    "url": "https://arxiv.org/abs/2611.26409",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-11-19",
+    "publishedAt": "2026-11-21"
+  },
+  {
+    "id": "2611.24738",
+    "title": "Jeveration: System One Models Now Generate",
+    "category": "other",
+    "url": "https://arxiv.org/abs/2611.24738",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-11-18",
+    "publishedAt": "2026-11-20"
+  },
+  {
+    "id": "2611.23226",
+    "title": "FastFrames: Video Generation at Interactive Latency",
+    "category": "runtime",
+    "url": "https://arxiv.org/abs/2611.23226",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-11-17",
+    "publishedAt": "2026-11-19"
+  },
+  {
+    "id": "2611.23144",
+    "title": "π^4: A Foundation Model for 4D Scene Geometry and Motion",
+    "category": "other",
+    "url": "https://arxiv.org/abs/2611.23144",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-11-17",
+    "publishedAt": "2026-11-19"
+  },
+  {
+    "id": "2611.23143",
+    "title": "TCP4D: A Unified Tool-Center-Point Tracking and Generation Model for Robot Manipulation",
+    "category": "other",
+    "url": "https://arxiv.org/abs/2611.23143",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-11-17",
+    "publishedAt": "2026-11-19"
+  },
+  {
+    "id": "2611.22925",
+    "title": "Code World Model 2.0: Towards Infinite Controllable Video Generation",
+    "category": "runtime",
+    "url": "https://arxiv.org/abs/2611.22925",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-11-17",
+    "publishedAt": "2026-11-20"
+  },
+  {
+    "id": "2611.21373",
+    "title": "WeVisForensics: Self-Evolving Agent for Omni AI-Generated Video Detection",
+    "category": "evolution",
+    "url": "https://arxiv.org/abs/2611.21373",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-11-16",
+    "publishedAt": "2026-11-21"
+  },
+  {
+    "id": "2611.21339",
+    "title": "MovieRoll: A Systematic Framework for Rolling Out Long-Form Videos",
+    "category": "runtime",
+    "url": "https://arxiv.org/abs/2611.21339",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-11-16",
+    "publishedAt": "2026-11-18"
+  },
+  {
+    "id": "2611.21218",
+    "title": "InclusionMed: Benchmarking AI for Inclusive Healthcare",
+    "category": "benchmark",
+    "url": "https://arxiv.org/abs/2611.21218",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-11-16",
+    "publishedAt": "2026-11-18"
+  },
+  {
+    "id": "2611.21099",
+    "title": "ForceHarness: Turning Force into Action and Physics for Frozen Frontier Models",
+    "category": "agents",
+    "url": "https://arxiv.org/abs/2611.21099",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-11-16",
+    "publishedAt": "2026-11-19"
+  },
+  {
+    "id": "2611.20992",
+    "title": "MedJev: A System One Vision-Language Decision Model for Fast and Effective Medical Image Understanding",
+    "category": "other",
+    "url": "https://arxiv.org/abs/2611.20992",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-11-16",
+    "publishedAt": "2026-11-19"
+  },
+  {
+    "id": "2611.20254",
+    "title": "VoxMel TTS Technical Report",
+    "category": "other",
+    "url": "https://arxiv.org/abs/2611.20254",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-11-15",
+    "publishedAt": "2026-11-18"
+  },
+  {
+    "id": "2611.19937",
+    "title": "AllocFlow: End-to-End Portfolio Trading Action Generation from Raw Market Data",
+    "category": "rl",
+    "url": "https://arxiv.org/abs/2611.19937",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-11-15",
+    "publishedAt": "2026-11-18"
+  },
+  {
+    "id": "2611.18639",
+    "title": "SynthDCB: World Distillation for Scalable Device Control Benchmarking",
+    "category": "benchmark",
+    "url": "https://arxiv.org/abs/2611.18639",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-11-19",
+    "publishedAt": "2026-11-24"
+  },
+  {
+    "id": "2611.18549",
+    "title": "JVT: Just Video Transformer makes pixel-space video diffusion simple",
+    "category": "other",
+    "url": "https://arxiv.org/abs/2611.18549",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-11-13",
+    "publishedAt": "2026-11-17"
+  },
+  {
+    "id": "2611.18397",
+    "title": "Gamer: A Generalist Vision-Language-Action Foundation Model for Long-Horizon Real-Time Game Agent",
+    "category": "rl",
+    "url": "https://arxiv.org/abs/2611.18397",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-11-13",
+    "publishedAt": "2026-11-17"
+  },
+  {
+    "id": "2611.17167",
+    "title": "Actor, Judge, or Teacher? Understanding Decision Models in Long-Horizon Agents",
+    "category": "rl",
+    "url": "https://arxiv.org/abs/2611.17167",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-11-13",
+    "publishedAt": "2026-11-15"
+  },
+  {
+    "id": "2611.17161",
+    "title": "Cited but Unused: Parametric Provenance in Retrieval-Augmented Generation",
+    "category": "rag",
+    "url": "https://arxiv.org/abs/2611.17161",
+    "source": "arXiv",
+    "originalDate": "2026-11-13",
+    "publishedAt": "2026-11-13"
+  },
+  {
+    "id": "2611.16366",
+    "title": "CURATOR: Scalable Fine-grained Evidence Selection for Retrieval-Augmented Generation using Decision Models",
+    "category": "rag",
+    "url": "https://arxiv.org/abs/2611.16366",
+    "source": "arXiv",
+    "originalDate": "2026-11-12",
+    "publishedAt": "2026-11-13"
+  },
+  {
+    "id": "2611.15777",
+    "title": "SO-Arena: Benchmarking the Capability Spectrum and Reliability of System One Models",
+    "category": "benchmark",
+    "url": "https://arxiv.org/abs/2611.15777",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-11-12",
+    "publishedAt": "2026-11-15"
+  },
+  {
+    "id": "2611.15729",
+    "title": "DISCERN: Preserve at Write, Resolve at Read for Persistent LLM-Agent Memory",
+    "category": "agents",
+    "url": "https://arxiv.org/abs/2611.15729",
+    "source": "arXiv",
+    "originalDate": "2026-11-12",
+    "publishedAt": "2026-11-13"
+  },
+  {
+    "id": "2611.15131",
+    "title": "Duo: A Reciprocal World Model for Full-Duplex Interaction",
+    "category": "other",
+    "url": "https://arxiv.org/abs/2611.15131",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-11-11",
+    "publishedAt": "2026-11-17"
+  },
+  {
+    "id": "2611.14364",
+    "title": "ARE-bench: Benchmarking Agents’ Research Ability in Real-World Researcher Sessions and Workspaces",
+    "category": "benchmark",
+    "url": "https://arxiv.org/abs/2611.14364",
+    "source": "arXiv",
+    "originalDate": "2026-11-11",
+    "publishedAt": "2026-11-13"
+  },
+  {
+    "id": "2611.13615",
+    "title": "Synapse-Control: Making Agent Experience Actionable with Lightweight Runtime Control",
+    "category": "agents",
+    "url": "https://arxiv.org/abs/2611.13615",
+    "source": "arXiv",
+    "originalDate": "2026-11-10",
+    "publishedAt": "2026-11-13"
+  },
+  {
+    "id": "2611.13275",
+    "title": "Off-policy Learning with Excursion Policies",
+    "category": "rl",
+    "url": "https://arxiv.org/abs/2611.13275",
+    "source": "arXiv",
+    "originalDate": "2026-11-10",
+    "publishedAt": "2026-11-13"
+  },
+  {
+    "id": "2611.13182",
+    "title": "Making Strides in Symbolic Imitation Learning: Offline Demonstrations, Online Tuning",
+    "category": "evolution",
+    "url": "https://arxiv.org/abs/2611.13182",
+    "source": "arXiv",
+    "originalDate": "2026-11-10",
+    "publishedAt": "2026-11-13"
+  },
+  {
+    "id": "2611.13176",
+    "title": "SHADOWPREFILL: Keeping Your Next Model Warm for Per-Step Model Routing in Agentic LLM Serving",
+    "category": "runtime",
+    "url": "https://arxiv.org/abs/2611.13176",
+    "source": "arXiv",
+    "originalDate": "2026-11-10",
+    "publishedAt": "2026-11-13"
+  },
+  {
+    "id": "2611.12885",
+    "title": "World In-Context Learning for Agentic Robot Manipulation",
+    "category": "agents",
+    "url": "https://arxiv.org/abs/2611.12885",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-11-09",
+    "publishedAt": "2026-11-15"
+  },
+  {
+    "id": "2611.12856",
+    "title": "WorkflowArena: Benchmarking Executable Workflow Orchestration in LLM-Based Multi-Agent Systems",
+    "category": "agents",
+    "url": "https://arxiv.org/abs/2611.12856",
+    "source": "arXiv",
+    "originalDate": "2026-11-10",
+    "publishedAt": "2026-11-13"
+  },
+  {
+    "id": "2611.12806",
+    "title": "Learning Heterogeneous Tactile Representation for General Dexterous Manipulation",
+    "category": "other",
+    "url": "https://arxiv.org/abs/2611.12806",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-11-09",
+    "publishedAt": "2026-11-15"
+  },
+  {
+    "id": "2611.12705",
+    "title": "Multi-Agent Screening: What Agreement and Acceptance Cannot Tell You",
+    "category": "benchmark",
+    "url": "https://arxiv.org/abs/2611.12705",
+    "source": "arXiv",
+    "originalDate": "2026-11-10",
+    "publishedAt": "2026-11-13"
+  },
+  {
+    "id": "2611.12643",
+    "title": "Simulation-aided Reinforcement Learning with Control Variates",
+    "category": "rl",
+    "url": "https://arxiv.org/abs/2611.12643",
+    "source": "arXiv",
+    "originalDate": "2026-11-10",
+    "publishedAt": "2026-11-13"
+  },
+  {
+    "id": "2611.12304",
+    "title": "Evolving Infra: Agent-Adaptive LLM Serving at Scale",
+    "category": "runtime",
+    "url": "https://arxiv.org/abs/2611.12304",
+    "source": "arXiv",
+    "originalDate": "2026-11-09",
+    "publishedAt": "2026-11-13"
+  },
+  {
+    "id": "2611.12057",
+    "title": "AscendMOEA: An Ascend NPU-Accelerated Platform for Tensorized Multi-Objective Evolutionary Algorithms",
+    "category": "evolution",
+    "url": "https://arxiv.org/abs/2611.12057",
+    "source": "arXiv",
+    "originalDate": "2026-11-09",
+    "publishedAt": "2026-11-13"
+  },
+  {
+    "id": "2611.11344",
+    "title": "Spatial Harness: Grounding Spatial Reasoning in Executable World States with Physics Engines",
+    "category": "agents",
+    "url": "https://arxiv.org/abs/2611.11344",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-11-08",
+    "publishedAt": "2026-12-16"
+  },
+  {
+    "id": "2611.11279",
+    "title": "How Efficient Is Your Agent? Online Predictive Bounds under Budget Constraints",
+    "category": "benchmark",
+    "url": "https://arxiv.org/abs/2611.11279",
+    "source": "arXiv",
+    "originalDate": "2026-11-08",
+    "publishedAt": "2026-11-13"
+  },
+  {
+    "id": "2611.11113",
+    "title": "PCG-RAG: Progressive Compositional Grounding for Retrieval-Augmented Generation in Complex Web Question Answering",
+    "category": "rag",
+    "url": "https://arxiv.org/abs/2611.11113",
+    "source": "arXiv",
+    "originalDate": "2026-11-08",
+    "publishedAt": "2026-11-13"
+  },
+  {
+    "id": "2611.10649",
+    "title": "MACaQ: Fast, Model Agnostic Calibrated Quantization for Low-Precision Weights and Activations",
+    "category": "runtime",
+    "url": "https://arxiv.org/abs/2611.10649",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-11-07",
+    "publishedAt": "2026-11-15"
+  },
+  {
+    "id": "2611.10335",
+    "title": "Two-Sided Conformal Evidence Sets for Retrieval-Augmented Generation",
+    "category": "rag",
+    "url": "https://arxiv.org/abs/2611.10335",
+    "source": "arXiv",
+    "originalDate": "2026-11-07",
+    "publishedAt": "2026-11-13"
+  },
+  {
+    "id": "2611.09501",
+    "title": "e-means: outperforming k-means (in one-tenth the epochs)",
+    "category": "other",
+    "url": "https://arxiv.org/abs/2611.09501",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-11-06",
+    "publishedAt": "2026-11-15"
+  },
+  {
+    "id": "2611.08977",
+    "title": "Energy-Based Reasoners: Your Recurrent Reasoner Should Be an Energy-Based Model",
+    "category": "other",
+    "url": "https://arxiv.org/abs/2611.08977",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-11-06",
+    "publishedAt": "2026-11-19"
+  },
+  {
+    "id": "2611.08483",
+    "title": "SwarmEvolve: Latent Agent Swarms for Evolutionary Discovery and Optimization",
+    "category": "evolution",
+    "url": "https://arxiv.org/abs/2611.08483",
+    "source": "arXiv",
+    "originalDate": "2026-11-06",
+    "publishedAt": "2026-11-06"
+  },
+  {
+    "id": "2611.08273",
+    "title": "Accelerating Safe Reinforcement Learning with Massive Parallelism",
+    "category": "rl",
+    "url": "https://arxiv.org/abs/2611.08273",
+    "source": "arXiv",
+    "originalDate": "2026-11-06",
+    "publishedAt": "2026-11-06"
+  },
+  {
+    "id": "2611.08264",
+    "title": "SplatAnything: Gaussian Spacing Normalization for Feed-forward 3DGS across Arbitrary Scenes",
+    "category": "benchmark",
+    "url": "https://arxiv.org/abs/2611.08264",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-11-06",
+    "publishedAt": "2026-11-15"
+  },
+  {
+    "id": "2611.06879",
+    "title": "Adaptive Multi Mode: Budget-Aware Routing of Optimizers By Online Landscape Probes",
+    "category": "evolution",
+    "url": "https://arxiv.org/abs/2611.06879",
+    "source": "arXiv",
+    "originalDate": "2026-11-05",
+    "publishedAt": "2026-11-06"
+  },
+  {
+    "id": "2611.06808",
+    "title": "LLMs Don’t Know What They Know: Benchmarking Temporal Self-Knowledge for Financial Backtesting",
+    "category": "benchmark",
+    "url": "https://arxiv.org/abs/2611.06808",
+    "source": "arXiv",
+    "originalDate": "2026-11-05",
+    "publishedAt": "2026-11-06"
+  },
+  {
+    "id": "2611.06727",
+    "title": "Airlock: Bounding the Multi-Agent Blast Radius via Selective Online Containment",
+    "category": "agents",
+    "url": "https://arxiv.org/abs/2611.06727",
+    "source": "arXiv",
+    "originalDate": "2026-11-05",
+    "publishedAt": "2026-11-06"
+  },
+  {
+    "id": "2611.06522",
+    "title": "From Admission to Retention: Predicting Durable Offspring in Quality-Diversity Search",
+    "category": "evolution",
+    "url": "https://arxiv.org/abs/2611.06522",
+    "source": "arXiv",
+    "originalDate": "2026-11-04",
+    "publishedAt": "2026-11-06"
+  },
+  {
+    "id": "2611.05036",
+    "title": "ToolSpace: Scaling Tool-Centric Environment Synthesis for Long-Horizon Agents",
+    "category": "benchmark",
+    "url": "https://arxiv.org/abs/2611.05036",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-11-04",
+    "publishedAt": "2026-11-15"
+  },
+  {
+    "id": "2611.03725",
+    "title": "From Logs to Faults: Reference-Free Fault Localization for Retrieval-Augmented Generation Pipelines",
+    "category": "rag",
+    "url": "https://arxiv.org/abs/2611.03725",
+    "source": "arXiv",
+    "originalDate": "2026-11-01",
+    "publishedAt": "2026-11-06"
+  },
+  {
+    "id": "2611.03223",
+    "title": "Do Agents Still Follow the Rules? Benchmarking Rule Compliance under Agent Context Compaction",
+    "category": "benchmark",
+    "url": "https://arxiv.org/abs/2611.03223",
+    "source": "arXiv",
+    "originalDate": "2026-11-02",
+    "publishedAt": "2026-11-06"
+  },
+  {
+    "id": "2611.02177",
+    "title": "ANCHOR: KL-Anchored Adaptation for Stable Offline-to-Online RL",
+    "category": "rl",
+    "url": "https://arxiv.org/abs/2611.02177",
+    "source": "arXiv",
+    "originalDate": "2026-11-02",
+    "publishedAt": "2026-11-06"
+  },
+  {
+    "id": "2611.01910",
+    "title": "EAGR: Evidence-Guided Adaptive Graph Retrieval",
+    "category": "rag",
+    "url": "https://arxiv.org/abs/2611.01910",
+    "source": "arXiv",
+    "originalDate": "2026-11-01",
+    "publishedAt": "2026-11-06"
+  },
+  {
+    "id": "2610.42148",
+    "title": "Flide: Accelerating Decision Inference with Exact State Forking",
+    "category": "runtime",
+    "url": "https://arxiv.org/abs/2610.42148",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-10-31",
+    "publishedAt": "2026-11-15"
+  },
+  {
+    "id": "2610.38355",
+    "title": "FlatCake: A Flat KVCache Storage Architecture for LLM Serving",
+    "category": "runtime",
+    "url": "https://arxiv.org/abs/2610.38355",
+    "source": "arXiv",
+    "originalDate": "2026-10-28",
+    "publishedAt": "2026-10-30"
+  },
+  {
+    "id": "2610.37590",
+    "title": "GNBG-C: A Unified and Configurable Benchmark Generator for Constrained Continuous Optimization",
+    "category": "evolution",
+    "url": "https://arxiv.org/abs/2610.37590",
+    "source": "arXiv",
+    "originalDate": "2026-10-28",
+    "publishedAt": "2026-10-30"
+  },
+  {
+    "id": "2610.36758",
+    "title": "Frequency-Uniform Log-Regret Reinforcement Learning for Diffusions",
+    "category": "rl",
+    "url": "https://arxiv.org/abs/2610.36758",
+    "source": "arXiv",
+    "originalDate": "2026-10-27",
+    "publishedAt": "2026-10-30"
+  },
+  {
+    "id": "2610.36623",
+    "title": "God Does Not Play Dice: Enforcing Batch Invariance in Agentic Kernel Generation",
+    "category": "runtime",
+    "url": "https://arxiv.org/abs/2610.36623",
+    "source": "arXiv",
+    "originalDate": "2026-10-27",
+    "publishedAt": "2026-10-30"
+  },
+  {
+    "id": "2610.36570",
+    "title": "CASEL: Consequence-Aware Selective Execution for Reliable Long-Horizon Tool-Using Agents",
+    "category": "agents",
+    "url": "https://arxiv.org/abs/2610.36570",
+    "source": "arXiv",
+    "originalDate": "2026-10-27",
+    "publishedAt": "2026-10-30"
+  },
+  {
+    "id": "2610.36444",
+    "title": "RouteDRAG: Learning to Route and Control Agentic Execution for Multimodal Document RAG",
+    "category": "rag",
+    "url": "https://arxiv.org/abs/2610.36444",
+    "source": "arXiv",
+    "originalDate": "2026-10-27",
+    "publishedAt": "2026-10-30"
+  },
+  {
+    "id": "2610.36425",
+    "title": "Repulsive Population Policy Gradients for Behaviorally Diverse Reinforcement Learning",
+    "category": "rl",
+    "url": "https://arxiv.org/abs/2610.36425",
+    "source": "arXiv",
+    "originalDate": "2026-10-27",
+    "publishedAt": "2026-10-30"
+  },
+  {
+    "id": "2610.36355",
+    "title": "WAKMan: Workload Aware KVCache Manager",
+    "category": "runtime",
+    "url": "https://arxiv.org/abs/2610.36355",
+    "source": "arXiv",
+    "originalDate": "2026-10-27",
+    "publishedAt": "2026-10-30"
+  },
+  {
+    "id": "2610.35698",
+    "title": "From Self-Confidence to Statistical Accuracy: Scaling Human-in-the-Loop Evaluation with Direct and LLM-Assisted Auditing",
+    "category": "benchmark",
+    "url": "https://arxiv.org/abs/2610.35698",
+    "source": "arXiv",
+    "originalDate": "2026-10-27",
+    "publishedAt": "2026-10-30"
+  },
+  {
+    "id": "2610.35647",
+    "title": "TRON: Transferring Naturally Evolved Network Architectures into Neuroevolution",
+    "category": "evolution",
+    "url": "https://arxiv.org/abs/2610.35647",
+    "source": "arXiv",
+    "originalDate": "2026-10-27",
+    "publishedAt": "2026-10-30"
+  },
+  {
+    "id": "2610.35334",
+    "title": "A Dynamic Decomposition Strategy for the MOEA/D With Proven Performance Guarantees",
+    "category": "evolution",
+    "url": "https://arxiv.org/abs/2610.35334",
+    "source": "arXiv",
+    "originalDate": "2026-10-26",
+    "publishedAt": "2026-10-30"
+  },
+  {
+    "id": "2610.34073",
+    "title": "Memory Tax: Dissecting the Net Value of Agent Memory",
+    "category": "rag",
+    "url": "https://arxiv.org/abs/2610.34073",
+    "source": "arXiv",
+    "originalDate": "2026-10-25",
+    "publishedAt": "2026-10-30"
   },
   {
     "id": "2610.32648",
     "title": "StateMirror: Pre-Execution Detection of Hallucinated Tool Calls in Coding Agents",
     "category": "agents",
     "url": "https://arxiv.org/abs/2610.32648",
+    "source": "arXiv",
+    "originalDate": "2026-10-23",
     "publishedAt": "2026-10-30"
+  },
+  {
+    "id": "2610.23374",
+    "title": "MOSS-Image Technical Report",
+    "category": "agents",
+    "url": "https://arxiv.org/abs/2610.23374",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-10-16",
+    "publishedAt": "2026-11-16"
+  },
+  {
+    "id": "2610.22732",
+    "title": "TokenEconomizer: Experience-Driven Black-Box Cost Control for Coding Agents",
+    "category": "agents",
+    "url": "https://arxiv.org/abs/2610.22732",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-10-16",
+    "publishedAt": "2026-11-15"
+  },
+  {
+    "id": "2610.22471",
+    "title": "Has GPT-6-Astra Achieved Embodied Intelligence?",
+    "category": "benchmark",
+    "url": "https://arxiv.org/abs/2610.22471",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-10-15",
+    "publishedAt": "2026-11-15"
+  },
+  {
+    "id": "2610.22352",
+    "title": "SUPRA-TEX: 3D Generation with Super-Aligned Texture",
+    "category": "other",
+    "url": "https://arxiv.org/abs/2610.22352",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-10-15",
+    "publishedAt": "2026-11-16"
+  },
+  {
+    "id": "2610.20424",
+    "title": "BizBench: Unveiling Hidden Challenges in Deploying Long-Horizon Agents for Real-World Business",
+    "category": "benchmark",
+    "url": "https://arxiv.org/abs/2610.20424",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-10-14",
+    "publishedAt": "2026-12-17"
+  },
+  {
+    "id": "2610.14224",
+    "title": "Harness^2: Recursive Agent Harnessing for an Open World",
+    "category": "agents",
+    "url": "https://arxiv.org/abs/2610.14224",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-10-10",
+    "publishedAt": "2026-11-15"
+  },
+  {
+    "id": "2610.14162",
+    "title": "Next-Concept Modeling: Fast, Parallel Coarse-to-Fine Text Generation",
+    "category": "runtime",
+    "url": "https://arxiv.org/abs/2610.14162",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-10-09",
+    "publishedAt": "2026-11-15"
+  },
+  {
+    "id": "2610.11287",
+    "title": "REMORY: Learning Residual Memory for Context Compaction",
+    "category": "agents",
+    "url": "https://arxiv.org/abs/2610.11287",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-10-08",
+    "publishedAt": "2026-12-12"
+  },
+  {
+    "id": "2610.08699",
+    "title": "nanoMuse: An Open-Source Personal Agent for Every Device You Own",
+    "category": "agents",
+    "url": "https://arxiv.org/abs/2610.08699",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-10-06",
+    "publishedAt": "2026-11-16"
+  },
+  {
+    "id": "2609.36136",
+    "title": "Xiaomi-OCR-0 Technical Report",
+    "category": "rl",
+    "url": "https://arxiv.org/abs/2609.36136",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-09-28",
+    "publishedAt": "2026-11-17"
+  },
+  {
+    "id": "2609.33757",
+    "title": "YuE2: Unifying Symbolic and Audio Music Generation at Frontier Quality",
+    "category": "other",
+    "url": "https://arxiv.org/abs/2609.33757",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-09-27",
+    "publishedAt": "2026-11-15"
+  },
+  {
+    "id": "2609.23088",
+    "title": "OmniEdu: Open Foundation Models for Learning and Teaching",
+    "category": "benchmark",
+    "url": "https://arxiv.org/abs/2609.23088",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-09-19",
+    "publishedAt": "2026-11-15"
+  },
+  {
+    "id": "2609.18063",
+    "title": "The Other Half of the Memory Wall: Serving 35B MoEs from SSD with Trained Routing Prediction",
+    "category": "runtime",
+    "url": "https://arxiv.org/abs/2609.18063",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-09-16",
+    "publishedAt": "2026-11-15"
+  },
+  {
+    "id": "2609.05571",
+    "title": "Grounded Skill Synthesis from Code at Scale for Agentic Intelligence",
+    "category": "agents",
+    "url": "https://arxiv.org/abs/2609.05571",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-09-04",
+    "publishedAt": "2026-12-18"
+  },
+  {
+    "id": "2608.23552",
+    "title": "Prime Agent: A Self-Improving RLM Harness",
+    "category": "agents",
+    "url": "https://arxiv.org/abs/2608.23552",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-08-24",
+    "publishedAt": "2026-11-18"
+  },
+  {
+    "id": "2608.22237",
+    "title": "Read Less, Solve More: Token-Efficient Sparse Reading of External Content for AI Agents",
+    "category": "runtime",
+    "url": "https://arxiv.org/abs/2608.22237",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-11-07",
+    "publishedAt": "2026-11-17"
   },
   {
     "id": "2608.16157",
     "title": "FreeToken: Efficient Edge-Native MoE Serving with Bandwidth-Adaptive Execution",
     "category": "runtime",
     "url": "https://arxiv.org/abs/2608.16157",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-08-17",
     "publishedAt": "2026-11-15"
+  },
+  {
+    "id": "2608.15436",
+    "title": "OTel: Building Domain-Specialized Telecom LLM Foundations for Intelligent Networks",
+    "category": "rag",
+    "url": "https://arxiv.org/abs/2608.15436",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-08-15",
+    "publishedAt": "2026-12-13"
+  },
+  {
+    "id": "2608.10450",
+    "title": "Persistent Recursive Worlds Enable Autonomous Software Evolution",
+    "category": "agents",
+    "url": "https://arxiv.org/abs/2608.10450",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-08-12",
+    "publishedAt": "2026-11-17"
+  },
+  {
+    "id": "2607.26056",
+    "title": "INTACT: Isomorphic Intent-to-Action Learning for Search-Free World Models",
+    "category": "other",
+    "url": "https://arxiv.org/abs/2607.26056",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-07-28",
+    "publishedAt": "2026-12-15"
+  },
+  {
+    "id": "2607.23687",
+    "title": "GNM Head: A Generative aNthropometric Model of the human head",
+    "category": "other",
+    "url": "https://arxiv.org/abs/2607.23687",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-07-26",
+    "publishedAt": "2026-12-19"
+  },
+  {
+    "id": "2607.19191",
+    "title": "ABot-World-0: Infinite Interactive World Rollout on a Single Desktop GPU",
+    "category": "runtime",
+    "url": "https://arxiv.org/abs/2607.19191",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-07-22",
+    "publishedAt": "2026-11-30"
+  },
+  {
+    "id": "2607.08168",
+    "title": "MuScriptor: An Open Model for Multi-Instrument Music Transcription",
+    "category": "rl",
+    "url": "https://arxiv.org/abs/2607.08168",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-07-09",
+    "publishedAt": "2026-12-14"
+  },
+  {
+    "id": "2606.31227",
+    "title": "Securing the AI Agent: A Unified Framework for Multi-Layer Agent Red Teaming",
+    "category": "agents",
+    "url": "https://arxiv.org/abs/2606.31227",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-06-30",
+    "publishedAt": "2026-11-26"
+  },
+  {
+    "id": "2606.23050",
+    "title": "Unlimited OCR Works",
+    "category": "runtime",
+    "url": "https://arxiv.org/abs/2606.23050",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-06-22",
+    "publishedAt": "2026-11-15"
+  },
+  {
+    "id": "2606.03748",
+    "title": "Ultralytics YOLO26: Unified Real-Time End-to-End Vision Models",
+    "category": "runtime",
+    "url": "https://arxiv.org/abs/2606.03748",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-06-02",
+    "publishedAt": "2026-11-15"
+  },
+  {
+    "id": "2606.03264",
+    "title": "PaddleOCR-VL-1.6: Expanding the Frontier of Document Parsing with Under-Optimized Region Refinement and Progressive Post-Training",
+    "category": "rl",
+    "url": "https://arxiv.org/abs/2606.03264",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-06-02",
+    "publishedAt": "2026-11-15"
+  },
+  {
+    "id": "2605.31264",
+    "title": "COLLEAGUE.SKILL: Automated AI Skill Generation via Expert Knowledge Distillation",
+    "category": "agents",
+    "url": "https://arxiv.org/abs/2605.31264",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-05-29",
+    "publishedAt": "2026-11-18"
+  },
+  {
+    "id": "2605.23904",
+    "title": "SkillOpt: Executive Strategy for Self-Evolving Agent Skills",
+    "category": "evolution",
+    "url": "https://arxiv.org/abs/2605.23904",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-05-22",
+    "publishedAt": "2026-11-27"
+  },
+  {
+    "id": "2605.12500",
+    "title": "SenseNova-U1: Unifying Multimodal Understanding and Generation with NEO-unify Architecture",
+    "category": "other",
+    "url": "https://arxiv.org/abs/2605.12500",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-05-12",
+    "publishedAt": "2026-11-26"
+  },
+  {
+    "id": "2605.03042",
+    "title": "ARIS: Autonomous Research via Adversarial Multi-Agent Collaboration",
+    "category": "agents",
+    "url": "https://arxiv.org/abs/2605.03042",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-05-04",
+    "publishedAt": "2026-11-15"
+  },
+  {
+    "id": "2604.18394",
+    "title": "OpenGame: Open Agentic Coding for Games",
+    "category": "agents",
+    "url": "https://arxiv.org/abs/2604.18394",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-04-20",
+    "publishedAt": "2026-11-29"
+  },
+  {
+    "id": "2604.14141",
+    "title": "Geometric Context Transformer for Streaming 3D Reconstruction",
+    "category": "runtime",
+    "url": "https://arxiv.org/abs/2604.14141",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-04-15",
+    "publishedAt": "2026-11-21"
+  },
+  {
+    "id": "2604.07429",
+    "title": "GameWorld: Towards Standardized and Verifiable Evaluation of Multimodal Game Agents",
+    "category": "benchmark",
+    "url": "https://arxiv.org/abs/2604.07429",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-04-08",
+    "publishedAt": "2026-11-23"
+  },
+  {
+    "id": "2604.05018",
+    "title": "PaperOrchestra: A Multi-Agent Framework for Automated AI Research Paper Writing",
+    "category": "agents",
+    "url": "https://arxiv.org/abs/2604.05018",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-04-06",
+    "publishedAt": "2026-11-16"
+  },
+  {
+    "id": "2603.23509",
+    "title": "Internal Safety Collapse in Frontier Large Language Models",
+    "category": "agents",
+    "url": "https://arxiv.org/abs/2603.23509",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-03-04",
+    "publishedAt": "2026-12-15"
+  },
+  {
+    "id": "2603.16790",
+    "title": "InCoder-32B: Code Foundation Model for Industrial Scenarios",
+    "category": "other",
+    "url": "https://arxiv.org/abs/2603.16790",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-03-18",
+    "publishedAt": "2026-11-22"
+  },
+  {
+    "id": "2602.15989",
+    "title": "SAM 3D Body: Robust Full-Body Human Mesh Recovery",
+    "category": "other",
+    "url": "https://arxiv.org/abs/2602.15989",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-02-18",
+    "publishedAt": "2026-12-24"
+  },
+  {
+    "id": "2601.23265",
+    "title": "PaperBanana: Automating Academic Illustration for AI Scientists",
+    "category": "agents",
+    "url": "https://arxiv.org/abs/2601.23265",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-01-31",
+    "publishedAt": "2026-12-12"
+  },
+  {
+    "id": "2601.18491",
+    "title": "AgentDoG: A Diagnostic Guardrail Framework for AI Agent Safety and Security",
+    "category": "agents",
+    "url": "https://arxiv.org/abs/2601.18491",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-01-26",
+    "publishedAt": "2026-12-07"
+  },
+  {
+    "id": "2601.15621",
+    "title": "Qwen3-TTS Technical Report",
+    "category": "other",
+    "url": "https://arxiv.org/abs/2601.15621",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-01-22",
+    "publishedAt": "2026-11-18"
+  },
+  {
+    "id": "2512.14692",
+    "title": "Native and Compact Structured Latents for 3D Generation",
+    "category": "other",
+    "url": "https://arxiv.org/abs/2512.14692",
+    "source": "Hugging Face Trending",
+    "originalDate": "2025-12-17",
+    "publishedAt": "2026-11-16"
+  },
+  {
+    "id": "2512.10685",
+    "title": "Sharp Monocular View Synthesis in Less Than a Second",
+    "category": "runtime",
+    "url": "https://arxiv.org/abs/2512.10685",
+    "source": "Hugging Face Trending",
+    "originalDate": "2025-12-11",
+    "publishedAt": "2026-11-21"
+  },
+  {
+    "id": "2512.09882",
+    "title": "Comparing AI Agents to Cybersecurity Professionals in Real-World Penetration Testing",
+    "category": "agents",
+    "url": "https://arxiv.org/abs/2512.09882",
+    "source": "Hugging Face Trending",
+    "originalDate": "2025-12-11",
+    "publishedAt": "2026-12-24"
+  },
+  {
+    "id": "2511.12884",
+    "title": "Agent READMEs: An Empirical Study of Context Files for Agentic Coding",
+    "category": "agents",
+    "url": "https://arxiv.org/abs/2511.12884",
+    "source": "Hugging Face Trending",
+    "originalDate": "2025-11-17",
+    "publishedAt": "2026-11-20"
+  },
+  {
+    "id": "2511.09540",
+    "title": "vMFCoOp: Towards Equilibrium on a Unified Hyperspherical Manifold for Prompting Biomedical VLMs",
+    "category": "other",
+    "url": "https://arxiv.org/abs/2511.09540",
+    "source": "Hugging Face Trending",
+    "originalDate": "2025-11-13",
+    "publishedAt": "2026-12-01"
+  },
+  {
+    "id": "2510.22200",
+    "title": "LongCat-Video Technical Report",
+    "category": "runtime",
+    "url": "https://arxiv.org/abs/2510.22200",
+    "source": "Hugging Face Trending",
+    "originalDate": "2025-10-25",
+    "publishedAt": "2026-11-19"
+  },
+  {
+    "id": "2510.12323",
+    "title": "RAG-Anything: All-in-One RAG Framework",
+    "category": "rag",
+    "url": "https://arxiv.org/abs/2510.12323",
+    "source": "Hugging Face Trending",
+    "originalDate": "2025-10-14",
+    "publishedAt": "2026-11-20"
+  },
+  {
+    "id": "2510.06261",
+    "title": "AlphaApollo: Orchestrating Foundation Models and Professional Tools into a Self-Evolving System for Deep Agentic Reasoning",
+    "category": "agents",
+    "url": "https://arxiv.org/abs/2510.06261",
+    "source": "Hugging Face Trending",
+    "originalDate": "2025-10-06",
+    "publishedAt": "2026-12-16"
+  },
+  {
+    "id": "2509.22186",
+    "title": "MinerU2.5: A Decoupled Vision-Language Model for Efficient High-Resolution Document Parsing",
+    "category": "other",
+    "url": "https://arxiv.org/abs/2509.22186",
+    "source": "Hugging Face Trending",
+    "originalDate": "2025-09-26",
+    "publishedAt": "2026-11-15"
+  },
+  {
+    "id": "2508.19205",
+    "title": "VibeVoice Technical Report",
+    "category": "other",
+    "url": "https://arxiv.org/abs/2508.19205",
+    "source": "Hugging Face Trending",
+    "originalDate": "2025-08-27",
+    "publishedAt": "2026-11-15"
+  },
+  {
+    "id": "2508.16279",
+    "title": "AgentScope 1.0: A Developer-Centric Framework for Building Agentic Applications",
+    "category": "agents",
+    "url": "https://arxiv.org/abs/2508.16279",
+    "source": "Hugging Face Trending",
+    "originalDate": "2025-08-22",
+    "publishedAt": "2026-11-15"
+  },
+  {
+    "id": "2508.06813",
+    "title": "Technical Report: Full-Stack Fine-Tuning for the Q Programming Language",
+    "category": "benchmark",
+    "url": "https://arxiv.org/abs/2508.06813",
+    "source": "Hugging Face Trending",
+    "originalDate": "2025-08-09",
+    "publishedAt": "2026-12-15"
   },
   {
     "id": "2508.03680",
     "title": "Agent Lightning: Train ANY AI Agents with Reinforcement Learning",
     "category": "rl",
     "url": "https://arxiv.org/abs/2508.03680",
+    "source": "Hugging Face Trending",
+    "originalDate": "2025-08-06",
     "publishedAt": "2026-12-27"
+  },
+  {
+    "id": "2508.02739",
+    "title": "Kronos: A Foundation Model for the Language of Financial Markets",
+    "category": "other",
+    "url": "https://arxiv.org/abs/2508.02739",
+    "source": "Hugging Face Trending",
+    "originalDate": "2025-08-02",
+    "publishedAt": "2026-11-15"
+  },
+  {
+    "id": "2507.03009",
+    "title": "PDFMathTranslate: Scientific Document Translation Preserving Layouts",
+    "category": "other",
+    "url": "https://arxiv.org/abs/2507.03009",
+    "source": "Hugging Face Trending",
+    "originalDate": "2025-07-02",
+    "publishedAt": "2026-11-17"
+  },
+  {
+    "id": "2506.13771",
+    "title": "LittleBit: Ultra Low-Bit Quantization via Latent Factorization",
+    "category": "runtime",
+    "url": "https://arxiv.org/abs/2506.13771",
+    "source": "Hugging Face Trending",
+    "originalDate": "2025-05-30",
+    "publishedAt": "2026-11-21"
+  },
+  {
+    "id": "2506.01844",
+    "title": "SmolVLA: A Vision-Language-Action Model for Affordable and Efficient Robotics",
+    "category": "other",
+    "url": "https://arxiv.org/abs/2506.01844",
+    "source": "Hugging Face Trending",
+    "originalDate": "2025-06-03",
+    "publishedAt": "2026-11-18"
+  },
+  {
+    "id": "2504.19413",
+    "title": "Mem0: Building Production-Ready AI Agents with Scalable Long-Term Memory",
+    "category": "rag",
+    "url": "https://arxiv.org/abs/2504.19413",
+    "source": "Hugging Face Trending",
+    "originalDate": "2025-04-28",
+    "publishedAt": "2026-11-15"
+  },
+  {
+    "id": "2504.17249",
+    "title": "Demonstrating Berkeley Humanoid Lite: An Open-source, Accessible, and Customizable 3D-printed Humanoid Robot",
+    "category": "other",
+    "url": "https://arxiv.org/abs/2504.17249",
+    "source": "Hugging Face Trending",
+    "originalDate": "2025-04-24",
+    "publishedAt": "2026-11-30"
+  },
+  {
+    "id": "2504.12451",
+    "title": "One Model to Rig Them All: Diverse Skeleton Rigging with UniRig",
+    "category": "other",
+    "url": "https://arxiv.org/abs/2504.12451",
+    "source": "Hugging Face Trending",
+    "originalDate": "2025-04-17",
+    "publishedAt": "2026-11-25"
+  },
+  {
+    "id": "2503.11576",
+    "title": "SmolDocling: An ultra-compact vision-language model for end-to-end multi-modal document conversion",
+    "category": "other",
+    "url": "https://arxiv.org/abs/2503.11576",
+    "source": "Hugging Face Trending",
+    "originalDate": "2025-03-15",
+    "publishedAt": "2026-11-15"
+  },
+  {
+    "id": "2502.11880",
+    "title": "Bitnet.cpp: Efficient Edge Inference for Ternary LLMs",
+    "category": "runtime",
+    "url": "https://arxiv.org/abs/2502.11880",
+    "source": "Hugging Face Trending",
+    "originalDate": "2025-02-18",
+    "publishedAt": "2026-11-19"
+  },
+  {
+    "id": "2502.06855",
+    "title": "Self-Supervised Prompt Optimization",
+    "category": "other",
+    "url": "https://arxiv.org/abs/2502.06855",
+    "source": "Hugging Face Trending",
+    "originalDate": "2025-02-08",
+    "publishedAt": "2026-12-15"
+  },
+  {
+    "id": "2501.13956",
+    "title": "Zep: A Temporal Knowledge Graph Architecture for Agent Memory",
+    "category": "rag",
+    "url": "https://arxiv.org/abs/2501.13956",
+    "source": "Hugging Face Trending",
+    "originalDate": "2025-01-21",
+    "publishedAt": "2026-11-17"
+  },
+  {
+    "id": "2501.12202",
+    "title": "Hunyuan3D 2.0: Scaling Diffusion Models for High Resolution Textured 3D Assets Generation",
+    "category": "other",
+    "url": "https://arxiv.org/abs/2501.12202",
+    "source": "Hugging Face Trending",
+    "originalDate": "2025-01-22",
+    "publishedAt": "2026-12-17"
+  },
+  {
+    "id": "2412.20138",
+    "title": "TradingAgents: Multi-Agents LLM Financial Trading Framework",
+    "category": "agents",
+    "url": "https://arxiv.org/abs/2412.20138",
+    "source": "Hugging Face Trending",
+    "originalDate": "2024-12-28",
+    "publishedAt": "2026-11-15"
+  },
+  {
+    "id": "2410.17799",
+    "title": "OmniFlatten: An End-to-end GPT Model for Seamless Voice Conversation",
+    "category": "other",
+    "url": "https://arxiv.org/abs/2410.17799",
+    "source": "Hugging Face Trending",
+    "originalDate": "2024-10-23",
+    "publishedAt": "2026-11-16"
+  },
+  {
+    "id": "2408.06072",
+    "title": "CogVideoX: Text-to-Video Diffusion Models with An Expert Transformer",
+    "category": "other",
+    "url": "https://arxiv.org/abs/2408.06072",
+    "source": "Hugging Face Trending",
+    "originalDate": "2024-08-12",
+    "publishedAt": "2026-12-15"
+  },
+  {
+    "id": "2407.17789",
+    "title": "Very Large-Scale Multi-Agent Simulation in AgentScope",
+    "category": "agents",
+    "url": "https://arxiv.org/abs/2407.17789",
+    "source": "Hugging Face Trending",
+    "originalDate": "2024-07-25",
+    "publishedAt": "2026-11-15"
+  },
+  {
+    "id": "2407.16741",
+    "title": "OpenDevin: An Open Platform for AI Software Developers as Generalist Agents",
+    "category": "agents",
+    "url": "https://arxiv.org/abs/2407.16741",
+    "source": "Hugging Face Trending",
+    "originalDate": "2024-07-24",
+    "publishedAt": "2026-11-15"
+  },
+  {
+    "id": "2403.13372",
+    "title": "LlamaFactory: Unified Efficient Fine-Tuning of 100+ Language Models",
+    "category": "runtime",
+    "url": "https://arxiv.org/abs/2403.13372",
+    "source": "Hugging Face Trending",
+    "originalDate": "2024-03-20",
+    "publishedAt": "2026-11-24"
+  },
+  {
+    "id": "2311.07911",
+    "title": "Instruction-Following Evaluation for Large Language Models",
+    "category": "benchmark",
+    "url": "https://arxiv.org/abs/2311.07911",
+    "source": "Hugging Face Trending",
+    "originalDate": "2023-11-14",
+    "publishedAt": "2026-11-27"
+  },
+  {
+    "id": "2310.10688",
+    "title": "A decoder-only foundation model for time-series forecasting",
+    "category": "other",
+    "url": "https://arxiv.org/abs/2310.10688",
+    "source": "Hugging Face Trending",
+    "originalDate": "2023-10-15",
+    "publishedAt": "2026-11-16"
+  },
+  {
+    "id": "2310.04027",
+    "title": "Enhancing Financial Sentiment Analysis via Retrieval Augmented Large Language Models",
+    "category": "rag",
+    "url": "https://arxiv.org/abs/2310.04027",
+    "source": "Hugging Face Trending",
+    "originalDate": "2023-10-06",
+    "publishedAt": "2026-11-23"
+  },
+  {
+    "id": "2309.06180",
+    "title": "Efficient Memory Management for Large Language Model Serving with PagedAttention",
+    "category": "runtime",
+    "url": "https://arxiv.org/abs/2309.06180",
+    "source": "Hugging Face Trending",
+    "originalDate": "2023-09-12",
+    "publishedAt": "2026-11-15"
+  },
+  {
+    "id": "2305.10973",
+    "title": "Drag Your GAN: Interactive Point-based Manipulation on the Generative Image Manifold",
+    "category": "other",
+    "url": "https://arxiv.org/abs/2305.10973",
+    "source": "Hugging Face Trending",
+    "originalDate": "2023-05-18",
+    "publishedAt": "2026-11-22"
+  },
+  {
+    "id": "2203.15556",
+    "title": "Training Compute-Optimal Large Language Models",
+    "category": "benchmark",
+    "url": "https://arxiv.org/abs/2203.15556",
+    "source": "Hugging Face Trending",
+    "originalDate": "2022-03-29",
+    "publishedAt": "2026-11-30"
+  },
+  {
+    "id": "2006.15704",
+    "title": "PyTorch Distributed: Experiences on Accelerating Data Parallel Training",
+    "category": "runtime",
+    "url": "https://arxiv.org/abs/2006.15704",
+    "source": "Hugging Face Trending",
+    "originalDate": "2020-06-29",
+    "publishedAt": "2026-11-16"
+  },
+  {
+    "id": "1910.03771",
+    "title": "HuggingFace's Transformers: State-of-the-art Natural Language Processing",
+    "category": "other",
+    "url": "https://arxiv.org/abs/1910.03771",
+    "source": "Hugging Face Trending",
+    "originalDate": "2019-10-09",
+    "publishedAt": "2026-11-15"
   }
 ]

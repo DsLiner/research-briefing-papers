@@ -1,0 +1,22 @@
+{
+  "id": "2611.30844",
+  "title": "DyLoMo-DiT: Dynamic Looped Mixture-of-Experts Diffusion Transformers",
+  "category": "runtime",
+  "url": "https://arxiv.org/abs/2611.30844",
+  "source": "Hugging Face Trending",
+  "originalDate": "2026-11-23",
+  "publishedAt": "2026-12-21",
+  "summary": "이 연구는 DiT의 품질을 높일 때 파라미터 저장량과 연산량이 함께 커지는 문제를, 같은 가중치를 반복 사용하면서 토큰별 희소 전문가를 고르는 방식으로 완화할 수 있는지를 묻는다. DyLoMo-DiT는 중간 m개 층을 잡음 수준에 따라 r(t)번 반복하고 각 residual 쓰기를 1/r로 줄이며, multi-head router가 각 head에서 E개 중 top-k 전문가와 항상 켜진 shared expert를 결합한다. 저자들은 ImageNet-256의 동일 파라미터·연산 예산에서 DiT 대비 FID를 11–24%, 자체 DiT-MoE 재현 대비 36–56% 낮췄고, 1024² 텍스트-이미지 모델은 GenEval 0.714로 FLUX.1-schnell의 0.673을 넘으면서 토큰당 활성 파라미터는 1.05B 대 12B였다고 보고한다. 해석하면 이득은 단순 반복보다 저잡음 단계에 반복 연산을 집중하고 전문가를 세분화한 결합에서 크다; 다만 고정 pass schedule로 학습한 모델은 같은 schedule로 실행해야 하며, 여러 schedule을 허용한 학습은 2-pass 기준 FID가 4.36에서 4.68로 약 7% 나빠졌다고 저자들이 보고한다.",
+  "steps": [
+    "VAE latent와 timestep·class 조건을 adaLN-Zero로 주입해 앞쪽 물리 층을 통과시킨다.",
+    "중간 m개 층을 r(t)번 가중치 공유 반복하며, 저잡음 3회·고잡음 1회로 연산을 배분한다.",
+    "각 head가 E개 중 top-k 전문가와 shared expert를 합쳐 noise와 variance를 예측한다."
+  ],
+  "guide": {
+    "question": "AI 모델을 키우지 않고 그림 품질을 높이려면?",
+    "answer": "그림의 윤곽이 잡힌 뒤에 같은 계산 단계를 여러 번 반복해 세부를 다듬습니다. 이미지의 각 부분에 필요한 기능만 골라 쓰자 같은 계산량으로 더 정교한 그림을 만들었습니다.",
+    "example": "그림을 그릴 때는 배경과 얼굴에 똑같이 시간을 쓰지 않습니다. 먼저 구도를 잡고, 마지막에 눈매나 머리카락처럼 섬세한 곳을 같은 붓으로 여러 번 다듬습니다.",
+    "finding": "ImageNet 256×256 실험에서 모델 크기와 계산량을 맞췄을 때 실제 이미지와 생성 이미지의 분포 차이(FID)가 기존 DiT보다 11~24% 작았습니다.",
+    "limit": "그림을 만들 때마다 반복 횟수를 바꿀 수 있게 훈련하자 처음부터 두 번씩 반복하도록 훈련했을 때보다 화질 지표가 나빠졌습니다."
+  }
+}

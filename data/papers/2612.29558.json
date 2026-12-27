@@ -1,0 +1,22 @@
+{
+  "id": "2612.29558",
+  "title": "ActionMeshV2: Self-Supervised 3D Shape Factorization for Long 4D Generation",
+  "category": "other",
+  "url": "https://arxiv.org/abs/2612.29558",
+  "source": "Hugging Face Trending",
+  "originalDate": "2026-12-17",
+  "publishedAt": "2026-12-22",
+  "summary": "이 연구는 긴 단안 영상에서도 물체의 3D 정체성과 표면 일관성을 유지하며 동작을 생성할 수 있는지를 묻는다. 저자들은 첫 프레임의 3D 자산을 고정 identity와 128개 변형 노드로 분리하고, 영상 특징을 조건으로 rectified-flow 확산 모델이 프레임별 노드 자세를 생성하는 ActionMeshV2를 제안한다. 저자 보고에 따르면 ActionBench의 16프레임 단일 카메라 조건에서 mesh CD-4D/CD-3D/CD-M은 0.063/0.056/0.113이며, 동일 TripoSG 자산을 쓰는 ActionMesh보다 11배 빠른 8초로 측정됐다. 다만 고정된 단일 reference shape를 쓰므로 위상 변화나 새 부위의 출현은 모델링하지 못한다.",
+  "steps": [
+    "첫 프레임 3D 자산을 VecSet latent와 128개 변형 노드로 바꾸고 고정 identity를 뽑는다.",
+    "영상 특징과 고정 identity를 조건으로 rectified-flow 모델이 프레임별 노드 자세를 생성한다.",
+    "mesh는 고정 topology로 skinning하고 3D Gaussian은 identity와 자세를 결합해 복원한다."
+  ],
+  "guide": {
+    "question": "긴 영상에서도 3D 캐릭터의 모양을 유지하며 움직일 수 있을까?",
+    "answer": "ActionMeshV2는 첫 프레임의 정체성 정보와 시간에 따라 달라지는 변형 노드를 분리한다. 이후 영상의 움직임만 노드 자세로 생성해 같은 3D 자산을 프레임마다 일관되게 복원한다.",
+    "example": "가상 예시: 장난감 로봇이 걷는 영상을 만들 때 몸체 모양은 고정 보관하고, 팔·다리의 자세 변화만 매 프레임 갱신해 동일한 로봇으로 보이게 하는 방식이다.",
+    "finding": "저자들은 128개 합성 객체·16프레임·단일 카메라 ActionBench에서, 같은 TripoSG reference mesh를 쓰는 ActionMesh와 비교했다. ActionMeshV2의 CD-4D/CD-3D/CD-M은 0.063/0.056/0.113으로 0.066/0.057/0.128보다 낮았고, H100 한 장의 end-to-end 시간은 8초 대 91초로 보고됐다.",
+    "limit": "이 수치는 합성 객체와 정해진 benchmark 조건의 저자 보고이므로 실제 촬영 환경 전반으로 일반화할 수 없다. 또한 고정 reference shape 때문에 찢어짐·분리·새 부위 출현 같은 topology 변화는 표현하지 못한다."
+  }
+}

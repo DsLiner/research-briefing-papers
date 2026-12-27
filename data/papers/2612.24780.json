@@ -1,0 +1,22 @@
+{
+  "id": "2612.24780",
+  "title": "Unlimited SVG Works: Trace On - Projection of Visual Worlds into SVG-Anything",
+  "category": "rl",
+  "url": "https://arxiv.org/abs/2612.24780",
+  "source": "Hugging Face Trending",
+  "originalDate": "2026-12-15",
+  "publishedAt": "2026-12-17",
+  "summary": "이 연구는 복잡한 장면을 픽셀이나 설명문이 아니라 실행 가능한 SVG 프로그램으로 얼마나 충실하고 구조적으로 복원할 수 있는지를 묻는다. Unlimited SVG는 DeepEncoder와 3B MoE 디코더를 쓰고, 렌더링된 후보를 RGB 유사도로 검증해 양성은 교차엔트로피, 음성은 비우도 학습에 넣는 재귀 개선 순환 뒤 RGB·OCR 보상의 PPO를 적용한다. 저자들은 Unlimited SVG Bench에서 68.6점을 보고해 Claude Opus 5.5의 46.6을 앞섰지만, 해석상 렌더링 유사성이 높아도 객체 의미나 부분–전체 관계를 이해했다고 단정할 수는 없다.",
+  "steps": [
+    "주석된 이미지–SVG 쌍으로 DeepEncoder와 MoE 디코더를 먼저 학습해 입력 영상에서 실행 가능한 SVG 코드를 생성한다.",
+    "인터넷 영상에서 후보 SVG를 만들고 다시 렌더링한 뒤, 원본과의 RGB 유사도로 양성·음성 표본을 나눈다.",
+    "양성 표본은 교차엔트로피로 강화하고 음성 표본은 비우도 학습으로 억제하며, RGB·OCR 보상의 강화학습까지 적용해 다음 반복 모델을 갱신한다."
+  ],
+  "guide": {
+    "question": "사진을 편집 가능한 선과 도형으로 바꿀 수 있을까?",
+    "answer": "AI가 선과 도형, 글자의 위치를 코드로 적은 뒤 그 코드를 그림으로 펼쳐 원본과 비교합니다. 비슷하게 그린 예와 실패한 예를 모두 학습해 복잡한 장면을 더 정밀하게 옮겼습니다.",
+    "example": "행사 포스터를 다시 만들 때 배경과 제목, 아이콘이 각각 별도의 도형이라면 다른 부분은 그대로 두고 날짜만 바꿀 수 있습니다.",
+    "finding": "이미지 500장을 사용한 Unlimited SVG Bench에서 연구 모델은 68.6점을 받았습니다. 같은 평가에서 Claude Opus 5.5는 46.6점, GPT-6.2 Astra는 77.7점이었습니다.",
+    "limit": "눈으로 비슷하게 보이더라도 AI가 어떤 선들이 하나의 물체를 이루는지까지 제대로 이해했다고 단정할 수 없습니다."
+  }
+}

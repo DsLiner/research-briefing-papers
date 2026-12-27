@@ -1,0 +1,22 @@
+{
+  "id": "2612.11222",
+  "title": "Seoul Drive Model: Turning Real-World Streets into Programmable Driving Worlds",
+  "category": "agents",
+  "url": "https://arxiv.org/abs/2612.11222",
+  "source": "Hugging Face Trending",
+  "originalDate": "2026-12-07",
+  "publishedAt": "2026-12-09",
+  "summary": "이 연구는 실제 도시의 외관뿐 아니라 신호·교통량·운전자 반응까지 접지한 프로그램 가능한 주행 세계를 만들 수 있는지 묻는다. Seoul Drive Model은 server agent가 자연어 요청을 교통 시뮬레이터 프로그램으로 바꾸고 client agent들이 관찰에 따라 반응하게 하며, 상태·거리 조건부 video DiT와 Consensus Cache가 임의 차량·시점의 일관된 영상을 생성한다. 저자 보고에 따르면 Seoul-Request-Bench에서 사건·인과·물리 통과율이 각각 0.781·0.762·0.633으로, 최고 비교 모델의 0.529·0.594·0.383을 웃돌았다. 저자들은 차선 지도·신호·교통량·근접 street-view가 없는 도시에는 적용이 어렵고, 검출된 3D box 오류가 차량의 갑작스러운 출현·소멸을 만들 수 있다고 밝힌다.",
+  "steps": [
+    "server agent가 자연어 what-if 요청을 실행 프로그램으로 만들고 서울의 지도·신호·교통량 상태에 적용한다.",
+    "client agent들이 관찰만으로 제동·차선 변경 등을 선택하며 simulator의 공유 world state를 갱신한다.",
+    "Video DiT가 state·street view·Consensus Cache를 결합해 지정 차량과 시점의 일관된 주행 영상을 생성한다."
+  ],
+  "guide": {
+    "question": "서울 도로에 구급차가 오면 차들은 어떻게 비켜설까?",
+    "answer": "실제 도로와 신호, 교통량 자료로 가상 도로를 만들고 각 차가 주변 상황에 반응하도록 합니다. 서로 다른 차량의 시점에서도 같은 사건이 어떻게 이어지는지 영상으로 보여 줍니다.",
+    "example": "교차로에 구급차가 들어오는 상황을 요청합니다. 앞차가 언제 옆으로 움직였는지 구급차 운전석과 옆 차선에서 번갈아 살펴봅니다.",
+    "finding": "Seoul-Request-Bench의 사건 구현 통과율은 Seoul Drive Model이 78.1%, 비교 모델 Cosmos3-Nano가 52.9%였습니다. 물리 조건 통과율은 각각 63.3%와 38.3%였습니다.",
+    "limit": "차선과 교통량 자료가 없는 지역에서는 구현이 어렵고, 실제 운전자가 같은 방식으로 대응하리라는 보장은 없습니다."
+  }
+}

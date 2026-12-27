@@ -1,0 +1,22 @@
+{
+  "id": "2612.29408",
+  "title": "AutoCV-Bench: Can Frontier Models Autonomously Solve Computer Vision Problems?",
+  "category": "benchmark",
+  "url": "https://arxiv.org/abs/2612.29408",
+  "source": "Hugging Face Trending",
+  "originalDate": "2026-12-18",
+  "publishedAt": "2026-12-19",
+  "summary": "이 연구는 frontier model이 개별 이미지를 직접 맞히는 대신 실제 컴퓨터 비전 시스템을 자율적으로 설계·학습·개선할 수 있는지를 평가한다. 저자들은 6개 응용 도메인, 77개 공개 데이터셋에서 46개 문제를 구성하고, 모델 하나가 전 과정을 수행하는 Independent CV Agent와 고정 coding implementer를 지휘하는 CV Expert를 동일한 숨은 test label·R1–R3 예산 아래 비교한다. 저자 보고에 따르면 위임은 평균 점수를 68.9에서 69.5로 높이면서 token 비용을 59% 줄였고, 낮은 성과 run의 75%도 적절한 specialist family를 골랐지만 domain shift·noisy label·훈련형 multi-model pipeline은 여전히 어려웠다. 해석상 이 결과는 엄선된 46개 문제와 고정 구현자·예산에서의 공학 능력 평가이며, 모든 CV 개발 업무로 바로 일반화되지는 않는다.",
+  "steps": [
+    "85개 응용 후보를 선별하고 인간 전문가 해법·검토를 거쳐 46개 CV 문제를 확정한다.",
+    "평가 모델 단독 Agent와 평가 모델 planner·고정 coding agent 조합을 같은 예산에서 실행한다.",
+    "숨긴 test label로 점수·비용·방법 선택·시각 검사·실패 유형을 인간 reference와 비교한다."
+  ],
+  "guide": {
+    "question": "사진을 판별하는 AI를 다른 AI가 만들 수 있을까?",
+    "answer": "AI가 이미지 분석 방법을 설계하고 코딩을 다른 AI에 맡기자 혼자 개발할 때보다 비용이 줄고 평균 점수도 조금 올랐습니다. 적절한 도구를 고르고도 낯선 사진에서는 자주 막혔습니다.",
+    "example": "공장에서 흠집을 찾는 프로그램을 만듭니다. 한 AI는 어떤 부분을 확대해 볼지 정하고, 다른 AI는 이를 코드로 옮겨 실제 사진으로 시험합니다.",
+    "finding": "AutoCV-Bench 6개 분야 46개 문제에서 구현을 위임하자 평균 점수는 68.9점에서 69.5점으로 올랐고, 개발 중 AI의 글 처리 비용은 59% 줄었습니다.",
+    "limit": "코딩을 맡는 AI와 개발 예산을 고정한 실험입니다. 구현 담당을 바꿔도 비용이 같은 폭으로 줄어든다고 단정할 수 없습니다."
+  }
+}

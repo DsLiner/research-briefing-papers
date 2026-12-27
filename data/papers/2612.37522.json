@@ -1,0 +1,22 @@
+{
+  "id": "2612.37522",
+  "title": "Whole-Body Coordination in Mobile Manipulation: When, How, and to What End?",
+  "category": "other",
+  "url": "https://arxiv.org/abs/2612.37522",
+  "source": "Hugging Face Trending",
+  "originalDate": "2026-12-22",
+  "publishedAt": "2026-12-25",
+  "summary": "이 조사 연구는 이동형 매니퓰레이터에서 몸체와 팔의 협응이 언제 필요하고, 어떤 기능으로 구현되며, 무엇을 개선하는지를 체계화한다. 저자들은 특정 모듈 경계가 아니라 Planning–Acting–Controlling 기능으로 문헌을 묶고, 데이터·표현·일반ist agent와 robotics specialist 관점을 비교한다. 42개 benchmark 중 task success는 40개가 보고했지만 collision은 7개, stability는 4개뿐이라는 것이 저자 집계다. 서로 다른 설정의 보고치를 모은 survey이므로 그림의 비교선을 협응 자체의 인과 효과로 해석할 수 없다.",
+  "steps": [
+    "문헌의 협응 문제를 언제 필요한가, 어떻게 달성하는가, 어떤 이득이 있는가로 나눈다.",
+    "방법을 Planning, Acting, Controlling 기능과 데이터·처리·표현·embodiment 축으로 재분류한다.",
+    "42개 benchmark의 성능·안전·일반화 지표와 응용·과제를 대조해 평가 공백을 찾는다."
+  ],
+  "guide": {
+    "question": "이동 로봇은 언제 몸과 팔을 함께 움직여야 할까?",
+    "answer": "문을 더 넓게 열거나 reach를 유지하려면 바퀴 달린 몸체의 자세와 팔 동작을 따로가 아니라 함께 계획·실행·제어해야 한다. 이 survey는 이를 Planning, Acting, Controlling의 세 기능으로 정리한다.",
+    "example": "예를 들어 냉장고 문을 여는 로봇이 처음 선 자리에서 팔만 당기면 곧 팔 길이가 부족해진다. 몸을 조금 뒤로 옮기면서 손잡이를 계속 잡고 당기면 더 큰 각도로 열 수 있다.",
+    "finding": "저자 집계 42개 benchmark 중 40개(95.2%)가 task success, 23개가 partial progress, 16개가 time을 보고했다. 반면 collision은 7개(16.7%), stability는 4개(9.5%)뿐이었고, success를 보고한 40개 중 29개는 두 안전 지표를 모두 보고하지 않았다.",
+    "limit": "서로 다른 로봇·과제·프로토콜에서 보고된 수치를 모은 조사라 협응의 순수한 인과 효과를 분리하지 못한다. Figure 1의 7개 capability 중 직접 paired result가 있는 것은 3개뿐이며, 문헌 누락과 보고 편향의 가능성도 있다."
+  }
+}

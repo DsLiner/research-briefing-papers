@@ -1,0 +1,22 @@
+{
+  "id": "2610.22732",
+  "title": "TokenEconomizer: Experience-Driven Black-Box Cost Control for Coding Agents",
+  "category": "agents",
+  "url": "https://arxiv.org/abs/2610.22732",
+  "source": "Hugging Face Trending",
+  "originalDate": "2026-10-16",
+  "publishedAt": "2026-11-15",
+  "summary": "TokenEconomizer는 같은 프로젝트에서 코딩 에이전트를 반복 사용할 때 이전 작업 기록을 활용해 자주 낭비되는 토큰을 줄이는 외부 제어기입니다.",
+  "steps": [
+    "작업 이력에서 반복되는 환경별 낭비를 찾음",
+    "짧은 작업 지침을 주입하고 관련 없는 도구를 줄임",
+    "실패가 되풀이될 때 개입해 토큰 비용과 성공률을 비교"
+  ],
+  "guide": {
+    "question": "코딩 AI의 반복 실수를 줄이면 비용도 줄어들까?",
+    "answer": "TokenEconomizer는 이전 작업 기록에서 불필요한 도구와 반복되는 실패를 찾습니다. 연구진은 작업 성공률을 비슷하게 유지하며 입력과 출력에 드는 비용을 줄였다고 보고했습니다.",
+    "example": "한 프로젝트에서 매번 같은 명령어로 시험 실행에 실패한다면, 다음 작업을 시작할 때 성공한 명령어를 미리 알려 줍니다.",
+    "finding": "SWE-bench 저장소별 연속 과업에서 저자 보고 평균 토큰 비용이 18.4~30.9% 줄고 성공률은 비슷했습니다.",
+    "limit": "같은 프로젝트에서 여러 작업을 이어 간 결과라 첫 작업에서도 같은 절감 효과를 기대하기는 어렵습니다."
+  }
+}

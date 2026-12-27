@@ -1,0 +1,22 @@
+{
+  "id": "2506.01844",
+  "title": "SmolVLA: A Vision-Language-Action Model for Affordable and Efficient Robotics",
+  "category": "other",
+  "url": "https://arxiv.org/abs/2506.01844",
+  "source": "Hugging Face Trending",
+  "originalDate": "2025-06-03",
+  "publishedAt": "2026-11-18",
+  "summary": "연구 질문은 단일 GPU 학습과 일반 소비자 GPU·CPU 배포가 가능한 소형 VLA가 대형 VLA 수준의 로봇 조작 성능과 반응성을 낼 수 있는가이다. SmolVLA는 compact VLM의 앞 N개 층, 상태·영상·언어 토큰, 교차·자기 주의 Action Expert와 flow matching을 결합하고 비동기 PolicyServer로 action prediction과 execution을 분리한다. 저자 보고로 LIBERO에서 교차·자기 주의 조합은 평균 85.5% 성공률을 기록했고 최대 10배 큰 VLA와 비교 가능한 성능을 보였다. 한계로 사전학습은 단일 SO100 embodiment와 약 23K trajectory에 집중돼 cross-embodiment 일반화가 제한된다.",
+  "steps": [
+    "지시·RGB·로봇 상태를 compact VLM의 초기 N개 층과 projector로 공동 토큰화한다",
+    "Action Expert가 VLM 특징과 noisy action을 교차·자기 주의로 처리해 flow-matching action chunk를 생성한다",
+    "RobotClient가 queue를 실행하는 동안 PolicyServer가 새 observation의 chunk를 비동기 계산해 병합한다"
+  ],
+  "guide": {
+    "question": "작은 AI로도 로봇 팔을 부드럽게 움직일 수 있을까?",
+    "answer": "작은 AI가 카메라 화면과 지시를 읽고 동작을 묶어서 계획합니다. 로봇이 한 동작을 하는 동안 다음 동작을 미리 계산해 멈춰서 기다리는 시간을 줄였습니다.",
+    "example": "식탁을 차릴 때 한 손으로 접시를 놓으면서 다음에 집을 컵의 위치를 미리 살피면, 접시를 내려놓은 뒤 바로 컵으로 손을 뻗을 수 있습니다.",
+    "finding": "로봇 조작 시뮬레이션인 LIBERO에서 평균 성공률은 85.5%였습니다. 연구진은 최대 10배 큰 모델과 견줄 만한 성능을 보고했습니다.",
+    "limit": "초기 훈련은 한 종류의 로봇 팔에 집중해 구조가 다른 로봇에서도 같은 성능을 낼지는 추가 확인이 필요합니다."
+  }
+}

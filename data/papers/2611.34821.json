@@ -1,0 +1,22 @@
+{
+  "id": "2611.34821",
+  "title": "LoopTitan: What Does Parameter Revisit Buy a Mixture-of-Experts?",
+  "category": "runtime",
+  "url": "https://arxiv.org/abs/2611.34821",
+  "source": "Hugging Face Trending",
+  "originalDate": "2026-11-25",
+  "publishedAt": "2026-11-29",
+  "summary": "연구 질문은 Looped MoE 성능 향상에서 parameter revisit 자체의 순효과가 얼마인가이다. 저자들은 저장 파라미터·FLOPs·KV cache를 맞춘 non-revisit control을 만들고 형상·전문가 배치·residual scaling·revisit을 순차 분해해 AdamW와 Muon에서 비교했다. 저자 보고상 1.3B 모델을 5B 토큰으로 학습했을 때 AdamW의 전체 recipe는 6.3 mBPB를 줄였지만 non-revisit control은 7.0 mBPB를 줄였고, 추가 계산 실험의 deeper control은 extra visit 이득의 90.2%를 재현했다. 해석상 이득은 주로 형상·옵티마이저·추가 계산에서 왔지만, 고정 visit·최대 3.0B·단일 데이터셋 조건이며 다중 시드 모델도 9개뿐이라 더 큰 규모와 다운스트림 과제는 미확인이다.",
+  "steps": [
+    "표준 MoE와 looped recipe의 저장 파라미터·학습 FLOPs·KV cache를 맞추고 동일 깊이의 비재방문 통제군을 구성한다.",
+    "형상 변경, 전문가 배치, residual scaling, parameter revisit을 순서대로 누적하며 두 옵티마이저의 test mBPB를 비교한다.",
+    "추가 visit은 같은 계산량의 독립 층 통제군과 다시 비교해 revisit 효과만 분리하고 LoopTitan-Base를 기준선으로 제안한다."
+  ],
+  "guide": {
+    "question": "AI가 같은 계산 단계를 반복하면 더 똑똑해질까?",
+    "answer": "모델 크기와 계산량을 맞춰 비교하자 같은 부분을 반복해서 쓰는 것 자체의 효과는 작았습니다. 계산 단계를 어떻게 배치하고 학습 중 얼마나 크게 고치는지가 성능 차이를 더 잘 설명했습니다.",
+    "example": "같은 교재를 두 번 본 학생과 두 권을 한 번씩 본 학생의 성적을 비교할 때, 공부 시간과 문제 수도 같게 맞춰 보는 셈입니다.",
+    "finding": "Muon 학습법으로 계산량과 모델 크기를 맞추자, 반복 없이 층을 더 쌓은 모델도 한 번 더 반복한 모델이 얻은 성능 개선의 90.2%를 재현했습니다.",
+    "limit": "한 종류의 학습 자료와 최대 30억 매개변수 모델을 썼습니다. 더 큰 모델에서 다양한 문제를 풀 때도 같은 결론이 나올지는 모릅니다."
+  }
+}

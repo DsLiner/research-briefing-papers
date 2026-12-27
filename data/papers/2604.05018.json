@@ -1,0 +1,22 @@
+{
+  "id": "2604.05018",
+  "title": "PaperOrchestra: A Multi-Agent Framework for Automated AI Research Paper Writing",
+  "category": "agents",
+  "url": "https://arxiv.org/abs/2604.05018",
+  "source": "Hugging Face Trending",
+  "originalDate": "2026-04-06",
+  "publishedAt": "2026-11-16",
+  "summary": "연구 질문은 아이디어 요약과 실험 로그처럼 정형화되지 않은 사전 자료를, 충실한 문헌 검토와 시각자료를 포함한 투고용 논문으로 자동 변환할 수 있는가이다. PaperOrchestra는 Outline Agent가 계획을 만든 뒤 Plotting Agent와 Literature Review Agent를 병렬 실행하고, Section Writing Agent가 초안을 통합한 후 Content Refinement Agent가 모의 심사 피드백으로 반복 개선한다. 저자 보고로 문헌 검토 품질의 절대 승률 격차는 50~68%포인트, 전체 원고 품질은 14~38%포인트였지만, PaperWritingBench가 기존 논문 200편에서 역설계된 자료라는 점은 실제 신규 연구 작성으로의 일반화에서 고려해야 한다.",
+  "steps": [
+    "사전 연구 자료에서 구조화된 논문 계획을 만든다",
+    "도식 생성과 검증된 문헌 검색을 병렬 수행한다",
+    "전체 초안을 작성하고 모의 동료평가로 반복 개선한다"
+  ],
+  "guide": {
+    "question": "흩어진 연구 자료를 AI가 논문으로 엮을 수 있을까?",
+    "answer": "AI들이 개요 작성, 문헌 조사, 그림 제작과 집필을 나눠 맡고 모의 심사로 원고를 다듬습니다. 평가자들은 다른 자동 집필 도구가 쓴 글보다 이 원고를 더 자주 골랐습니다.",
+    "example": "실험 결과가 담긴 표와 연구 메모를 건네면 한 AI가 비교 그래프를 그리고 다른 AI가 관련 논문을 찾아 차이점을 설명합니다.",
+    "finding": "기존 논문 200편을 토대로 만든 평가에서 다른 방법과 비교한 승률 차이는 문헌 검토에서 50~68%포인트, 전체 원고에서 14~38%포인트였습니다.",
+    "limit": "사람이 직접 쓴 논문과는 아직 품질 차이가 있고, 외부 도구로 그린 그림에는 사실과 다른 내용이 들어갈 수 있습니다."
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "id": "2610.35698",
+  "title": "From Self-Confidence to Statistical Accuracy: Scaling Human-in-the-Loop Evaluation with Direct and LLM-Assisted Auditing",
+  "category": "benchmark",
+  "url": "https://arxiv.org/abs/2610.35698",
+  "source": "arXiv",
+  "originalDate": "2026-10-27",
+  "publishedAt": "2026-10-30",
+  "summary": "모델 확신도를 층화 표본 추출에 활용하고 LLM 판정 오류를 보정해, 동일 사람 평가 예산에서 정확도 추정 오차를 비교할 수 있다.",
+  "steps": [
+    "모델 확신도로 표본 층화",
+    "일부를 사람으로 감사하고 판정 오류 보정",
+    "예산별 전체 정확도 추정 오차 비교"
+  ],
+  "guide": {
+    "question": "AI 답변을 일부만 채점해도 정답률을 알까?",
+    "answer": "AI가 얼마나 확신하는지에 따라 답을 나누고 각 묶음에서 일부를 뽑아 사람이 채점합니다. 묶음 크기가 크게 다를 때는 크기에 비례해 뽑아야 오차가 작았습니다.",
+    "example": "답변 열 개 중 아홉 개가 자신 있는 답이었다면, 검토할 답도 같은 비율로 뽑습니다. 자신 있는 답도 실제로 맞았는지 사람이 확인합니다.",
+    "finding": "MMLU-Pro·MMMU-Pro에서 불균형한 층에 비례 배정하면 균등 배정보다 추정 오차가 줄었습니다. 판정자 방식으로 라벨을 절감한 모델 조합은 일부였습니다.",
+    "limit": "다른 AI에 채점을 맡겨 사람의 검토량을 줄일 수 있었던 조합은 일부에 그쳤습니다."
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "id": "2606.03748",
+  "title": "Ultralytics YOLO26: Unified Real-Time End-to-End Vision Models",
+  "category": "runtime",
+  "url": "https://arxiv.org/abs/2606.03748",
+  "source": "Hugging Face Trending",
+  "originalDate": "2026-06-02",
+  "publishedAt": "2026-11-15",
+  "summary": "연구 질문은 실시간 비전 모델에서 NMS·무거운 DFL 헤드·긴 학습·소형 객체의 양성 할당 누락을 동시에 줄일 수 있는가이다. YOLO26은 NMS 없는 종단간 추론용 이중 헤드와 DFL 제거를 채택하고, MuSGD·Progressive Loss·STAL을 결합해 검출·분할·자세·분류·회전 검출을 한 계열로 지원한다. 저자 보고로 COCO에서 40.9~57.5 mAP와 T4 TensorRT 1.7~11.8ms 지연시간, YOLOE-26x는 LVIS minival 텍스트 프롬프트에서 40.6 AP를 기록했지만 다른 하드웨어와 실제 전처리 포함 종단간 지연은 별도 검증이 필요하다.",
+  "steps": [
+    "NMS-free 이중 헤드와 경량 회귀 구조를 구성한다",
+    "MuSGD·Progressive Loss·STAL로 다중 작업 모델을 학습한다",
+    "COCO·LVIS에서 정확도와 T4 TensorRT 지연시간을 함께 비교한다"
+  ],
+  "guide": {
+    "question": "사진 속 자동차 한 대에 표시가 왜 여러 개 뜰까?",
+    "answer": "AI는 같은 물체를 여러 곳에서 찾아 표시를 겹쳐 그릴 수 있습니다. YOLO26은 물체당 한 번만 표시하도록 훈련해, 사용 시 중복 표시를 따로 지우는 단계를 없앴습니다.",
+    "example": "주차장 사진에서 자동차 한 대를 둘러싼 사각형 후보를 여럿 그려 보며 연습한 뒤, 실제로는 가장 알맞은 사각형 하나를 바로 그리게 합니다.",
+    "finding": "저자 보고 COCO에서 40.9~57.5 mAP, 같은 규모의 YOLO11보다 AP 1.6~2.8점 향상했습니다.",
+    "limit": "중복을 정리하는 단계가 없어져도 서로 겹친 물체의 개수를 언제나 정확히 센다는 보장은 없습니다."
+  }
+}

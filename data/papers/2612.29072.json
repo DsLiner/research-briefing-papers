@@ -1,0 +1,22 @@
+{
+  "id": "2612.29072",
+  "title": "PEAR-Go: Learning to Use Robots Efficiently",
+  "category": "rl",
+  "url": "https://arxiv.org/abs/2612.29072",
+  "source": "Hugging Face Trending",
+  "originalDate": "2026-12-18",
+  "publishedAt": "2026-12-19",
+  "summary": "이 연구는 이진 성공 보상으로 로봇 사용 에이전트를 강화학습할 때 실패의 진행도와 과도한 추론 길이를 구분하지 못해 생기는 비용을 줄일 수 있는지 묻는다. 저자들은 시연을 gripper action 기준의 원자 작업과 12,492개 시작 상태로 나누고, turn별 Thinking Allowance Reward(TAR)와 추론 시 Action-aware Context Dropping(ACD)을 결합한 PEAR-Go를 제안한다. 저자 보고에 따르면 16×B200에서 약 3,000 GPU-hour를 사용해 LIBERO 성공률 76.5%를 기록했고 PEAR의 73.4%보다 높았으며, 생성 토큰은 78% 줄었다; RoboLab-120에서는 20.4%에서 26.8%로 오르며 토큰은 80% 감소했다. 다만 cold start는 기본 모델이 원자 작업에서 일부 성공할 수 있어야 하고 계산된 action latency는 실제 로봇 운동·prompt processing을 제외하므로 실시간성의 일반적 보장으로 해석하면 안 된다.",
+  "steps": [
+    "시연을 gripper close/open 경계에서 원자 작업으로 자르고 중간 상태를 RL 시작점으로 쓴다.",
+    "turn별 허용 길이(첫 turn 3.5k, 이후 1k)를 넘은 추론만 TAR 보상에서 할인한다.",
+    "ACD가 완료 하위 작업의 추론·영상을 버리고 LIBERO와 RoboLab에서 비용·성공률을 잰다."
+  ],
+  "guide": {
+    "question": "로봇이 더 짧게 생각하고도 일을 잘할 수 있을까?",
+    "answer": "긴 작업을 작은 동작으로 쪼개 하나씩 연습시키고, 성공했어도 지나치게 오래 고민하면 보상을 줄였습니다. 로봇은 더 짧은 설명으로 계획을 세우면서 더 자주 성공했습니다.",
+    "example": "컵을 찬장에 넣는 연습을 합니다. 컵을 잡고 들어 올리는 데 성공했다면 마지막에 놓는 동작에서 실수해도 앞 단계의 성과는 인정해 줍니다.",
+    "finding": "LIBERO 평가에서 PEAR-Go의 성공률은 기존 PEAR의 73.4%에서 76.5%로 올랐고, 한 작업에 쓴 토큰 수는 78% 줄었습니다.",
+    "limit": "계산한 응답 시간에는 실제 로봇이 팔을 움직이는 시간이 빠져 있어 현장에서 작업이 얼마나 빨라질지는 따로 재야 합니다."
+  }
+}

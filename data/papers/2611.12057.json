@@ -1,0 +1,22 @@
+{
+  "id": "2611.12057",
+  "title": "AscendMOEA: An Ascend NPU-Accelerated Platform for Tensorized Multi-Objective Evolutionary Algorithms",
+  "category": "evolution",
+  "url": "https://arxiv.org/abs/2611.12057",
+  "source": "arXiv",
+  "originalDate": "2026-11-09",
+  "publishedAt": "2026-11-13",
+  "summary": "다목적 진화 알고리즘의 병렬 연산을 텐서화하면서 선택 순서를 보존하는 플랫폼으로, 큰 population에서 Pareto 품질과 실행시간을 함께 비교할 수 있다.",
+  "steps": [
+    "다목적 최적화 후보 집단",
+    "Ascend NPU용 텐서 연산으로 평가·선택",
+    "Pareto 결과와 실행시간 비교"
+  ],
+  "guide": {
+    "question": "수많은 후보를 더 빨리 비교해도 결과가 같을까?",
+    "answer": "서로 영향을 주지 않는 계산만 한꺼번에 처리하고 순서가 중요한 선택은 차례대로 진행합니다. 후보가 많은 실험에서 결과의 품질을 유지하면서 계산 속도가 빨라졌습니다.",
+    "example": "배송 경로별 거리와 비용은 동시에 계산합니다. 동점일 때 먼저 등록한 경로를 고르는 규칙은 계산이 끝난 순서에 휘둘리지 않도록 따로 적용합니다.",
+    "finding": "검증한 대규모 집단 조건에서 기록된 품질 지표를 유지하며 알고리즘 전체 실행 속도 중앙값이 5.76배였다고 보고했습니다.",
+    "limit": "후보가 적거나 차례대로 처리할 일이 많으면 동시에 계산하는 장비의 이점이 줄어듭니다."
+  }
+}

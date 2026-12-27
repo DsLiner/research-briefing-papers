@@ -1,0 +1,22 @@
+{
+  "id": "2507.03009",
+  "title": "PDFMathTranslate: Scientific Document Translation Preserving Layouts",
+  "category": "other",
+  "url": "https://arxiv.org/abs/2507.03009",
+  "source": "Hugging Face Trending",
+  "originalDate": "2025-07-02",
+  "publishedAt": "2026-11-17",
+  "summary": "연구 질문은 수식·표·그림·문단의 공간 구조를 유지하면서 과학 PDF의 텍스트만 여러 번역 서비스로 바꿀 수 있는가이다. PDFMathTranslate는 file reading→DocLayout 기반 layout parsing→streaming processing→선택형 translation middleware→re-rendering을 거치며 layout flow와 language service를 분리한다. 저자들은 194개 이상 언어와 23개 이상 서비스를 지원한다고 보고하지만 정량 번역 품질 평가는 제한적이며 scanned PDF용 OCR 지원이 부족하다.",
+  "steps": [
+    "PDF stream을 읽고 layout parser로 영역을 분리한다",
+    "텍스트만 선택한 번역 backend에 보내고 layout을 별도 유지한다",
+    "번역문과 좌표·수식·표·그림을 다시 조합해 PDF를 렌더링한다"
+  ],
+  "guide": {
+    "question": "논문 속 수식과 표를 제자리에 두고 번역할 수 있을까?",
+    "answer": "PDF에서 글과 수식, 표, 그림의 위치를 구분해 글만 번역한 뒤 원래 자리에 다시 넣습니다. 문서 배치를 유지하면서 원하는 번역 서비스를 선택할 수 있습니다.",
+    "example": "두 단으로 된 논문에서 왼쪽 문단을 한국어로 바꿔도 오른쪽 그래프와 아래쪽 수식을 원래 위치에서 대조하며 읽는 식입니다.",
+    "finding": "논문에 따르면 PDFMathTranslate는 최소 194개 언어와 23개 번역 서비스를 지원합니다. 이 수치는 선택할 수 있는 언어와 서비스의 범위를 나타냅니다.",
+    "limit": "종이를 스캔해 만든 PDF는 글자 인식에 제약이 있고 언어별 번역 정확도를 수치로 비교한 자료도 부족합니다."
+  }
+}

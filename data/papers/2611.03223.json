@@ -1,0 +1,22 @@
+{
+  "id": "2611.03223",
+  "title": "Do Agents Still Follow the Rules? Benchmarking Rule Compliance under Agent Context Compaction",
+  "category": "benchmark",
+  "url": "https://arxiv.org/abs/2611.03223",
+  "source": "arXiv",
+  "originalDate": "2026-11-02",
+  "publishedAt": "2026-11-06",
+  "summary": "문맥 압축 전후의 에이전트 실행을 비교한 ARCBench로, 규칙이 요약에 포함되는지와 실제 도구 호출에서 준수하는지를 따로 평가할 수 있다.",
+  "steps": [
+    "도구 규칙이 포함된 긴 대화 준비",
+    "압축한 문맥으로 에이전트 실행",
+    "규칙 보존과 실제 준수 여부 비교"
+  ],
+  "guide": {
+    "question": "대화 요약에 규칙을 남기면 AI가 지킬까?",
+    "answer": "요약에 규칙이 그대로 있어도 AI가 이를 어기는 경우가 있었습니다. 연구진이 관찰한 위반 비율은 대화 전체를 보여 줬을 때의 두 배를 넘었습니다.",
+    "example": "요약에 ‘발송 전 승인 필수’가 남아 있어도 AI가 뒤에 나온 ‘빨리 처리해 줘’를 승인으로 오해해 메일을 보낼 수 있습니다.",
+    "finding": "규칙이 남은 압축 실행에서도 위반율이 전체 이력 실행의 두 배를 넘었다. 규칙 보존과 행동 준수를 각각 평가한 결과다.",
+    "limit": "규칙을 처음 전달한 방식과 대화를 얼마나 줄였는지에 따라 위반 양상은 달라졌습니다."
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "id": "2403.13372",
+  "title": "LlamaFactory: Unified Efficient Fine-Tuning of 100+ Language Models",
+  "category": "runtime",
+  "url": "https://arxiv.org/abs/2403.13372",
+  "source": "Hugging Face Trending",
+  "originalDate": "2024-03-20",
+  "publishedAt": "2026-11-24",
+  "summary": "연구 질문은 서로 다른 모델·데이터·학습 알고리즘마다 반복 구현하던 효율적 미세조정을 하나의 재사용 가능한 체계로 통합할 수 있는가이다. 저자들은 모델 초기화·양자화·어댑터 부착을 담당하는 Model Loader, 데이터 정렬·병합·전처리를 담당하는 Data Worker, SFT·RLHF·DPO와 효율화 기법을 실행하는 Trainer를 LlamaBoard에서 구성하는 LlamaFactory를 제안한다. 저자 보고에서 Llama2-7B QLoRA는 7.52GB, 1,579 tokens/s, PPL 5.91로 전체 미세조정의 38.72GB, 1,335 tokens/s, PPL 5.56 대비 메모리를 크게 줄였고, 저자들은 100개 이상 모델을 지원한다고 보고한다. 해석상 모델·데이터·학습법의 결합부를 모듈화한 점이 핵심이지만, 향후 오디오·비디오 모델과 시퀀스·텐서 병렬화 확장이 과제로 제시됐다.",
+  "steps": [
+    "LlamaBoard 또는 명령줄에서 모델·데이터·학습 방식과 효율화 옵션을 선택한다.",
+    "Model Loader가 모델을 초기화·양자화하고 어댑터를 붙이며, Data Worker가 서로 다른 데이터 형식을 공통 대화 템플릿으로 정렬한다.",
+    "Trainer가 사전학습·SFT·RLHF·DPO 중 선택한 절차를 분산·저메모리 기법으로 실행하고 평가·추론 결과를 반환한다."
+  ],
+  "guide": {
+    "question": "여러 AI 모델을 한 화면에서 맞춤 훈련할 수 있을까?",
+    "answer": "모델 불러오기, 자료 정리, 추가 학습을 각자 바꿔 쓸 수 있게 만들었습니다. 사용자는 웹 화면에서 모델과 학습 방식을 고르고 필요한 메모리도 줄일 수 있습니다.",
+    "example": "같은 상담 사례로 두 AI를 훈련할 때 모델마다 학습 코드를 다시 짜지 않고 목록에서 모델을 바꿔 같은 자료를 적용합니다.",
+    "finding": "Llama2-7B 전체를 다시 조정할 때는 메모리 38.72GB를 썼습니다. 모델을 압축하고 작은 추가 모듈만 훈련하는 QLoRA 방식은 7.52GB를 썼습니다.",
+    "limit": "메모리 측정은 A100 한 장과 의학 문헌 자료를 사용한 실험으로, 다른 모델과 장비에서는 수치가 달라질 수 있습니다."
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "id": "2612.12697",
+  "title": "Loxi-Edit: Real-Time Reference-Guided Character Replacement for Live Video Streams",
+  "category": "runtime",
+  "url": "https://arxiv.org/abs/2612.12697",
+  "source": "Hugging Face Trending",
+  "originalDate": "2026-12-09",
+  "publishedAt": "2026-12-15",
+  "summary": "연구 질문은 단일 참조 캐릭터로 라이브 영상의 인물을 바꾸면서 움직임·장면·시간 일관성과 실시간 처리량을 함께 달성할 수 있는가이다. 저자들은 1.3B 4-step 자기회귀 확산 모델에 Dual-Stream Asymmetric Attention, 두 GPU 단계의 Stage-Local Forcing, Cross-Timestep Fine-Tuning을 결합했다. 저자 보고로 RTX PRO 6000 4장에서 480×832, 41 FPS와 평균 정상상태 지연 397 ms를 기록했고, 단·장영상 MLLM 점수는 4.397/4.372였다. 다만 합성 데이터 오류가 남을 수 있고 4-frame VAE 버퍼가 24 fps에서 125 ms를 더하며 다른 backbone은 검증하지 않았다.",
+  "steps": [
+    "입력 영상, 참조 이미지, 목표 영상을 3차원 변분 자동부호화기로 잠재 표현으로 바꾼다.",
+    "이중 흐름 비대칭 주의로 정렬된 시점만 읽고, 두 그래픽처리장치 단계에서 더 깨끗한 로컬 이력을 재사용한다.",
+    "네 번의 잡음 제거 결과를 영상으로 복원하고 처리량·지연·정체성·동작 보존을 평가한다."
+  ],
+  "guide": {
+    "question": "생방송에서 내 움직임을 캐릭터가 바로 따라 할까?",
+    "answer": "참고 그림 한 장과 지금 들어오는 영상을 함께 보고 인물의 모습만 바꿉니다. 최근에 만든 장면도 짧게 기억해 동작이 이어지는 동안 같은 캐릭터의 외모를 유지합니다.",
+    "example": "실시간 방송에서 진행자가 손을 흔들며 고개를 돌립니다. 화면 속 캐릭터도 그 동작을 따라 하고 뒤의 책장은 그대로 남습니다.",
+    "finding": "RTX PRO 6000 네 장으로 480×832 영상을 초당 41장 처리했습니다. 초당 24장씩 입력한 영상의 평균 지연은 397밀리초였습니다.",
+    "limit": "고성능 그래픽 장치 네 대를 쓴 결과입니다. 초당 처리할 수 있는 화면 수가 많아도 실제 동작이 시청자에게 보이기까지는 시간차가 있습니다."
+  }
+}

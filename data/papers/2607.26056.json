@@ -1,0 +1,22 @@
+{
+  "id": "2607.26056",
+  "title": "INTACT: Isomorphic Intent-to-Action Learning for Search-Free World Models",
+  "category": "other",
+  "url": "https://arxiv.org/abs/2607.26056",
+  "source": "Hugging Face Trending",
+  "originalDate": "2026-07-28",
+  "publishedAt": "2026-12-15",
+  "summary": "연구 질문은 목표 조건 제어에서 후보 행동의 온라인 rollout·검색을 학습된 역문제로 대체할 수 있는가이다. INTACT는 보상 없는 행동 궤적에서 local intent zₜ₊₁−zₜ와 detached goal intent sg(zg)−zₜ를 같은 intent-to-action 연산자에 학습시키고, 배포 시 Gaussian 평균을 행동 블록으로 바로 출력한다. 저자 보고로 1 epoch 뒤 Direct macro success는 95.61%, PushT 계획 지연은 4.8 ms로 9,000후보 CEM보다 약 300배 빨랐으며 384후보 Guarded A는 96.58%였다. 다만 알려진 domain index와 task-specific 모듈을 가정하고 성공 궤적만 학습해 회복·다봉 행동·Forward 오차에 한계가 있다.",
+  "steps": [
+    "여러 과제의 관측을 공유 시각 부호화기로 잠재화하고 행동 궤적에서 국소 의도와 분리된 목표 의도를 만든다.",
+    "두 의도를 동일한 네 칸 입력의 행동 연산자에 넣어 같은 행동 블록 분포를 맞추고 순방향 예측기도 함께 학습한다.",
+    "배포 시 목표 의도의 평균 행동을 검색 없이 실행하고, 필요할 때만 소규모 후보 탐색으로 결과를 검증한다."
+  ],
+  "guide": {
+    "question": "로봇이 수천 가지 동작을 시험하지 않고도 움직일까?",
+    "answer": "지금 모습과 목표 모습의 차이를 보고 필요한 동작을 바로 고르도록 가르쳤습니다. 움직일 때마다 수천 가지 후보를 가상으로 시험하는 시간을 줄이면서 높은 성공률을 보였습니다.",
+    "example": "책상 위 블록을 오른쪽 표시선까지 밀어 봅니다. 여러 방향으로 밀어 보는 대신 전에도 비슷한 거리만큼 옮겼던 손동작을 곧바로 떠올립니다.",
+    "finding": "논문 v2의 PushT 과제에서 한 번의 동작을 계획하는 데 INTACT는 4.8밀리초, 후보 9천 개를 검색하는 비교 방법은 1.48초가 걸렸습니다.",
+    "limit": "성공한 동작으로만 훈련했기 때문에 처음 계획한 대로 되지 않았을 때 실수를 수습하는 능력은 더 확인해야 합니다."
+  }
+}
