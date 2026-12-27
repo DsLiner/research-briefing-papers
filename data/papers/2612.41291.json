@@ -1,0 +1,8 @@
+{
+  "id": "2612.41291",
+  "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
+  "category": "agents",
+  "url": "https://arxiv.org/abs/2612.41291",
+  "publishedAt": "2026-12-26",
+  "summary": "최종 빌드만 검사하지 않고 매 턴의 빌드와 요구사항 이력을 함께 보관한다. 계속 유효한 과거 규칙은 같은 조건으로 다시 실행해 깨진 시점을 찾는다."
+}

@@ -1,0 +1,30 @@
+[
+  {
+    "id": "2612.41291",
+    "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
+    "category": "agents",
+    "url": "https://arxiv.org/abs/2612.41291",
+    "publishedAt": "2026-12-26"
+  },
+  {
+    "id": "2610.32648",
+    "title": "StateMirror: Pre-Execution Detection of Hallucinated Tool Calls in Coding Agents",
+    "category": "agents",
+    "url": "https://arxiv.org/abs/2610.32648",
+    "publishedAt": "2026-10-30"
+  },
+  {
+    "id": "2608.16157",
+    "title": "FreeToken: Efficient Edge-Native MoE Serving with Bandwidth-Adaptive Execution",
+    "category": "runtime",
+    "url": "https://arxiv.org/abs/2608.16157",
+    "publishedAt": "2026-11-15"
+  },
+  {
+    "id": "2508.03680",
+    "title": "Agent Lightning: Train ANY AI Agents with Reinforcement Learning",
+    "category": "rl",
+    "url": "https://arxiv.org/abs/2508.03680",
+    "publishedAt": "2026-12-27"
+  }
+]

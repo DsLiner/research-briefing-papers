@@ -1,0 +1,8 @@
+{
+  "id": "2508.03680",
+  "title": "Agent Lightning: Train ANY AI Agents with Reinforcement Learning",
+  "category": "rl",
+  "url": "https://arxiv.org/abs/2508.03680",
+  "publishedAt": "2026-12-27",
+  "summary": "Agent Lightning은 에이전트 실행과 강화학습(Reinforcement Learning) 학습기를 분리하고, 실행 기록을 상태·행동·보상 전이로 바꾼다. LightningRL은 각 모델 호출에 공을 나눠 배분해 기존 단일 호출 학습 알고리즘을 재사용한다."
+}

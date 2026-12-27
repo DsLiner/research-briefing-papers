@@ -4,10 +4,14 @@
 
 ## 저장소 구성
 
-현재 릴리스에는 논문 공개용 변환 도구와 Git Flow 워크플로가 포함되어 있습니다. 사이트 원본 소스와 기존 논문은 아직 이 릴리스에 포함되지 않았습니다.
+현재는 일부 자료와 사이트 일러스트, 논문 내보내기 도구를 제공합니다. 사이트 실행 코드와 전체 게시물 이관은 진행 중입니다.
 
 | 경로 | 용도 |
 | --- | --- |
+| [data/index.json](data/index.json) | 수록한 arXiv 논문 목록과 원문 링크 |
+| [data/papers/](data/papers/) | 논문별 한국어 브리핑 |
+| [data/technical-posts.json](data/technical-posts.json) | vLLM 공식 기술 글의 링크와 한국어 요약·발췌 |
+| [site/archive-files/](site/archive-files/) | 사이트의 대표 일러스트와 주제별 이미지 |
 | [scripts/export-papers.mjs](scripts/export-papers.mjs) | 게시가 검증된 논문을 공개 필드만 남긴 JSON으로 변환 |
 | [test/export-papers.test.mjs](test/export-papers.test.mjs) | 누적 저장, 입력 검증, 기존 자료 보호 테스트 |
 | [.github/workflows](.github/workflows) | PR의 브랜치 규칙과 데이터 무결성 검사, 릴리스 태그 생성 |
@@ -22,7 +26,7 @@ node --test test/export-papers.test.mjs
 node scripts/export-papers.mjs < ../verified.json
 ```
 
-필수 필드는 `id`(arXiv ID), `title`, `category`, `summary`입니다. `category`는 `agents`, `rag`, `runtime`, `benchmark`, `rl`, `evolution`, `other` 중 하나입니다. `publishedAt`에는 날짜나 UTC 시각을, `steps`에는 세 단계의 설명을 선택적으로 넣을 수 있습니다.
+필수 필드는 `id`(arXiv ID), `title`, `category`, `summary`입니다. `category`는 `agents`, `rag`, `runtime`, `benchmark`, `rl`, `evolution`, `other` 중 하나입니다. `publishedAt`에는 브리핑 게시일이나 게시 UTC 시각을, `steps`에는 세 단계의 설명을 선택적으로 넣을 수 있습니다.
 
 변환기는 버전 접미사를 제외한 ID로 `data/papers/<id>.json`을 저장하고 `data/index.json`에 arXiv ID 역순으로 색인을 만듭니다. 일부 논문만 입력해도 나머지는 보존합니다. 원문 URL은 ID에서 생성합니다. 운영용 데이터, 인증 정보, 논문 원본 그림과 캡션 사본은 공개 대상에서 제외합니다.
 
