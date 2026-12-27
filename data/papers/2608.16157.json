@@ -1,0 +1,8 @@
+{
+  "id": "2608.16157",
+  "title": "FreeToken: Efficient Edge-Native MoE Serving with Bandwidth-Adaptive Execution",
+  "category": "runtime",
+  "url": "https://arxiv.org/abs/2608.16157",
+  "publishedAt": "2026-11-15",
+  "summary": "FreeToken은 AI 계산에 필요한 부분이 그래픽카드에 없을 때 일부를 중앙처리장치에 맡깁니다. 나머지는 그래픽카드로 옮겨 두 장치가 동시에 일하도록 합니다."
+}
