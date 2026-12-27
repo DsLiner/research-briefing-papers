@@ -1,0 +1,22 @@
+{
+  "id": "2607.19191",
+  "title": "ABot-World-0: Infinite Interactive World Rollout on a Single Desktop GPU",
+  "category": "runtime",
+  "url": "https://arxiv.org/abs/2607.19191",
+  "source": "Hugging Face Trending",
+  "originalDate": "2026-07-22",
+  "publishedAt": "2026-11-30",
+  "summary": "연구 질문은 행동 입력에 반응하는 장시간 비디오 세계 모델을 소비자용 GPU 한 장에서 실시간으로 안정적으로 구동할 수 있는가이다. 저자들은 키보드 행동과 참조 캐릭터 메모리를 넣은 양방향 교사를 Teacher Forcing, Causal ODE Distillation, LongForcing 순으로 인과적 소수 단계 학생으로 바꾸고, LightVAE·저비트 DiT·SageAttention2·Fast-RoPE·제한된 KV 캐시를 함께 최적화했다. 저자 보고에 따르면 RTX 5090 한 장에서 1280×704 영상을 최대 16 FPS, 행동-첫 프레임 1.2초, 피크 VRAM 19.3 GiB 이하로 생성했고, 60초 평가에서 LongForcing이 비교 기준보다 후반 HPSv3를 높이고 포화·흐림·패치 반복을 낮췄다. 해석상 성과는 단일 연산자 가속이 아니라 학습과 런타임의 공동 설계에 있으나, 더 풍부한 행동·영속 장면 메모리와 더 넓은 소비자 하드웨어 검증은 향후 과제로 남는다.",
+  "steps": [
+    "키보드 행동 토큰과 참조 캐릭터 메모리를 pretrained video DiT에 주입해 고품질 양방향 행동 조건부 교사를 학습한다.",
+    "Teacher Forcing으로 인과 학생을 만들고 Causal ODE Distillation으로 다단계 디노이징을 소수 단계 추론으로 압축한다.",
+    "LongForcing으로 긴 학생 자기 롤아웃을 확장 지평 교사와 분포 정렬한 뒤 LightVAE·저비트 DiT·효율적 어텐션·제한 KV 캐시로 실시간 스트리밍한다."
+  ],
+  "guide": {
+    "question": "키를 누를 때마다 AI가 다음 장면을 그려 줄까?",
+    "answer": "AI가 키보드 입력과 앞 장면을 보고 다음 화면을 이어서 만듭니다. 자신이 그린 영상을 길게 이어 가는 연습을 시키자 뒤로 갈수록 화면이 흐려지거나 무늬가 반복되는 현상이 줄었습니다.",
+    "example": "가상 마을에서 방향키로 골목을 돌면 그 방향의 풍경이 이어지고, 등장인물이 다시 보일 때는 앞서 기억한 옷차림을 참고합니다.",
+    "finding": "RTX 5090 한 장에서 1280×704 영상을 초당 최대 16장 생성했으며, 키 입력 후 첫 화면이 나오기까지는 1.2초가 걸렸습니다.",
+    "limit": "그래픽카드 한 종류에서 측정한 결과입니다. 장시간 같은 장소로 돌아왔을 때 세부 모습까지 유지할 수 있는지는 더 검증해야 합니다."
+  }
+}

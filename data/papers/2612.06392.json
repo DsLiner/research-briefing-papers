@@ -1,0 +1,22 @@
+{
+  "id": "2612.06392",
+  "title": "VideoPkg: Bringing Code-as-Action to Small Video Agents",
+  "category": "agents",
+  "url": "https://arxiv.org/abs/2612.06392",
+  "source": "Hugging Face Trending",
+  "originalDate": "2026-12-03",
+  "publishedAt": "2026-12-08",
+  "summary": "이 연구는 작은 VLM이 긴 영상에서 Python Code-as-Action을 안정적으로 수행하도록 어떻게 코딩 부담을 줄이면서도 자유로운 계산을 남길 수 있는지 묻는다. VideoPkg의 10개 영상·지각 helper와 CAVH가 sandboxed Python을 host-side video/perception service, 지속 파일·세션 상태, 선택적 visual publication에 연결하며, 2B agent는 근거로 필터링한 teacher trajectory에 SFT 후 DAPO RL을 받는다. 저자 보고에 따르면 2B 모델의 SFT+RL은 base 대비 LongVideoBench 48.4→56.6, LVBench 43.7→50.7, VideoDR-Bench 3.0→16.0, VideoDR 4.8→21.4로 향상됐다. 저자들은 평균 처리 시간이 다소 늘고 학습 데이터가 여전히 제한적이라고 한계를 밝힌다.",
+  "steps": [
+    "Agent가 video와 질문을 받고 VideoPkg helper 또는 추가 Python 코드를 작성해 필요한 clip·frame·계산을 선택한다.",
+    "CAVH가 격리 실행을 host service와 잇고 파일·clip·evidence 상태를 유지하며 선택한 시각 관찰만 반환한다.",
+    "근거를 통과한 teacher trajectory로 2B 모델을 SFT한 뒤 DAPO RL로 오류 복구와 근거 수집 정책을 학습한다."
+  ],
+  "guide": {
+    "question": "작은 AI도 긴 영상에서 필요한 순간을 찾을까?",
+    "answer": "영상을 잘라 보고 장면을 분석하는 도구를 미리 갖춰 주고, 작은 AI가 직접 코드를 짜서 도구를 조합하도록 훈련했습니다. 긴 영상에서 근거를 찾아 답하는 성적이 올랐습니다.",
+    "example": "두 시간짜리 도로 영상에서 트럭이 몇 대 지나갔는지 묻습니다. AI가 일정 간격으로 장면을 뽑고 트럭이 보이는 구간만 자세히 살펴봅니다.",
+    "finding": "20억 매개변수 모델에 도구 사용법을 가르치고 보상에 따라 추가 훈련하자 LongVideoBench 점수가 48.4에서 56.6으로, LVBench 점수가 43.7에서 50.7로 올랐습니다.",
+    "limit": "도구를 실행하고 결과를 확인하는 절차가 늘어 평균 처리 시간도 다소 길어졌습니다."
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "id": "2612.09708",
+  "title": "ZGCM-1.5-27B: A Fully Open Study of the Gains and Limits of Benchmaxxing in Post-Training",
+  "category": "evolution",
+  "url": "https://arxiv.org/abs/2612.09708",
+  "source": "Hugging Face Trending",
+  "originalDate": "2026-12-06",
+  "publishedAt": "2026-12-11",
+  "summary": "연구 질문은 범용 에이전트 기반 모델을 여러 벤치마크 환경에서 반복적으로 개선하면서도 단일 27B 모델로 합칠 수 있는가이다. ZGCM-1.5-27B는 벤치마크별 task/environment를 구성하고 teacher·skill-assisted teacher·self-distillation rollout을 축적한 뒤 domain-expert SFT와 실패 feedback을 반복하고 최종적으로 일반 데이터와 합쳐 joint SFT한다. 저자 보고로 ID 평가에서 Ornith1.5 122B와 NexN2.5 397B를 앞섰고 학습은 3.23배 빨라지고 MXFP4 추론은 3.16배 빨랐다. 저자들은 긴 reasoning, 중복 tool call, context exhaustion을 남은 한계로 제시한다.",
+  "steps": [
+    "벤치마크별 task와 environment를 검증·오염 제거해 구성한다.",
+    "세 distillation 경로로 trajectory를 모으고 filter한 뒤 domain-expert SFT를 수행한다.",
+    "평가 실패를 task 구성에 되먹이고 모든 benchmark와 일반 데이터를 섞어 joint SFT한다."
+  ],
+  "guide": {
+    "question": "AI의 시험 점수가 오르면 쓰기도 편해질까?",
+    "answer": "AI가 틀린 문제를 분석해 새 연습 과제를 만들고 성공 사례로 다시 훈련했습니다. 비슷한 시험에서 더 큰 모델을 앞섰지만 답을 내기까지 쓸데없이 오래 걸리는 경우도 있었습니다.",
+    "example": "문서 작업 시험을 잘 보게 된 비서가 내용은 정확히 고치면서도 같은 파일을 여러 번 열어 확인하느라 마감 시간을 놓칠 수 있습니다.",
+    "finding": "훈련 과제와 유형이 비슷한 평가에서 매개변수 270억 개의 ZGCM-1.5-27B가 더 큰 Ornith-1.5-122B와 Nex-N2.5-397B를 앞섰습니다.",
+    "limit": "연습한 문제와 비슷한 평가에서 얻은 순위를 낯선 업무에도 그대로 적용하기 어렵습니다."
+  }
+}

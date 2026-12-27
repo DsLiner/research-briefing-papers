@@ -1,0 +1,22 @@
+{
+  "id": "2407.16741",
+  "title": "OpenDevin: An Open Platform for AI Software Developers as Generalist Agents",
+  "category": "agents",
+  "url": "https://arxiv.org/abs/2407.16741",
+  "source": "Hugging Face Trending",
+  "originalDate": "2024-07-24",
+  "publishedAt": "2026-11-15",
+  "summary": "OpenHands는 파일 편집, 명령줄, 웹 탐색을 공통 실행 환경에 연결하는 소프트웨어 에이전트 플랫폼이다. 에이전트 구현을 교체하면서 웹 탐색과 소프트웨어 엔지니어링 같은 과제를 같은 플랫폼에서 평가할 수 있다.",
+  "steps": [
+    "실행 환경과 파일·웹 도구 제공",
+    "에이전트가 상태를 관측하고 도구 사용",
+    "공통 과제에서 완수율과 결과 평가"
+  ],
+  "guide": {
+    "question": "AI는 방금 고친 코드가 맞는지 어떻게 확인할까?",
+    "answer": "OpenHands는 AI가 코드를 고치고 별도의 공간에서 실행한 뒤 그 결과를 기록합니다. AI는 자신이 바꾼 내용과 실행 중 발생한 오류를 함께 보고 다음 행동을 정합니다.",
+    "example": "계산기 앱을 고친 뒤 ‘0으로 나누기’를 시험합니다. 앱이 멈췄다는 기록을 본 AI는 안내 문구를 띄우도록 고치고 다시 시험합니다.",
+    "finding": "에이전트와 실행 환경을 이벤트 인터페이스로 연결합니다. 논문은 SWE-bench와 WebArena 등 15개 벤치마크를 통합해 평가했습니다.",
+    "limit": "연구진은 실험에 쓴 AI가 긴 파일을 편집하거나 복잡한 과제를 해결할 때 여전히 어려움을 겪었다고 밝혔습니다."
+  }
+}

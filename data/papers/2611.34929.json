@@ -1,0 +1,22 @@
+{
+  "id": "2611.34929",
+  "title": "High-Fidelity Image Matting with Pixel-Space Diffusion Transformers",
+  "category": "other",
+  "url": "https://arxiv.org/abs/2611.34929",
+  "source": "Hugging Face Trending",
+  "originalDate": "2026-11-25",
+  "publishedAt": "2026-11-28",
+  "summary": "고주파 경계가 중요한 이미지 매팅에서 VAE 압축 없이 픽셀 공간 생성 prior를 직접 활용하면 알파 매트 정밀도를 높일 수 있는지가 연구 질문이다. PixelMatte는 잡음 알파·입력 이미지·trimap을 같은 공간 좌표의 패치 토큰으로 만들고 사전학습 픽셀 확산 Transformer에서 한 번에 알파를 예측한 뒤, LayerShift와 High-Pass Refiner로 영역 불투명도와 경계를 보정한다. 저자 보고로 RenderMatte 대비 P3M-500-NP와 AM-2K의 SAD를 6.2→4.3, 6.5→4.4로 낮췄고 SAD·gradient 오류 감소 폭은 24~44%였다. 저자들은 투명 물체의 잡음 seed 민감도와 포화 영역의 잔여 저진폭 알파가 남고, 보정 모듈도 backbone별로 따로 학습해야 한다고 제한한다.",
+  "steps": [
+    "입력 이미지와 세 구역 trimap 및 잡음이 섞인 알파 매트를 같은 패치 격자와 위치 부호로 토큰화한다.",
+    "픽셀 공간 확산 Transformer가 공동 자기어텐션으로 세 입력을 대응시켜 VAE 없이 한 번의 순전파로 알파 매트를 예측한다.",
+    "각 층의 LayerShift가 영역별 불투명도를 조정하고 High-Pass Refiner가 고주파 경계 잔차를 더해 최종 매트를 만든다."
+  ],
+  "guide": {
+    "question": "사진 배경을 지우면서 머리카락을 살리려면?",
+    "answer": "원본 사진의 각 점이 피사체와 배경을 얼마나씩 담고 있는지 직접 계산한 뒤 경계를 다듬습니다. 사진을 압축해 처리하던 기존 방식보다 가는 털과 반투명한 경계의 오차가 줄었습니다.",
+    "example": "강아지 사진의 배경을 바꿀 때 털 사이로 원래 벽이 조금씩 보이는 정도를 따져, 새 배경도 그만큼 비치게 합니다.",
+    "finding": "AM-2K 동물 사진 평가에서 점마다 투명도를 잘못 추정한 정도를 합한 오차(SAD)는 RenderMatte 6.5에서 PixelMatte 4.4로 줄었습니다.",
+    "limit": "투명한 물체는 같은 사진을 넣어도 결과가 달라질 수 있고, 지나치게 밝은 곳에는 희미한 흔적이 남을 수 있습니다."
+  }
+}

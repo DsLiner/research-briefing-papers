@@ -1,0 +1,22 @@
+{
+  "id": "2608.23552",
+  "title": "Prime Agent: A Self-Improving RLM Harness",
+  "category": "agents",
+  "url": "https://arxiv.org/abs/2608.23552",
+  "source": "Hugging Face Trending",
+  "originalDate": "2026-08-24",
+  "publishedAt": "2026-11-18",
+  "summary": "연구 질문은 장기 과제에서 active context 밖 계산·기억·재귀적 협업을 보존하면서 harness 실패를 모델 실패와 분리할 수 있는가이다. Prime Agent는 persistent IPython REPL, recursive subagents, daemon-backed sessions, Continual Harness와 직접 agent-to-agent 통신을 결합한다. 저자 보고로 ARC-AGI-3 RHAE Best@1을 약 30%에서 95.5%로 높였고 85.5시간 nanoGPT 실행에서 19개 검증 기록을 유지했다. 한계로 일부 비교값은 외부 self-report여서 동일 조건 재실행이 아니며 시스템 자체는 security sandbox가 아니다.",
+  "steps": [
+    "root session이 REPL·tool·recursive subagent 가운데 계산 경로를 선택한다",
+    "daemon과 direct message queue가 root·nested subagent의 실행과 통신을 유지한다",
+    "Continual Harness가 history·memory·skill·prompt·subagent spec을 versioned state로 보존한다"
+  ],
+  "guide": {
+    "question": "AI가 며칠짜리 일을 중간에 잊지 않으려면?",
+    "answer": "계산한 값과 작업 기록을 대화창 밖에 저장해 다음 작업에서 꺼내 씁니다. 여러 AI가 일을 나눠 진행하고 서로 결과를 직접 전달할 수도 있습니다.",
+    "example": "분석을 맡은 직원이 퇴근해도 다음 근무자가 공유 장부와 계산 파일을 열어 마지막으로 확인한 항목부터 이어 가는 셈입니다.",
+    "finding": "연구진은 ARC-AGI-3의 RHAE 평가에서 한 번의 시도에 해당하는 Best@1 점수가 약 30%에서 95.5%로 올랐다고 보고했습니다.",
+    "limit": "일부 비교 점수는 다른 연구팀이 발표한 값이라 같은 조건에서 실행했을 때의 격차는 확인하기 어렵습니다."
+  }
+}

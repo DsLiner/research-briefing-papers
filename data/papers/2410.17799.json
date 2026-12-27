@@ -1,0 +1,22 @@
+{
+  "id": "2410.17799",
+  "title": "OmniFlatten: An End-to-end GPT Model for Seamless Voice Conversation",
+  "category": "other",
+  "url": "https://arxiv.org/abs/2410.17799",
+  "source": "Hugging Face Trending",
+  "originalDate": "2024-10-23",
+  "publishedAt": "2026-11-16",
+  "summary": "연구 질문은 기존 text GPT의 구조를 바꾸지 않고도 끼어들기·백채널·동시 발화를 처리하는 저지연 full-duplex 음성 대화를 학습할 수 있는가이다. OmniFlatten은 음성·텍스트 스트림을 시간 chunk 단위의 단일 sequence로 평탄화하고 modality alignment→half-duplex→full-duplex 순으로 0.5B GPT를 후학습한다. 저자 보고로 Moshi 대비 assistant 응답시간은 553ms에서 193ms, 사용자 끼어들기 반응은 753ms에서 287ms로 줄었지만, 25 token 이내 사용자 turn-taking 성공률은 51.8%이고 백채널은 아직 처리하지 못한다.",
+  "steps": [
+    "ASR·TTS로 음성과 텍스트의 modality alignment를 학습한다",
+    "평탄화한 대화 스트림으로 half-duplex 능력을 학습한다",
+    "chunked stream으로 full-duplex와 turn-taking을 학습한다"
+  ],
+  "guide": {
+    "question": "말하는 도중에도 AI가 내 말을 들을 수 있을까?",
+    "answer": "사람의 음성과 AI의 답변을 짧게 나눠 시간순으로 한 줄에 놓고 학습시킵니다. AI가 말하면서 동시에 상대의 맞장구나 끼어드는 말을 처리할 수 있게 합니다.",
+    "example": "AI가 내일 날씨를 설명할 때 ‘잠깐, 모레는?’이라고 끼어들면 원래 설명을 멈추고 새 질문에 답할 수 있습니다.",
+    "finding": "Moshi와 비교해 응답까지 걸린 시간이 553밀리초에서 193밀리초로, 끼어들기에 반응하는 시간은 753밀리초에서 287밀리초로 줄었습니다.",
+    "limit": "저자들은 대화 상대가 말을 넘겨받는 순간의 응답 속도를 더 개선해야 한다고 밝혔습니다."
+  }
+}

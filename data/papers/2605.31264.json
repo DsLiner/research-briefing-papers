@@ -1,0 +1,22 @@
+{
+  "id": "2605.31264",
+  "title": "COLLEAGUE.SKILL: Automated AI Skill Generation via Expert Knowledge Distillation",
+  "category": "agents",
+  "url": "https://arxiv.org/abs/2605.31264",
+  "source": "Hugging Face Trending",
+  "originalDate": "2026-05-29",
+  "publishedAt": "2026-11-18",
+  "summary": "연구 질문은 흩어진 전문가의 문서·대화·수정 이력을 검토·수정·이식 가능한 person-grounded agent skill로 자동 증류할 수 있는가이다. COLLEAGUE.SKILL은 local collector 뒤 work_analyzer/work_builder와 persona_analyzer/persona_builder의 병렬 경로를 거쳐 capability와 bounded behavior가 결합된 versioned SKILL.md를 만든다. 저자 보고로 공개 저장소 약 18.5K stars와 215개 gallery skill을 제시하지만 이는 사용·관심 지표다. 해석상 통제된 정확도·충실도 benchmark나 사람 대상 비교평가가 없어 전문가 재현 품질의 과학적 근거로 보기는 어렵다.",
+  "steps": [
+    "기업 메신저·문서·이메일 등 전문가 trace를 local knowledge store에 수집한다",
+    "work analyzer·builder와 persona analyzer·builder가 capability와 5층 behavior를 병렬 추출한다",
+    "두 산출물을 callable SKILL.md로 합치고 새 자료·자연어 correction·version rollback으로 갱신한다"
+  ],
+  "guide": {
+    "question": "전문가의 업무 기록으로 AI용 지침서를 만들 수 있을까?",
+    "answer": "문서와 대화에서 전문가의 판단 기준과 소통 방식을 따로 추려 AI가 읽는 지침서로 묶습니다. 사람이 내용을 살펴보고 고치거나 이전 버전으로 되돌릴 수 있습니다.",
+    "example": "편집자가 남긴 교정 기록에서 사실을 확인하는 순서와 필자에게 수정을 부탁하는 말투를 각각 뽑아 새 원고를 검토할 때 활용합니다.",
+    "finding": "보고서 작성 당시 공개 자료실에는 165명이 기여한 지침 215개가 있었습니다. 이는 등록된 자료의 규모를 보여 주는 수치입니다.",
+    "limit": "만들어진 지침이 실제 전문가의 판단을 얼마나 충실하게 재현하는지 검증한 비교 실험은 없습니다."
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "id": "2609.36136",
+  "title": "Xiaomi-OCR-0 Technical Report",
+  "category": "rl",
+  "url": "https://arxiv.org/abs/2609.36136",
+  "source": "Hugging Face Trending",
+  "originalDate": "2026-09-28",
+  "publishedAt": "2026-11-17",
+  "summary": "연구 질문은 0.8B급 OCR 전용 VLM이 문서 parsing과 OCR-VQA·KIE 이해를 함께 수행하면서 비싼 수작업 감독을 줄일 수 있는가이다. Xiaomi-OCR-0는 약 1억 7천만 sample의 자동화 corpus와 Q-Mask text anchoring을 사용하고 continued pretraining→multi-task SFT→Mix-RL→targeted SFT의 progressive recipe로 Qwen3.5-0.8B를 학습한다. 저자 보고로 Real5-OmniDocBench 95.24, OmniDocBench v1.6 96.83, Wild-OmniDocBench 87.94와 5개 OCR-VQA 평균 83.2를 달성했지만 대규모 합성·expert pipeline의 비용과 공개 benchmark 밖 일반화는 별도 검증이 필요하다.",
+  "steps": [
+    "expert consensus와 render verification으로 OCR corpus를 구축한다",
+    "Q-Mask CPT와 multi-task SFT로 parsing·understanding 능력을 정렬한다",
+    "Mix-RL과 targeted SFT로 parsing·KIE·VQA를 공동 최적화한다"
+  ],
+  "guide": {
+    "question": "작은 AI가 문서의 글자도 읽고 질문에도 답할까?",
+    "answer": "문서 속 글자의 위치를 찾고 표와 문단을 복원하는 연습에 문답 훈련을 더했습니다. 문서 읽기를 충분히 익힌 뒤에는 질문에 답하는 연습이 문서 복원에도 도움이 됐습니다.",
+    "example": "영수증을 옮겨 적은 뒤 ‘할인한 금액은 얼마인가요?’ 같은 질문에 답하다 보면, 할인액과 최종 결제액을 표시하는 줄을 구별하는 연습도 됩니다.",
+    "finding": "8억 개의 매개변수를 쓰는 Xiaomi-OCR-0는 문서 복원 평가 OmniDocBench v1.6에서 96.83점, 문서 이미지 문답 평가 5종에서 평균 83.2점을 받았습니다.",
+    "limit": "공개 시험에 포함되지 않은 사내 서식이나 손상된 문서에서도 같은 성능을 낼지는 별도 검증이 필요합니다."
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "id": "2611.18549",
+  "title": "JVT: Just Video Transformer makes pixel-space video diffusion simple",
+  "category": "other",
+  "url": "https://arxiv.org/abs/2611.18549",
+  "source": "Hugging Face Trending",
+  "originalDate": "2026-11-13",
+  "publishedAt": "2026-11-17",
+  "summary": "연구 질문은 pretrained autoencoder·U-Net skip·cascade 없이 raw pixel video를 단순한 DiT형 Transformer로 직접 확산 생성할 수 있는가이다. JVT는 large spatiotemporal patch embedding으로 noisy video를 token화하고 초기 Transformer block 뒤 register token을 삽입했다가 나머지 block 후 폐기한 뒤 linear head와 pixel shuffle로 clean video를 복원한다. 저자들은 class-conditioned·unconditional 설정에서 latent diffusion과 경쟁 가능한 품질을 보고하고 RGB-disparity 공동 생성으로 camera following과 명시적 geometry를 개선했지만, pixel-space 학습의 계산비용은 여전히 주요 제약이다.",
+  "steps": [
+    "raw video에 noise를 더하고 large video patch token으로 변환한다",
+    "초기 block 뒤 register token을 추가해 DiT Transformer에서 처리한다",
+    "register token을 버리고 pixel shuffle로 clean video를 예측한다"
+  ],
+  "guide": {
+    "question": "별도의 압축 모델 없이 AI가 영상을 만들 수 있을까?",
+    "answer": "화면과 시간에 걸쳐 픽셀을 큰 묶음으로 나누고, 잡음을 지우면서 영상을 그립니다. 별도의 압축 모델을 쓰는 방식과 견줄 만한 품질을 보였습니다.",
+    "example": "움직이는 공을 그릴 때 연속된 여러 장의 종이에서 같은 위치의 작은 사각형을 한데 모아 보면, 그 안에서 공이 어떻게 지나가는지 확인할 수 있습니다.",
+    "finding": "색상 영상과 깊이를 알려 주는 시차 정보를 함께 생성하자 색상만 생성할 때보다 지시한 카메라 움직임을 더 잘 따라갔습니다.",
+    "limit": "구조를 단순화해도 원본 픽셀 전체를 다루기 때문에 모델을 훈련하는 계산 비용은 여전히 큽니다."
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "id": "2612.06318",
+  "title": "LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration",
+  "category": "runtime",
+  "url": "https://arxiv.org/abs/2612.06318",
+  "source": "Hugging Face Trending",
+  "originalDate": "2026-12-03",
+  "publishedAt": "2026-12-25",
+  "summary": "이 연구는 확산 트랜스포머의 캐시를 크게 줄이면서 모듈별 캐시의 세밀한 제어를 유지할 수 있는지를 묻는다. LiteCa는 Adaptive Layer Normalization 게이트 궤적의 저랭크 구조를 이용해 잔차 캐시와 K개의 집계 캐시를 만들고, 테스트 시점 보정으로 앵커 스텝의 기여도를 정한다. 저자 보고로 FLUX.1-dev에서 TaylorSeer 대비 rank-1 캐시는 6.012 GiB에서 0.141 GiB로 97.66% 줄고 지연은 4.263초에서 3.345초로 감소했다. 다만 캐시 특징에 선형인 예측법을 전제로 하며 보정 계수는 앵커 스텝에서만 추정된다.",
+  "steps": [
+    "각 모듈의 Adaptive Layer Normalization 게이트 궤적을 시간 기저와 모듈 가중치로 저랭크 분해한다.",
+    "가중된 모듈 특징을 rank별 집계 캐시 K개와 잔차 캐시 하나로 합쳐 메모리 예산에 맞춘다.",
+    "완전 계산하는 앵커 스텝에서 Test-Time Correction 계수 λ를 구해 원래 예측 캐시를 보정한다."
+  ],
+  "guide": {
+    "question": "확산 모델 캐시를 100분의 1로 줄여도 될까?",
+    "answer": "LiteCa는 모듈마다 따로 저장하던 특징을 게이트의 저랭크 방향별로 합쳐 적은 수의 캐시만 유지한다. 테스트 시점 보정은 일부 앵커 단계에서 실제 계산값을 보고 집계 캐시의 기여도를 다시 맞춘다.",
+    "example": "예를 들어 30개 부서가 매일 따로 보고서를 보관하는 대신, 비슷하게 움직이는 부서를 몇 개 묶음으로 요약해 저장하고 월말 원본 점검일에 묶음별 보정치를 갱신하는 것과 비슷하다.",
+    "finding": "FLUX.1-dev, TaylorSeer 비교에서 저자는 cache 6.012→0.141 GiB(97.66% 감소), latency 4.263→3.345초, speedup 3.83×→4.88×를 보고했다. 같은 표에서 PSNR은 16.0339→16.9191, LPIPS는 0.3899→0.3625였다.",
+    "limit": "핵심 유도는 캐시 특징에 선형인 forecasting method를 요구한다. Test-Time Correction 계수는 완전 계산 앵커 스텝에서만 추정되므로 비선형 예측법이나 앵커 사이의 오차까지 해결한 결과는 아니다."
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "id": "2612.37438",
+  "title": "Roll-JEPA: Compressing the World Without Losing Control",
+  "category": "other",
+  "url": "https://arxiv.org/abs/2612.37438",
+  "source": "Hugging Face Trending",
+  "originalDate": "2026-12-23",
+  "publishedAt": "2026-12-25",
+  "summary": "이 연구는 로봇 정책이 고차원 관측을 작고 제어에 유용한 표현으로 스스로 압축하도록 만들 수 있는지를 묻는다. Roll-JEPA는 현재·미래 관측의 잠재표현, 행동 블록을 재귀 처리하는 predictor, 공유 행동 head를 함께 학습해 별도 붕괴 방지 규제 없이 미래 예측과 행동 감독을 결합한다. 저자 보고로 20M 추론 파라미터 모델이 LIBERO 40개 과제에서 96.7%를 기록했고, 미래 예측은 특징 공분산 유효 rank를 79% 줄이면서 성공률을 4.17%p 높였다. 다만 일부 ablation은 단일 seed이며 실세계 평가는 두 과제 각 50회라 넓은 일반화를 입증하지 않는다.",
+  "steps": [
+    "공유 encoder가 현재 관측과 h단계 뒤 관측을 각각 잠재표현 z_t와 z_{t+h}로 바꾼다.",
+    "공유 latent predictor가 행동 블록을 순서대로 받아 현재 잠재표현을 미래 잠재표현 쪽으로 굴린다.",
+    "미래 잠재 손실과 두 시점의 행동 chunk 감독을 함께 최적화해 압축과 제어 정보를 동시에 유지한다."
+  ],
+  "guide": {
+    "question": "로봇은 미래를 예측하며 꼭 필요한 정보만 남길까?",
+    "answer": "Roll-JEPA는 미래 화면 자체가 아니라 미래의 잠재표현을 예측하게 해 관측을 압축하고, 행동 예측 감독으로 제어에 필요한 정보가 사라지지 않게 한다. Joint Embedding Predictive Architecture는 표현 공간에서 미래를 맞추는 구조다.",
+    "example": "예를 들어 컵을 집는 로봇이 카메라의 벽 무늬는 버리고 컵 위치와 손의 진행 방향만 남긴 뒤, 앞으로 할 손동작을 여러 블록으로 적용해 다음 상태를 예상하는 식이다.",
+    "finding": "저자는 20M 추론 파라미터로 LIBERO 40과제 평균 96.7%를 보고했다. 미래 예측을 넣자 특징 공분산 effective rank가 79% 감소하고 성공률이 4.17%p 상승했으며, 상위 32/384 주성분만으로 113/120 성능을 유지했다.",
+    "limit": "표현 ablation은 한 training seed에 근거하며, LIBERO-Plus의 배경 변화 성능은 61.3%로 조명 변화 94.1%보다 낮다. 실세계 결과도 plug insertion과 block stacking 두 과제, 각 50회에 한정된다."
+  }
+}

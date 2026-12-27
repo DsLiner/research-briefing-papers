@@ -1,0 +1,22 @@
+{
+  "id": "2611.15131",
+  "title": "Duo: A Reciprocal World Model for Full-Duplex Interaction",
+  "category": "other",
+  "url": "https://arxiv.org/abs/2611.15131",
+  "source": "Hugging Face Trending",
+  "originalDate": "2026-11-11",
+  "publishedAt": "2026-11-17",
+  "summary": "연구 질문은 사용자가 말하고 움직이는 동안에도 모델이 동시에 보고·듣고 판단하며 연속적인 audiovisual 응답을 생성할 수 있는가이다. Duo v1은 autoregressive Intent Module이 chunk별 참여 결정과 text·hidden state를 만들고 Realization Module이 이를 조건으로 audio·video latent를 공동 생성하며 unified timeline과 causal mask로 미래 정보 누출을 막는다. 저자들은 spontaneous conversation·interruption·scene manipulation 사례를 제시하지만 정량 벤치마크가 제한된 초기 기술 보고서이며 실제 일반화와 지연·안정성은 후속 검증이 필요하다.",
+  "steps": [
+    "global description과 실시간 user text·video를 Intent Module에 입력한다",
+    "Intent Module이 현재 chunk의 text와 hidden state를 생성한다",
+    "Realization Module이 현재 audio·video response chunk를 생성한다"
+  ],
+  "guide": {
+    "question": "말하는 도중에도 AI가 내 반응을 알아챌 수 있을까?",
+    "answer": "사용자의 말과 움직임을 계속 보면서 다음에 어떻게 반응할지 짧은 간격으로 판단합니다. 그 판단에 맞춰 목소리와 화면 속 행동을 함께 만듭니다.",
+    "example": "화상 대화 중 AI가 설명할 때 사용자가 손에 든 물건을 바꿔 보여 주면, 설명이 끝나기 전에도 그 물건에 관한 질문을 이어 갈 수 있습니다.",
+    "finding": "연구진은 Duo v1으로 대화 중 사용자가 끼어드는 상황과 사용자의 움직임에 맞춰 가상 장면이 달라지는 사례를 시연했습니다.",
+    "limit": "초기 시연 중심의 보고서여서 다양한 환경에서 반응이 얼마나 빠르고 안정적인지는 아직 판단하기 어렵습니다."
+  }
+}

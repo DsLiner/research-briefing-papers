@@ -1,0 +1,22 @@
+{
+  "id": "2006.15704",
+  "title": "PyTorch Distributed: Experiences on Accelerating Data Parallel Training",
+  "category": "runtime",
+  "url": "https://arxiv.org/abs/2006.15704",
+  "source": "Hugging Face Trending",
+  "originalDate": "2020-06-29",
+  "publishedAt": "2026-11-16",
+  "summary": "연구 질문은 PyTorch 데이터 병렬 학습에서 로컬 학습과의 수학적 동등성을 유지하면서 계산과 통신의 중첩을 최대화할 수 있는가이다. DDP는 Python nn.Module API 아래 C++ Gradient Reduction과 c10d collective backend를 두고 gradient bucketing·autograd hook·AllReduce 중첩 및 선택적 동기화 생략을 결합한다. 저자 보고로 적절한 bucket 설정은 2배가 넘는 속도 차이를 만들 수 있고 256 GPU에서 거의 선형 확장했지만, 최적 구성은 모델·네트워크·unused parameter 패턴에 따라 달라진다.",
+  "steps": [
+    "각 GPU의 모델 복제본에서 순전파와 역전파를 수행한다",
+    "준비된 gradient를 bucket으로 묶어 AllReduce와 계산을 중첩한다",
+    "동기화된 gradient로 모든 복제본을 동일하게 갱신한다"
+  ],
+  "guide": {
+    "question": "여러 컴퓨터가 AI를 함께 가르칠 때 왜 기다릴까?",
+    "answer": "각자 계산한 결과를 모아 같은 방향으로 AI를 수정해야 하기 때문입니다. 연구진은 먼저 끝난 계산부터 묶어 공유하고 그동안 나머지 계산을 계속해 대기 시간을 줄였습니다.",
+    "example": "여러 반의 시험지를 함께 채점할 때 한 묶음이 끝날 때마다 점수를 집계 담당자에게 넘기고 곧바로 다음 묶음을 채점합니다.",
+    "finding": "여러 GPU가 서로 주고받을 데이터를 얼마나 모아 보낼지에 따라 속도가 2배 넘게 달라졌습니다. 연구진은 GPU 256개까지 거의 비례해 처리량이 늘었다고 보고했습니다.",
+    "limit": "너무 작게 묶으면 전송 횟수가 늘고 너무 크게 묶으면 첫 전송이 늦어져, 알맞은 크기는 환경에 따라 달라집니다."
+  }
+}

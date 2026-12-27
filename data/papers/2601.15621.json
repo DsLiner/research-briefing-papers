@@ -1,0 +1,22 @@
+{
+  "id": "2601.15621",
+  "title": "Qwen3-TTS Technical Report",
+  "category": "other",
+  "url": "https://arxiv.org/abs/2601.15621",
+  "source": "Hugging Face Trending",
+  "originalDate": "2026-01-22",
+  "publishedAt": "2026-11-18",
+  "summary": "연구 질문은 다국어 음성의 의미·음향 세부를 유지하면서 text input부터 waveform까지 낮은 지연으로 streaming TTS를 수행할 수 있는가이다. Qwen3-TTS는 dual-track LM에 25Hz single-codebook 또는 12.5Hz 16-layer multi-codebook tokenizer를 결합하고 12Hz 경로는 MTP가 residual codebook을 생성해 causal ConvNet으로 복원한다. 저자 보고로 0.6B 12Hz 모델의 concurrency 1 first-packet latency는 내부 vLLM 환경에서 97ms였고 tokenizer는 LibriSpeech에서 PESQ-WB 3.21·STOI 0.96·SIM 0.95를 기록했다. 해석상 지연 수치는 내부 엔진·최적화 조건에 의존하며 보고서에는 독립 재현이나 명시적 한계 절이 없다.",
+  "steps": [
+    "문자 토큰과 이전 음향 토큰, 선택적 화자·지시 조건을 이중 경로 Qwen3 언어모델에 결합한다",
+    "12Hz 경로는 본체가 0번 의미 코드북을 예측하고 MTP가 나머지 음향 코드북을 생성한다",
+    "완전 인과 Code2Wav 디코더가 토큰 프레임을 파형 패킷으로 바꿔 스트리밍 출력한다"
+  ],
+  "guide": {
+    "question": "문장을 다 읽기 전에 AI가 말하기 시작할 수 있을까?",
+    "answer": "새로 들어오는 글과 직전까지 만든 소리를 함께 참고해 짧은 음성 조각을 차례로 내보냅니다. 문장 전체의 녹음이 완성될 때까지 기다릴 필요가 줄어듭니다.",
+    "example": "내비게이션이 긴 길 안내를 준비하면서 먼저 ‘잠시 후’를 들려주고 그동안 나머지 안내 음성을 만드는 식입니다.",
+    "finding": "Qwen3-TTS의 0.6B·12Hz 모델은 연구팀의 vLLM 환경에서 요청 한 건을 처리할 때 첫 음성 조각을 97밀리초 만에 내보냈습니다.",
+    "limit": "첫 음성 조각을 내보내는 시간은 최적화한 내부 환경에서 측정했으며, 사용자가 실제로 듣기까지의 통신 시간은 별도입니다."
+  }
+}

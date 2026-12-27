@@ -1,0 +1,22 @@
+{
+  "id": "2611.13615",
+  "title": "Synapse-Control: Making Agent Experience Actionable with Lightweight Runtime Control",
+  "category": "agents",
+  "url": "https://arxiv.org/abs/2611.13615",
+  "source": "arXiv",
+  "originalDate": "2026-11-10",
+  "publishedAt": "2026-11-13",
+  "summary": "규칙과 1.7B 분류기로 도구 실행 조언을 전달할 시점을 고르는 런타임으로, 생성형 실패 진단과 성공률·보조 제어시간을 동시에 비교할 수 있다.",
+  "steps": [
+    "도구 실행 중 조언 후보 감지",
+    "규칙과 소형 분류기로 타이밍 판정",
+    "필요한 순간에 조언 제공"
+  ],
+  "guide": {
+    "question": "막힌 AI에 언제 어떤 힌트를 줘야 할까?",
+    "answer": "작은 AI가 과거 경험에서 뽑은 힌트를 평가하고, 최근에 해 준 조언은 되풀이하지 않습니다. 큰 AI가 매번 실패 원인을 글로 쓰던 방식보다 조언 처리 시간이 약 절반으로 줄었습니다.",
+    "example": "온라인 주문이 계속 실패한다면 누락된 필수 입력란이 있는지 먼저 확인합니다. 조금 전에 우편번호 입력을 안내했다면 같은 말을 또 할지 판단합니다.",
+    "finding": "저자 실험에서 AppWorld·WebShop 보조 제어 시간이 Sentry 대비 각각 50.2%, 51.0% 줄었습니다. 성공 건수는 270건으로 Base보다 29.8% 많았습니다.",
+    "limit": "절반으로 줄어든 시간은 조언을 처리하는 데 든 시간입니다. 과제 전체가 두 배 빨라졌다는 뜻은 아닙니다."
+  }
+}

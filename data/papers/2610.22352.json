@@ -1,0 +1,22 @@
+{
+  "id": "2610.22352",
+  "title": "SUPRA-TEX: 3D Generation with Super-Aligned Texture",
+  "category": "other",
+  "url": "https://arxiv.org/abs/2610.22352",
+  "source": "Hugging Face Trending",
+  "originalDate": "2026-10-15",
+  "publishedAt": "2026-11-16",
+  "summary": "연구 질문은 단일 참조 이미지의 글자·무늬·재질 경계를 보이는 표면에 정확히 고정하면서 보이지 않는 3D 표면까지 일관된 PBR 재질로 완성할 수 있는가이다. SUPRA-Tex는 MLLM 기반 2D material translator가 albedo·metallic·roughness를 분리하고 가시 표면에 투영한 값을 frozen material encoder로 observation latent화한 뒤 Interleaved Flow Transformer가 고정 anchor를 참조해 미관측 영역과 전체 표면을 번갈아 갱신한다. 저자 보고로 인간 선호 51.1~84.8%와 VLM PBR 최고점 동률 8.67을 얻었지만, 잘못된 상류 geometry·camera alignment와 가시성 경계 너머의 패턴 완성 오류가 주요 한계다.",
+  "steps": [
+    "참조 이미지에서 조명과 분리된 PBR map을 추정한다",
+    "가시 표면 관측을 native observation latent로 인코딩한다",
+    "고정 anchor를 읽으며 미관측 영역과 전체 표면을 교대 완성한다"
+  ],
+  "guide": {
+    "question": "사진 한 장으로 물체의 뒷면 재질도 만들 수 있을까?",
+    "answer": "SUPRA-Tex는 사진에서 빛의 영향을 분리해 표면의 색과 거칠기를 추정합니다. 이 정보를 입체 모형 위에 고정해 두고 가려진 부분의 재질을 채웁니다.",
+    "example": "앞면에 무광 유약이 보이는 도자기라면 뒷면도 자연스럽게 이어지도록 채웁니다. 조명 위치를 옮기면 반짝이는 부분도 함께 달라집니다.",
+    "finding": "비교 기법에 따라 사람 평가에서 SUPRA-Tex를 선호한 비율은 51.1~84.8%였습니다.",
+    "limit": "사진에 보이지 않는 뒷면은 추정한 결과이므로 실제 무늬나 재질과 다를 수 있습니다."
+  }
+}

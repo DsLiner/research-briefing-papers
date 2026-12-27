@@ -1,0 +1,22 @@
+{
+  "id": "2611.12304",
+  "title": "Evolving Infra: Agent-Adaptive LLM Serving at Scale",
+  "category": "runtime",
+  "url": "https://arxiv.org/abs/2611.12304",
+  "source": "arXiv",
+  "originalDate": "2026-11-09",
+  "publishedAt": "2026-11-13",
+  "summary": "에이전트 실행 신호로 Prefill·Decode 자원과 KV 캐시를 조정하며, 최대 256개 GB300을 사용한 저자 실험을 참고해 자체 부하에서 고정 배치와 p95 TTFT를 비교할 수 있다.",
+  "steps": [
+    "에이전트 실행 패턴 관측",
+    "Prefill·Decode와 KV 캐시를 부하에 맞춰 조정",
+    "고정 배치 대비 첫 토큰 지연 비교"
+  ],
+  "guide": {
+    "question": "AI가 바쁠 때 장비의 역할을 바꾸면 빨라질까?",
+    "answer": "입력을 읽는 일과 답을 쓰는 일 중 어느 쪽이 바쁜지 보고 장비의 역할을 바꿉니다. 여러 작업에서 다시 쓸 계산 결과도 남겨 두자 요청을 처리하는 시간이 줄었습니다.",
+    "example": "자료를 검토할 때는 읽는 인원을 늘리고 보고서를 쓸 때는 집필 인원을 늘립니다. 역할을 옮겨도 다른 팀이 쓰는 자료 정리본은 남겨 둡니다.",
+    "finding": "36개 GB300 저자 실험에서 평균 요청 지연과 P95 TTFT는 최적 사례에서 각각 NVIDIA Dynamo의 1/4.1과 1/14 수준으로 줄었습니다.",
+    "limit": "대규모 장비에서 얻은 최대 개선 폭을 소규모 서비스의 평균 효과로 기대하기는 어렵습니다."
+  }
+}

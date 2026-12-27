@@ -1,0 +1,22 @@
+{
+  "id": "2611.10649",
+  "title": "MACaQ: Fast, Model Agnostic Calibrated Quantization for Low-Precision Weights and Activations",
+  "category": "runtime",
+  "url": "https://arxiv.org/abs/2611.10649",
+  "source": "Hugging Face Trending",
+  "originalDate": "2026-11-07",
+  "publishedAt": "2026-11-15",
+  "summary": "MACaQ는 각 선형층을 독립적으로 보정해 가중치와 활성값을 MXFP4로 양자화하며, 한 번에 한 층만 메모리에 올려 큰 모델도 처리합니다.",
+  "steps": [
+    "각 선형층의 활성값에 크기 조정과 블록 변환 적용",
+    "역변환을 가중치에 반영하고 FP4 값으로 양자화",
+    "헤시안 정보를 활용해 개별 양자화 값을 보정"
+  ],
+  "guide": {
+    "question": "큰 AI를 메모리에 다 올리지 않고 압축할 수 있을까?",
+    "answer": "MACaQ는 AI를 한 층씩 불러와 계산에 쓰는 숫자를 더 적은 비트로 표현하고 오차를 줄입니다. 메모리에는 한 번에 한 층만 올리면 됩니다.",
+    "example": "두꺼운 사진첩을 한 장씩 꺼내 색상 수를 줄이고 원본과 비교해 보정하면, 책상 위에는 지금 다루는 사진만 놓으면 됩니다.",
+    "finding": "저자 실험에서 122B 모델을 64분·GPU 메모리 32.5GB로 양자화했다. Qwen3-32B의 vLLM 추론 오버헤드는 순수 MXFP4 대비 2.3%였다.",
+    "limit": "압축 과정이 빨라져도 답변까지 빨라진다는 뜻은 아닙니다. 답할 때 추가 계산이 필요합니다."
+  }
+}

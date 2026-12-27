@@ -1,0 +1,22 @@
+{
+  "id": "2612.04855",
+  "title": "BLIP-3D: Fully Open Recipe and Data for Unified Text-to-3D and Image-to-3D Generation",
+  "category": "other",
+  "url": "https://arxiv.org/abs/2612.04855",
+  "source": "Hugging Face Trending",
+  "originalDate": "2026-12-03",
+  "publishedAt": "2026-12-08",
+  "summary": "이 연구는 텍스트·단일 이미지·여러 비정렬 뷰를 하나의 네이티브 3D 생성기로 통합하면서 의미 이해와 기하 정밀도를 함께 보존할 수 있는지 묻는다. BLIP-3D는 Qwen3-VL과 DINOv3 조건 토큰을 공유 인터페이스로 만들고, Structure·Geometry·Material DiT를 순차 실행해 PBR asset을 생성한다. 저자 보고에 따르면 image-to-3D 인간 선호는 60.0%(차순위 21.6%), text-to-3D 속성 결합은 90%(TRELLIS-text 58%), 네 뷰의 반대면 유사도는 .804에서 .858로 올랐다. 해석상 결과 범위는 200개 held-out asset과 연구팀 소속 5명의 50-case 선호 평가에 기반하므로 더 넓은 사용자·자산 분포로의 일반화는 별도 검증이 필요하다.",
+  "steps": [
+    "텍스트는 Qwen3-VL로, 단일·다중 이미지는 Qwen3-VL과 DINOv3로 인코딩해 의미 토큰과 조밀한 공간 토큰을 만든다.",
+    "공통 조건 토큰을 Structure·Geometry·Material DiT에 넣어 세 3D latent를 순서대로 복원한다.",
+    "동결 VAE가 세 latent를 mesh와 색상·금속성·거칠기 map을 가진 PBR asset으로 디코딩한다."
+  ],
+  "guide": {
+    "question": "한 AI가 글로도 사진으로도 입체 모형을 만들까?",
+    "answer": "BLIP-3D는 글이나 사진에서 물체의 특징을 읽은 뒤 전체 구조, 세부 모양, 표면 재질을 차례로 만듭니다. 글로 지정한 특징을 정확한 부위에 적용하는 데 강점을 보였습니다.",
+    "example": "‘파란 좌판에 금속 다리가 달린 의자’라고 입력합니다. 다리까지 파랗게 칠하거나 좌판까지 금속으로 만들지 않는지 확인합니다.",
+    "finding": "글에서 지정한 특성을 올바른 부위에 적용한 비율은 BLIP-3D가 90%, 비교 모델 TRELLIS-text가 58%였습니다.",
+    "limit": "사람의 선호도 평가는 연구팀에 속한 5명이 사례 50개를 살펴본 결과라 일반 사용자의 취향과 다를 수 있습니다."
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "id": "2608.22237",
+  "title": "Read Less, Solve More: Token-Efficient Sparse Reading of External Content for AI Agents",
+  "category": "runtime",
+  "url": "https://arxiv.org/abs/2608.22237",
+  "source": "Hugging Face Trending",
+  "originalDate": "2026-11-07",
+  "publishedAt": "2026-11-17",
+  "summary": "연구 질문은 web agent가 전체 문서·페이지·저장소를 과잉 노출하지 않고 현재 결정에 필요한 증거만 읽도록 제어할 수 있는가이다. SparseRead는 Read Intent Protocol과 Evidence State, artifact별 Adaptive Reader Backend, 누적 노출을 제한하는 Budgeted Read Gate를 agent와 model 수정 없이 삽입하며 필요하면 faithful full-view로 전환한다. 저자 보고로 token을 최대 92.9%, wall time을 최대 89.0% 줄이고 97% 설정에서 품질을 유지·개선했지만 low-sparsity 작업에서는 강제 sparse reading이 token을 210~309% 늘릴 수 있다.",
+  "steps": [
+    "agent가 현재 subgoal과 필요한 증거를 Read Intent로 명시한다",
+    "Reader Selector가 artifact 유형·신뢰도·비용에 맞는 backend를 고른다",
+    "Budgeted Read Gate가 sparse EvidencePack 또는 full-view fallback을 선택한다"
+  ],
+  "guide": {
+    "question": "AI가 문서에서 필요한 부분만 읽어도 답을 찾을까?",
+    "answer": "지금 필요한 정보와 이미 읽은 범위를 기록해 관련 부분부터 읽습니다. 전체 맥락이 필요한 경우에는 원문 전체를 읽도록 전환해 불필요한 읽기 비용을 줄입니다.",
+    "example": "가전제품의 오류 번호를 찾을 때는 설명서의 해당 항목부터 읽고, 여러 원인이 얽혀 있다면 점검 절차 전체로 범위를 넓힙니다.",
+    "finding": "모델 6종과 작업 유형 5종을 비교한 실험에서 전체를 읽는 방식보다 처리한 글 조각 수가 최대 92.9%, 작업 시간이 최대 89.0% 줄었습니다.",
+    "limit": "문서 대부분을 읽어야 하는 과제에서는 부분 검색을 고집하면 오히려 읽는 분량이 늘 수 있습니다."
+  }
+}

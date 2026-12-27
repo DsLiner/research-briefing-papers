@@ -1,0 +1,22 @@
+{
+  "id": "2612.11715",
+  "title": "LoopViM: Looped Visual Memory Transformer",
+  "category": "runtime",
+  "url": "https://arxiv.org/abs/2612.11715",
+  "source": "Hugging Face Trending",
+  "originalDate": "2026-12-07",
+  "publishedAt": "2026-12-10",
+  "summary": "LoopViM은 다수 시점 3D 복원에서 모든 시각 토큰의 전역 self-attention 비용 없이 반복 추론 깊이를 늘릴 수 있는지를 묻는다. 저자들은 작은 recurrent working memory가 dense 시각 특징을 Gather한 뒤 Broadcast하도록 해 전역 상호작용을 저랭크화하고, 한 모델에서 메모리 용량과 반복 수를 추론 시 조절한다. 저자 보고로 full-attention DVLT와 비슷한 품질에서 계산량을 4.7배 줄이거나 비슷한 계산량에서 평균 과제 점수를 37.8% 높였지만, 반복을 과도하게 늘리면 일부 지표가 되돌아간다.",
+  "steps": [
+    "여러 입력 시점을 한 번 인코딩해 dense visual features와 작은 memory를 만든다.",
+    "각 반복에서 memory가 특징을 Gather하고 Broadcast해 저랭크 전역 상호작용을 수행한다.",
+    "업데이트된 특징·memory를 R회 재사용한 뒤 dense 특징만 3D 복원으로 디코딩한다."
+  ],
+  "guide": {
+    "question": "수많은 사진을 입체 모형 하나로 합치려면?",
+    "answer": "모든 사진의 세부 정보를 일일이 맞대는 대신, 공통 단서를 작은 메모에 모아 각 사진에 돌려주는 일을 반복합니다. 입체 복원 품질을 유지하면서 계산량을 줄였습니다.",
+    "example": "여행 사진을 찍은 사람들이 서로의 사진을 모두 돌려 보지 않고, 공통으로 찍힌 건물의 모서리와 창문 위치를 지도 한 장에 표시해 맞추는 셈입니다.",
+    "finding": "여러 시점의 사진으로 입체 구조를 복원하는 실험에서 LoopViM은 기존 DVLT와 비슷한 계산량을 쓰면서 평균 과제 점수가 37.8% 더 높았습니다.",
+    "limit": "비교를 지나치게 많이 반복하면 일부 평가 점수가 다시 떨어졌습니다."
+  }
+}

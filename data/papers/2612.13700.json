@@ -1,0 +1,22 @@
+{
+  "id": "2612.13700",
+  "title": "WearAct: Streaming, High-Quality and Interactive Video Virtual Try-On",
+  "category": "rl",
+  "url": "https://arxiv.org/abs/2612.13700",
+  "source": "Hugging Face Trending",
+  "originalDate": "2026-12-08",
+  "publishedAt": "2026-12-10",
+  "summary": "이 연구는 라이브 비디오에서 옷의 정체성을 오래 유지하면서 지퍼·후드 같은 사용자 상호작용에도 반응하는 가상 착용을 목표로 한다. 저자들은 실행·거절 상호작용 쌍과 이미지 유래 편집 클립으로 양방향 모델을 학습한 뒤, causal DMD와 이벤트 중심 streaming RL로 2-step 스트리밍 모델을 만든다. 저자 보고로 WearAct-Bench Overall 91.12(최강 상용 스트리밍 84.84), 상호작용 3.57(기존 최고 2.85)을 기록했지만 이 점수는 제안 벤치마크와 보상 설계에 묶여 있다.",
+  "steps": [
+    "착용·상호작용 실행/거절 영상과 이미지 유래 편집 클립을 구성한다.",
+    "다중 과제 SFT와 WearAlign 뒤 causal adaptation·DMD로 2-step 모델을 만든다.",
+    "이벤트 pivot에서 미래 청크까지 채점하는 streaming RL로 반응성을 보정한다."
+  ],
+  "guide": {
+    "question": "가상으로 입은 옷도 손짓에 따라 움직일까?",
+    "answer": "AI가 손동작에 따라 옷이 어떻게 변해야 하는지 앞뒤 장면을 보며 배웠습니다. 생방송처럼 영상이 이어지는 동안에도 지퍼나 후드를 만지는 동작을 옷에 반영합니다.",
+    "example": "티셔츠를 입고 카메라 앞에서 지퍼를 올리는 시늉을 하면, 화면 속 가상 재킷의 지퍼가 손을 따라 올라갑니다.",
+    "finding": "연구진이 만든 WearAct-Bench에서 720p WearAct의 종합 점수는 91.12점, 비교 대상 중 가장 높은 Decart Lucy VTON3.6은 84.84점이었습니다.",
+    "limit": "옷이 움직이는 모습에 대한 평가이므로 실제로 입었을 때 크기나 착용감이 맞을지는 알 수 없습니다."
+  }
+}

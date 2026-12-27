@@ -1,0 +1,22 @@
+{
+  "id": "2611.21218",
+  "title": "InclusionMed: Benchmarking AI for Inclusive Healthcare",
+  "category": "benchmark",
+  "url": "https://arxiv.org/abs/2611.21218",
+  "source": "Hugging Face Trending",
+  "originalDate": "2026-11-16",
+  "publishedAt": "2026-11-18",
+  "summary": "연구 질문은 의료 AI 평가가 다양한 의료 역할·역량·환경을 실제로 포괄하는지 체계적으로 선별하고 비교할 수 있는가이다. InclusionMed는 388개 후보를 6개 기준 audit와 independent reproduction으로 거른 뒤 4개 공개 benchmark와 private DxFiles를 role×capability Atlas에 배치하고 Index로 집계한다. 저자 보고로 frontier model의 Index는 17.5~49.1/100이었고 상위 10개 모델 모두 patient communication이 clinical decision-making보다 높았다. 한계로 현재 9개 Atlas cell 중 3개만 채워졌고 지리 설정이 확인된 338개 task 중 318개가 미국이며 patient/public 중심 benchmark가 없다.",
+  "steps": [
+    "문헌·공개 플랫폼·커뮤니티에서 후보를 수집해 역할·역량별 카드로 정리한다",
+    "의료 관련성부터 판별력까지 6개 기준으로 감사하고 후보 벤치마크를 독립 재현한다",
+    "포함된 5개 벤치마크를 각각 20%로 정규화·집계해 역할·역량·비용별 지수를 보고한다"
+  ],
+  "guide": {
+    "question": "설명을 잘하는 의료 AI는 임상 판단도 잘할까?",
+    "answer": "의료 AI의 순위는 맡은 역할과 과제에 따라 달라졌습니다. 종합 순위 상위권 모델조차 환자와 소통하는 과제에 비해 임상 판단 과제에서 낮은 점수를 받았습니다.",
+    "example": "검사 결과를 쉬운 말로 설명하는 문제와 여러 검사 결과를 종합해 다음 조치를 고르는 문제를 나눠 채점하면 서로 다른 강점이 드러납니다.",
+    "finding": "평가 5종을 종합한 InclusionMed 지수는 100점 만점에 17.5~49.1점이었습니다. 상위 10개 모델 모두 환자 소통 점수가 임상 의사결정 점수보다 높았습니다.",
+    "limit": "아홉 가지 역할·역량 조합 중 세 가지만 평가했고, 지역이 확인된 과제 대부분이 미국을 배경으로 합니다."
+  }
+}

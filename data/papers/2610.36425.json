@@ -1,0 +1,22 @@
+{
+  "id": "2610.36425",
+  "title": "Repulsive Population Policy Gradients for Behaviorally Diverse Reinforcement Learning",
+  "category": "rl",
+  "url": "https://arxiv.org/abs/2610.36425",
+  "source": "arXiv",
+  "originalDate": "2026-10-27",
+  "publishedAt": "2026-10-30",
+  "summary": "PPO 정책 집단에 행동 특성 기반 반발을 추가하는 QD-RL 방법으로, 같은 상호작용 예산에서 평균 보상과 행동 다양성을 함께 비교할 수 있다.",
+  "steps": [
+    "PPO로 여러 후보 정책 학습",
+    "행동 특성이 가까운 정책에 반발 적용",
+    "같은 예산에서 보상과 다양성 측정"
+  ],
+  "guide": {
+    "question": "점수를 지키면서 다양한 전략을 배우려면?",
+    "answer": "여러 AI가 비슷한 행동을 반복하면 서로 다른 방법을 시도하도록 보상을 조정합니다. 게임 화면을 보고 배운 실험에서 기존과 비슷한 성적을 내며 전략이 다양해졌습니다.",
+    "example": "여러 선수가 모두 같은 길로 골을 넣으려 할 때, 측면 돌파나 짧은 패스 등 다른 작전으로도 득점하면 추가 점수를 주는 식입니다.",
+    "finding": "픽셀 기반 Atari에서는 PPO 수준의 정책 품질을 유지하면서 행동 다양성을 높였습니다. 저자들은 연속 제어와 LLM 미세조정에도 적용했습니다.",
+    "limit": "어떤 행동을 서로 다르다고 정하는지에 따라 다양성 점수의 의미가 달라집니다."
+  }
+}

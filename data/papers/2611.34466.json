@@ -1,0 +1,22 @@
+{
+  "id": "2611.34466",
+  "title": "EgoUseBench: Benchmarking Computer-Use Agents under Evolving First-Person Contexts",
+  "category": "benchmark",
+  "url": "https://arxiv.org/abs/2611.34466",
+  "source": "Hugging Face Trending",
+  "originalDate": "2026-11-25",
+  "publishedAt": "2026-11-27",
+  "summary": "컴퓨터 사용 에이전트가 실행 중 계속 들어오는 1인칭 관찰과 바뀌는 사용자 의도에 맞춰 이미 한 디지털 행동을 수정할 수 있는지가 연구 질문이다. EgoUseBench는 74시간이 넘는 실제 1인칭 영상으로 693개 과제를 만들고 Computer-Use·Offline Ego Use·Online Ego Use를 Graft·Refresh·Clarify 변화 유형과 검증된 최종 웹 상태로 비교한다. 저자 보고로 여섯 모델의 Online 성공률은 39.0~87.0%였으며, 평균적으로 명시적 Computer-Use보다 26.3% 낮았다. 한계로 200개 주평가 과제를 모델당 한 번씩만 실행했고 Amazon·YouTube·Google Maps의 로컬 모사 환경에 국한되어 실제 웹 변동성은 포함하지 않는다.",
+  "steps": [
+    "1인칭 영상에서 대상과 요구를 정하고 Graft·Refresh·Clarify 변화 시점을 배치한 뒤, 초기와 최종 요구를 만족하는 웹 상태를 독립 검수한다.",
+    "에이전트에는 현재 영상 묶음, 웹 화면과 접근성 트리, 해당 단계까지 도착한 사용자 메시지만 주고 한 단계에 한 JSON 행동을 허용한다.",
+    "종료 시 장바구니·저장 목록 등 최종 웹 상태를 검증된 목표 상태 집합과 정확히 비교하고 변화 전후 행동 수정도 별도로 분석한다."
+  ],
+  "guide": {
+    "question": "사용자가 본 장면이 바뀌면 AI도 계획을 고칠까?",
+    "answer": "사용자가 보는 장면을 계속 전달하며 온라인 작업을 맡겼습니다. 처음부터 지시가 분명할 때보다 새 단서를 보고 이미 한 일을 고쳐야 할 때 성공률이 낮았습니다.",
+    "example": "요리 영상을 보며 장바구니에 우유를 넣었는데 사용자가 냉장고를 열자 우유가 보입니다. AI가 새로 살 필요가 있는지 묻고 목록을 바꿔야 합니다.",
+    "finding": "사용자 시점 영상 74시간 이상으로 만든 EgoUseBench에서 상황을 계속 전달한 조건의 평균 성공률은 지시가 명확한 조건보다 상대적으로 26.3% 낮았습니다.",
+    "limit": "쇼핑·영상·지도 사이트를 복제한 실험 환경을 썼고, 주요 평가 과제는 각 모델이 한 번씩만 수행했습니다."
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "id": "2612.07890",
+  "title": "CodeV: Taming Video Generation via Agentic Coding",
+  "category": "agents",
+  "url": "https://arxiv.org/abs/2612.07890",
+  "source": "Hugging Face Trending",
+  "originalDate": "2026-12-04",
+  "publishedAt": "2026-12-09",
+  "summary": "이 연구는 복합적인 동작·카메라·장면 상태 제약을 코드로 명시한 proxy와 diffusion 렌더링으로 정확히 지킬 수 있는지 묻는다. CodeV는 Parser·Director·Choreographer·Coder가 실행 가능한 Three.js 장면을 만들고, Verifier가 proxy와 execution metadata를 검사해 오류를 해당 agent로 돌려보낸 뒤 Generalized Proxy Renderer가 최종 영상을 합성한다. 저자 보고에 따르면 CodeVid-Bench에서 전체 점수 0.791로 Seedance 2.5의 0.778을 넘었고, adaptive refinement 제거 시 action/camera 정확도가 0.945/0.924에서 0.855/0.833으로 하락했다. 해석상 자체 60개 요청과 Gemini 3.1 Pro 판정에 의존한 평가이므로 사람 평가와 더 넓은 장르에서의 재검증이 필요하다.",
+  "steps": [
+    "Parser와 Director가 텍스트·참조에서 제약을 추출하고 actor·camera timeline이 분리된 storyboard를 만든다.",
+    "Choreographer와 Coder가 표현·motion tool을 고른 뒤 Three.js 프로그램을 실행하고 Verifier가 오류를 환류한다.",
+    "검증된 proxy와 metadata 정렬 prompt를 CodeV-Renderer에 넣어 구조를 지키는 사실적 영상을 생성한다."
+  ],
+  "guide": {
+    "question": "AI 영상의 동작과 카메라를 따로 지시할 수 있을까?",
+    "answer": "영상 제작 전에 동작과 카메라 경로를 코드로 짜서 간단한 입체 장면을 만듭니다. 지시와 어긋난 부분을 먼저 고치자 완성 영상에서 동작과 카메라 지시를 더 잘 지켰습니다.",
+    "example": "‘아이가 공을 찰 때 카메라는 공을 따라가라’고 요청합니다. 예행 영상에서 카메라가 아이만 비추면 경로부터 고치고 마지막에 질감과 배경을 입힙니다.",
+    "finding": "CodeVid-Bench에서 CodeV의 종합 점수는 0.791, Seedance 2.5는 0.778이었습니다. CodeV의 오류 수정 단계를 빼자 카메라 지시 정확도가 0.924에서 0.833으로 떨어졌습니다.",
+    "limit": "연구진이 만든 60개 요청을 다른 AI가 채점한 결과라 다양한 장르에서 사람이 느끼는 품질과는 다를 수 있습니다."
+  }
+}

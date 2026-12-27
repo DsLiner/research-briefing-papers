@@ -3,6 +3,20 @@
   "title": "FreeToken: Efficient Edge-Native MoE Serving with Bandwidth-Adaptive Execution",
   "category": "runtime",
   "url": "https://arxiv.org/abs/2608.16157",
+  "source": "Hugging Face Trending",
+  "originalDate": "2026-08-17",
   "publishedAt": "2026-11-15",
-  "summary": "FreeToken은 AI 계산에 필요한 부분이 그래픽카드에 없을 때 일부를 중앙처리장치에 맡깁니다. 나머지는 그래픽카드로 옮겨 두 장치가 동시에 일하도록 합니다."
+  "summary": "FreeToken은 로컬 기기에서 메모리 대역폭과 실행 부하를 함께 고려해 MoE 모델 전문가 가중치의 배치와 CPU·GPU 계산을 조정한다. 저자는 여러 로컬 하드웨어 조합과 에이전트 부하에서 실행 가능성을 실험했다.",
+  "steps": [
+    "기기의 메모리와 대역폭 제약 관측",
+    "전문가 가중치 배치와 CPU·GPU 실행 조정",
+    "여러 하드웨어에서 서빙 처리 성능 측정"
+  ],
+  "guide": {
+    "question": "그래픽카드에 다 담기지 않는 AI를 PC에서 돌리려면?",
+    "answer": "FreeToken은 AI 계산에 필요한 부분이 그래픽카드에 없을 때 일부를 중앙처리장치에 맡깁니다. 나머지는 그래픽카드로 옮겨 두 장치가 동시에 일하도록 합니다.",
+    "example": "프린터 한 대에 일이 몰리면 일부 서류는 옆 프린터에서 바로 뽑고 나머지만 빠른 프린터로 보내는 것과 비슷합니다.",
+    "finding": "저자 보고 단일 RTX PRO 6000 워크스테이션의 753B GLM-5.2 수학 과업에서 llama.cpp 대비 처리량이 약 2배였습니다.",
+    "limit": "장치 간 전송 속도와 메모리 용량에 따라 맡길 수 있는 작업이 달라져, 모든 PC에서 같은 크기의 AI를 돌릴 수는 없습니다."
+  }
 }

@@ -1,0 +1,22 @@
+{
+  "id": "2612.11698",
+  "title": "Fantastic Tokens and Where to Edit Them: Fast, Faithful Editing with Sparse Edit Maps",
+  "category": "runtime",
+  "url": "https://arxiv.org/abs/2612.11698",
+  "source": "Hugging Face Trending",
+  "originalDate": "2026-12-07",
+  "publishedAt": "2026-12-10",
+  "summary": "Revelio는 확산 편집기가 모든 토큰을 다시 계산해 비편집 영역까지 바꾸는 문제를 해결하려 한다. 저자들은 기존 editing DiT를 1-step edit-map predictor로 전용하고, sparse editor가 표시된 토큰만 denoise하며 나머지는 입력 latent에서 그대로 복사하게 한다. 저자 보고로 이미지·비디오에서 DiT 계산량을 2.8–3.9배 줄이면서 보존성과 다회 편집 안정성을 높였지만, 지도 자체가 틀리거나 큰 전역 편집이면 희소성 이점이 줄어든다.",
+  "steps": [
+    "입력과 지시를 저해상도로 받아 map predictor가 편집할 토큰을 한 번에 표시한다.",
+    "sparse editor가 활성 토큰만 선택해 K/V cache와 함께 denoise한다.",
+    "비활성 토큰은 원본 latent에서 복사하고 합친 결과를 디코딩한다."
+  ],
+  "guide": {
+    "question": "사진에서 원하는 부분만 바꾸고 나머지를 지키려면?",
+    "answer": "AI가 먼저 고칠 부분을 표시하고 그 부분만 다시 그립니다. 나머지는 원래 정보를 복사해 계산량을 줄이고 여러 번 수정할 때도 주변이 덜 달라졌습니다.",
+    "example": "단체 사진에서 한 사람의 가방 색만 바꾸고 싶다면, 가방이 있는 부분만 골라 수정해 주변 사람의 표정과 배경을 유지합니다.",
+    "finding": "이미지와 영상을 고치는 실험에서 그림을 다시 그리는 핵심 모델의 계산량은 기존 방식의 약 26~36%로 줄었습니다. 이는 계산량을 2.8~3.9배 줄였다는 보고를 환산한 값입니다.",
+    "limit": "처음에 영역을 잘못 고르면 엉뚱한 부분을 고칠 수 있고, 화면 전체를 바꿀 때는 계산을 아끼는 효과가 작습니다."
+  }
+}

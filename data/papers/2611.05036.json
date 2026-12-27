@@ -1,0 +1,22 @@
+{
+  "id": "2611.05036",
+  "title": "ToolSpace: Scaling Tool-Centric Environment Synthesis for Long-Horizon Agents",
+  "category": "benchmark",
+  "url": "https://arxiv.org/abs/2611.05036",
+  "source": "Hugging Face Trending",
+  "originalDate": "2026-11-04",
+  "publishedAt": "2026-11-15",
+  "summary": "ToolSpace는 실제 도구 호출 이력에서 상태 의존성을 찾고 재실행으로 확인되는 작업만 남겨, 여러 단계의 도구 사용을 측정하는 평가 환경을 구성합니다.",
+  "steps": [
+    "도구 호출 이력에서 데이터·상태·재시도 의존성을 추출",
+    "서로 연결된 도구와 상태를 과업 환경으로 구성",
+    "초기 상태에서 실행을 재현하고 결과가 검증되는 과업만 보관"
+  ],
+  "guide": {
+    "question": "AI가 여러 도구를 순서대로 잘 쓰는지 어떻게 잴까?",
+    "answer": "ToolSpace는 실제 사용 기록에서 어떤 작업을 먼저 해야 다음 도구를 쓸 수 있는지 찾습니다. 처음부터 다시 실행해 성공한 절차만 평가 문제로 만듭니다.",
+    "example": "예약을 생성해야 예약 번호가 생깁니다. 이 번호로 시간을 변경한 뒤 달력에 바뀐 일정이 남았는지까지 확인하는 문제를 만듭니다.",
+    "finding": "저자 평가에서 AutomationBench Pro의 점수가 표준판보다 최대 38.2점 낮았다. 이는 합성 과업의 난도 비교다(표 2).",
+    "limit": "재실행에 성공한 문제만으로는 현장에서 발생하는 예외나 드문 오류를 모두 평가하기 어렵습니다."
+  }
+}

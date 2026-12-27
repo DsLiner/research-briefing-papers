@@ -1,0 +1,22 @@
+{
+  "id": "2612.29132",
+  "title": "Recurva: Explicit Recursive Self-Improvement via Nested Loops",
+  "category": "evolution",
+  "url": "https://arxiv.org/abs/2612.29132",
+  "source": "Hugging Face Trending",
+  "originalDate": "2026-12-18",
+  "publishedAt": "2026-12-19",
+  "summary": "이 연구는 재귀적 자기개선(RSI)을 단순 반복 최적화와 구분하고, 과적합을 감지할 수 있는 실행 가능한 프로토콜로 만들 수 있는지 묻는다. 저자들은 후보를 commit 후 동결하고, 공개 가능한 X 피드백과 방법에 숨긴 Y 보류 평가를 분리하며, loop layer를 중첩해 바깥 층이 안쪽 개선 과정을 평가하는 Recurva를 제안한다. 저자 보고에 따르면 CyberGym 재현에서 성공률이 28.47%에서 42.87%로 14.40%p 증가했지만, Harvey LAB의 macro partial은 87.99%에서 89.03%로 +1.04%p에 그쳐 95% CI가 -1.08~+3.98로 유의하지 않았다. 따라서 해석상 sealed Y는 개선과 피드백 과적합을 구분하는 진단 장치이며, 성능 향상 자체는 task headroom과 피드백 품질에 제한된다.",
+  "steps": [
+    "Method.step이 X 피드백으로 후보를 내면 runtime이 commit을 검증하고 snapshot을 동결한다.",
+    "X 결과만 다음 step에 돌려주고, sealed Y 평가는 방법에 숨긴 채 retention에만 사용한다.",
+    "step·stop·budget까지 반복한 뒤 Y 기반 retention으로 후보를 고르고 loop를 중첩 평가한다."
+  ],
+  "guide": {
+    "question": "AI가 스스로 고친 풀이법, 새 문제에도 통할까?",
+    "answer": "AI가 풀이를 고치는 과정 자체를 다시 평가합니다. 연습 때 보여 준 점수와 숨겨 둔 시험 점수를 나눠 보니 일부 과제에서는 연습 성과가 새 문제로 이어지지 않았습니다.",
+    "example": "오답 노트 작성법을 바꿔 가며 같은 문제집을 풉니다. 공부법을 확정한 뒤 처음 보는 문제로 시험을 치러 답을 외운 효과를 가려냅니다.",
+    "finding": "CyberGym 1,507개 과제에서 재현 성공률은 28.47%에서 42.87%로 올랐습니다. Harvey LAB에서는 평균 부분 점수가 1.04%포인트 올랐지만 통계적으로 뚜렷한 차이는 없었습니다.",
+    "limit": "이미 성적이 높거나 연습 중에 정확한 피드백을 받기 어려운 과제에서는 개선 폭이 작았습니다."
+  }
+}

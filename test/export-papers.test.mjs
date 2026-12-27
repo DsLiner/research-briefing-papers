@@ -15,8 +15,8 @@ function fixture(t) {
   const cwd = mkdtempSync(join(tmpdir(), 'paper-export-'));
   t.after(() => rmSync(cwd, { recursive: true, force: true }));
   const read = file => readFileSync(join(cwd, file), 'utf8');
-  const run = (input, expected = 0) => {
-    const result = spawnSync(process.execPath, [script], {
+  const run = (input, expected = 0, ...args) => {
+    const result = spawnSync(process.execPath, [script, ...args], {
       cwd, encoding: 'utf8', input: typeof input === 'string' ? input : JSON.stringify(input),
     });
     assert.equal(result.status, expected, result.stderr);
@@ -71,4 +71,31 @@ test('never replace incompatible indexes or paper records', t => {
     assert.equal(read(file), '{}');
     writeFileSync(join(cwd, file), old);
   }
+});
+
+test('feed mode excludes nonpublic records, chapter notes, images and unknown metadata', t => {
+  const { run, read } = fixture(t);
+  const guide = { question: '왜?', answer: '해설', example: '예시', finding: '결과', limit: 'E<H 조건' };
+  const paper = { ...sample, reviewed: true, source: 'arXiv', date: '2026-10-03', briefDate: '2026-11-02',
+    concept: { steps: ['1','2','3'], guide: { ...guide, extra: 'not for export' },
+      mainFigure: { caption: 'not for export' } } };
+  const blog = { ...paper, source: 'vLLM 공식 블로그', id: 'vllm:2026-11-01-example',
+    url: 'https://vllm.ai/blog/2026-11-01-example', category: 'runtime' };
+  const item = { rank: 1, kind: 'new', id: sample.id };
+  const day = { date: paper.briefDate, total: 2, entries: [item, { ...item, rank: 2, id: '2610.99999' }] };
+  const feed = { papers: [paper, blog, { ...paper, reviewed: false, id: '2610.99999' }], trendingDays: [day] };
+  assert.deepEqual(run(feed, 0, '--feed'), { changed: 1, total: 1, posts: 1, days: 1 });
+  const stored = JSON.parse(read(path));
+  assert.deepEqual(stored.guide, guide);
+  assert.equal(stored.originalDate, paper.date);
+  assert.equal(stored.publishedAt, paper.briefDate);
+  assert.ok(!read(path).includes('not for export'));
+  assert.deepEqual(JSON.parse(read('data/trending.json'))[0].entries, [item]);
+  assert.equal(JSON.parse(read('data/technical-posts.json'))[0].url, blog.url);
+  assert.equal(run(feed, 0, '--feed').changed, 0);
+  run({ papers: [{ ...blog, url: 'https://example.invalid/' }] }, 1, '--feed');
+  run({ papers: [{ ...paper, concept: {} }] }, 1, '--feed');
+  run({ papers: [], trendingDays: [{ ...day, entries: [item,item] }] }, 1, '--feed');
+  run([{ ...sample, summary: '<b>invalid</b>' }], 1);
+  assert.deepEqual(JSON.parse(read(path)), stored);
 });

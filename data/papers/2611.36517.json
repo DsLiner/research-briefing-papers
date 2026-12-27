@@ -1,0 +1,22 @@
+{
+  "id": "2611.36517",
+  "title": "ZETA: Towards Real-time AGI in the Frontier AAA Game with Zeroth Embodied Task Agent",
+  "category": "agents",
+  "url": "https://arxiv.org/abs/2611.36517",
+  "source": "Hugging Face Trending",
+  "originalDate": "2026-11-26",
+  "publishedAt": "2026-12-02",
+  "summary": "범용 멀티모달 모델로 장시간 AAA 게임을 실시간 조작할 수 있는지를 묻고, 빠른 Policy와 느린 Brain을 분리한 ZETA 및 이중 경로 추론 인프라를 제안한다. 저자 보고에 따르면 ZETA는 GTA V 메인 스토리 20시간을 완료했고 GTA VI 라이브 스트리밍에서 교차 게임 일반화를 시연했으며, 준비된 prefix를 쓰는 TP4 요청은 15개 이력 라운드에서 평균 168.9 ms였다. 저자들의 실패 분석은 빠르게 움직이는 표적을 계속 추적하는 일과 국소 오류 뒤 복구가 여전히 취약하다고 보고한다. 해석하면 GTA VI 결과는 통제된 광범위 벤치마크라기보다 시연이며, 실시간성은 5 Hz 제어 주기와 특정 H200 배치 구성 안에서 해석해야 한다.",
+  "steps": [
+    "현재 게임 프레임, 최근 상호작용, instruction·memory·reasoning을 Policy에 넣어 200 ms 게임패드 동작을 생성한다.",
+    "Policy가 국소 추론을 바꾸거나 call_brain을 요청하거나 주기적 갱신이 도착하면 Brain이 memory와 reasoning을 갱신한다.",
+    "갱신된 context를 다음 Policy 입력에 적용하고, 준비된 prefix와 실행 중인 동작을 겹쳐 5 Hz 제어를 유지한다."
+  ],
+  "guide": {
+    "question": "AI가 게임에서 순간 판단과 긴 계획을 함께 하려면?",
+    "answer": "당장 화면을 보고 조작하는 역할과 멀리 내다보고 목표를 관리하는 역할을 나눴습니다. AI는 눈앞의 변화에 대응하면서도 오랜 시간 게임의 주요 임무를 이어 갔습니다.",
+    "example": "목적지까지 차를 몰면서 한쪽은 갑자기 나타난 장애물을 피하고, 다른 쪽은 우회한 뒤에도 목적지로 갈 길을 찾습니다.",
+    "finding": "연구진은 ZETA가 GTA V에서 20시간 분량의 주요 이야기 구간을 플레이했다고 보고했습니다.",
+    "limit": "빠르게 움직이는 표적을 계속 추적하거나 실수한 뒤 복구하는 데 어려움이 있었고, 다른 게임에서는 제한적인 시연만 했습니다."
+  }
+}

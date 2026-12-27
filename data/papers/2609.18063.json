@@ -1,0 +1,22 @@
+{
+  "id": "2609.18063",
+  "title": "The Other Half of the Memory Wall: Serving 35B MoEs from SSD with Trained Routing Prediction",
+  "category": "runtime",
+  "url": "https://arxiv.org/abs/2609.18063",
+  "source": "Hugging Face Trending",
+  "originalDate": "2026-09-16",
+  "publishedAt": "2026-11-15",
+  "summary": "Edge0는 다음에 사용할 전문가 가중치를 예측해 SSD에서 미리 읽고, 복구용 LoRA로 4비트 양자화와 라우팅 변경에 따른 품질 저하를 줄입니다.",
+  "steps": [
+    "35B급 MoE의 전문가 가중치를 SSD에 저장",
+    "학습한 라우터가 미리 불러올 전문가를 선택",
+    "예측된 전문가로 추론하고 별도 LoRA로 품질 보완"
+  ],
+  "guide": {
+    "question": "메모리가 작은 컴퓨터도 큰 AI를 돌릴 수 있을까?",
+    "answer": "Edge0는 AI가 다음에 쓸 부분을 미리 골라 저장장치에서 읽어 옵니다. 지금 답을 계산하는 동안 다음 계산을 준비해 기다리는 시간을 줄입니다.",
+    "example": "요리사가 채소를 써는 동안 보조가 다음에 쓸 재료를 예측해 창고에서 꺼내 둡니다. 조리대가 작아도 모든 재료를 한 번에 올릴 필요가 없습니다.",
+    "finding": "저자 보고 M4 Pro 24GB에서 35B 모델 약 20 tok/s, 피크 활성 메모리 약 3 GiB였습니다.",
+    "limit": "실험에 쓴 컴퓨터와 저장장치의 읽기 속도가 다르면 대기 시간이 달라질 수 있습니다."
+  }
+}

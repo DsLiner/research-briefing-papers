@@ -1,0 +1,22 @@
+{
+  "id": "2612.26075",
+  "title": "Harmonizing Past and Present: Streaming Video Understanding via Complementary On-Policy Self-Distillation",
+  "category": "other",
+  "url": "https://arxiv.org/abs/2612.26075",
+  "source": "Hugging Face Trending",
+  "originalDate": "2026-12-16",
+  "publishedAt": "2026-12-18",
+  "summary": "이 연구는 스트리밍 비디오에서 과거 장면을 기억할수록 현재 지각이 흐려지는 충돌을 어떻게 완화할지 묻는다. StreamDuo는 과거 클립을 간결한 caption memory로, 현재를 raw recent frames로 표현하고, History Teacher와 Realtime Teacher의 온-정책 분포를 evidence-based routing으로 골라 하나의 학생에 reverse-KL로 증류한다. 저자들은 OVO-Bench에서 8B 모델이 평균 74.51%로 SimpleStream보다 과거 추론은 12.43점, 전체 평균은 향상됐으며 OASIS-8B보다 6.83점 높았고, StreamingBench에서는 83.31%로 SimpleStream보다 2.85점 높았다고 보고한다. 다만 captioner가 미래 질문을 모른 채 기록하므로 빠진 과거 세부는 복구할 수 없고, 잘못 적힌 캡션이 답을 뒤집을 수 있다.",
+  "steps": [
+    "과거 클립은 독립 캡션으로 압축해 caption memory에 쓰고, 현재 구간은 원본 recent frames로 유지해 질문과 함께 두 특권 뷰를 만든다.",
+    "Gold 답과의 검증으로 History·Realtime·Both 경로를 정하고, 해당 teacher 분포를 통합 student가 reverse-KL로 따라가게 한다.",
+    "추론에서는 캡션 기억과 최근 프레임을 함께 읽어 과거 회상과 실시간 지각을 결합하고 OVO-Bench·StreamingBench로 균형과 지연을 평가한다."
+  ],
+  "guide": {
+    "question": "AI가 생방송을 보면서 지난 장면도 기억하려면?",
+    "answer": "지나간 장면은 짧은 글로 요약하고 지금 벌어지는 일은 영상 그대로 살펴봅니다. 두 종류의 정보 중 질문과 관련 있는 쪽을 활용하도록 가르치자 영상 질문에 더 정확히 답했습니다.",
+    "example": "축구 중계에서 전반전 득점자는 경기 기록을 보고 확인합니다. 지금 누가 공을 가지고 있는지는 눈앞의 화면에서 확인합니다.",
+    "finding": "실시간 영상 이해 평가 StreamingBench에서 StreamDuo-8B의 정답률은 83.31%로, 최근 영상만 보는 SimpleStream보다 2.85%포인트 높았습니다.",
+    "limit": "나중에 어떤 질문이 나올지 모르고 요약하므로 글에서 빠뜨린 과거 장면의 세부 정보는 되살리기 어렵습니다."
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "id": "2612.14021",
+  "title": "RobotDLSS: Sim-to-Real Rendering from Reference Images",
+  "category": "other",
+  "url": "https://arxiv.org/abs/2612.14021",
+  "source": "Hugging Face Trending",
+  "originalDate": "2026-12-09",
+  "publishedAt": "2026-12-11",
+  "summary": "연구 질문은 시뮬레이터의 픽셀 정렬과 제어 가능성을 유지하면서 소수 실제 참조만으로 photorealistic 로봇 관측을 실시간에 가깝게 합성할 수 있는가이다. RobotDLSS는 다중 view·reference token을 backbone에서 교차주의시키고 camera ray·instance로 attention을 조절한 뒤 token-wise AdaLN으로 FLUX.2 one-step renderer를 조건화하며 이전 출력을 anchor token으로 되먹임한다. 저자 보고로 H100에서 448×256 영상을 14.5 FPS로 만들었고 π0.5 stack 성공률은 40%에서 77%, MolmoBot은 47%에서 63%로 개선됐으며 시뮬레이션 평가의 과소추정 차이는 3.4점까지 줄었다. 다만 이 속도는 H100 기준이고 reference 품질·pose tracking 오류와 장면 범위에 성능이 의존한다.",
+  "steps": [
+    "시뮬레이션 frame과 실제 reference, 선택적 G-buffer·mask·camera 정보를 토큰으로 인코딩한다.",
+    "backbone이 view 내부·view 간·reference 교차주의를 수행하고 camera ray·instance로 점수를 조절한다.",
+    "특징을 token-wise AdaLN으로 FLUX.2에 주입해 각 view를 한 단계로 렌더링하고 anchor token을 재사용한다."
+  ],
+  "guide": {
+    "question": "사진 몇 장이 로봇의 가상 훈련에 도움이 될까?",
+    "answer": "실제 작업대 사진을 참고해 가상 화면의 물체 위치는 그대로 두고 재질과 빛을 더 사실적으로 표현했습니다. 이 화면으로 연습한 로봇은 실제 블록 쌓기에 더 자주 성공했습니다.",
+    "example": "가상 연습장에 실제 책상의 나뭇결과 블록의 반짝임을 입혀 로봇이 실물 앞에서도 익숙한 모습으로 물체를 보게 합니다.",
+    "finding": "로봇 제어 모델 π0.5로 실물 블록을 쌓는 과제에서 기존 광선 추적 영상으로 훈련했을 때 성공률은 40%, RobotDLSS 영상으로 훈련했을 때는 77%였습니다.",
+    "limit": "실제 환경을 찍은 사진의 품질과 물체 위치를 추적하는 정확도에 따라 결과가 달라질 수 있습니다."
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "id": "2610.08699",
+  "title": "nanoMuse: An Open-Source Personal Agent for Every Device You Own",
+  "category": "agents",
+  "url": "https://arxiv.org/abs/2610.08699",
+  "source": "Hugging Face Trending",
+  "originalDate": "2026-10-06",
+  "publishedAt": "2026-11-16",
+  "summary": "연구 질문은 한 사용자의 여러 기기·계정·파일을 장기간 다루는 개인 에이전트를 벤더 클라우드에 종속되지 않은 공개 소프트웨어로 구현할 수 있는가이다. nanoMuse는 Android·iOS·desktop·web에 전체 agent와 파일 기반 memory를 두고 선택적 relay가 대화와 프레임을 연결하며 모든 행동은 Sentinel을 통과하도록 설계한다. 저자들은 동작 가능한 GPL-3.0 구현과 비용 추정을 제시하지만 hands 평가 suite와 공개 전용 모델은 로드맵 단계이고 고위험 작업의 정량 안전성 평가는 아직 없다.",
+  "steps": [
+    "각 기기에서 agent가 대화와 파일 memory를 유지한다",
+    "Sentinel이 행동을 검사하고 가능한 기기의 Hands가 화면을 조작한다",
+    "선택적 relay가 기기 간 대화와 승인된 정보를 동기화한다"
+  ],
+  "guide": {
+    "question": "휴대폰과 PC에서 AI 비서가 일을 이어 가려면?",
+    "answer": "nanoMuse는 기기마다 AI 비서를 두고 필요할 때 중계 서버로 대화나 선택한 내용을 공유합니다. 각 기기에서 실행할 행동을 검사하고 기억은 사용자가 읽을 수 있는 파일에 저장합니다.",
+    "example": "외출 중 휴대폰에서 고른 문구를 PC로 보내고, PC의 비서가 그 문구를 열려 있는 문서에 옮겨 적도록 맡깁니다.",
+    "finding": "연구진은 여러 기기에서 돌아가는 코드를 공개했습니다. 고위험 작업의 안전성을 수치로 입증하는 평가는 남아 있습니다.",
+    "limit": "기기 종류에 따라 조작할 수 있는 앱의 범위가 달라집니다. 논문에 제시된 운영 비용은 추정치입니다."
+  }
+}
