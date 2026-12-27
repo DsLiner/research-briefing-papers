@@ -1,0 +1,37 @@
+name: Tag Git Flow release
+
+on:
+  pull_request:
+    branches: [main]
+    types: [closed]
+
+permissions:
+  contents: write
+
+jobs:
+  tag:
+    if: >-
+      github.event.pull_request.merged == true &&
+      github.event.pull_request.head.repo.full_name == github.repository &&
+      (startsWith(github.head_ref, 'release/') || startsWith(github.head_ref, 'hotfix/'))
+    runs-on: ubuntu-latest
+    steps:
+      - name: Tag the merged commit without moving an existing tag
+        env:
+          GH_TOKEN: ${{ github.token }}
+          HEAD_BRANCH: ${{ github.head_ref }}
+          MERGED_SHA: ${{ github.event.pull_request.merge_commit_sha }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          [[ "$HEAD_BRANCH" =~ ^(release|hotfix)/([0-9]{4}\.[0-9]{2}\.[0-9]{2}(\.[1-9][0-9]*)?)$ ]] || {
+            echo 'Expected release/YYYY.MM.DD or hotfix/YYYY.MM.DD with optional .N'
+            exit 1
+          }
+          tag="v${BASH_REMATCH[2]}"
+          api="repos/$GITHUB_REPOSITORY/git"
+          if existing="$(gh api "$api/ref/tags/$tag" --jq '.object.sha' 2>/dev/null)"; then
+            [[ "$existing" == "$MERGED_SHA" ]] || { echo "Conflicting tag: $tag"; exit 1; }
+            exit 0
+          fi
+          gh api -X POST "$api/refs" -f ref="refs/tags/$tag" -f sha="$MERGED_SHA" --silent

@@ -1,0 +1,24 @@
+# Local credentials and hosting state
+.env
+.env.*
+!.env.example
+.dev.vars
+.dev.vars.*
+!.dev.vars.example
+*.pem
+*.p12
+*.key
+**/.openai/hosting.json
+.wrangler/
+.sites-checkout/
+
+# Local output and dependencies
+node_modules/
+.next/
+.cache/
+coverage/
+*.log
+*.sqlite*
+*.db
+.DS_Store
+Thumbs.db
