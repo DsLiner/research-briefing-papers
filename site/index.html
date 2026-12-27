@@ -4,6 +4,19 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>AI 브리핑</title>
+<link rel="preload" as="font" type="font/woff2" href="/archive-files/PretendardVariable.woff2" crossorigin>
+<style>
+@font-face{
+  font-family:"Pretendard Variable";
+  font-weight:45 920;
+  font-style:normal;
+  font-display:swap;
+  src:url("/archive-files/PretendardVariable.woff2") format("woff2");
+}
+:root{--typeface:"Pretendard Variable",Pretendard,system-ui,-apple-system,"Segoe UI","Noto Sans KR","Malgun Gothic",sans-serif}
+body,button,input,select,textarea,kbd{font-family:var(--typeface)}
+
+</style>
 <style>
     .archive-panel>summary,.archive-entry>summary{cursor:pointer;font-weight:750;color:var(--pine)}
     .archive-panel>summary::marker,.archive-entry>summary::marker{color:var(--grove)}
@@ -78,7 +91,7 @@
     .architecture-feedback{--wire-color:#94506a;--wire-style:3 4}
     .architecture-wire{fill:none;stroke:var(--wire-color);stroke-width:1.8;stroke-dasharray:var(--wire-style);stroke-linecap:round;stroke-linejoin:round}
     .architecture-arrow{fill:var(--wire-color)}
-    .architecture-wire-label{fill:#2d4359;stroke:#fff;stroke-width:3.4px;paint-order:stroke fill;font:700 10.5px Inter,"Noto Sans KR","Malgun Gothic",sans-serif;text-anchor:middle}
+    .architecture-wire-label{fill:#2d4359;stroke:#fff;stroke-width:3.4px;paint-order:stroke fill;font:700 10.5px var(--typeface);text-anchor:middle}
     .architecture-footer{padding:11px clamp(14px,2.5vw,22px) 16px;border-top:1px solid #dce3ea}
     .architecture-key{display:flex;flex-wrap:wrap;align-items:center;gap:3px 13px;color:var(--muted);font-size:.74rem}
     .architecture-key span{display:inline-flex;align-items:center;gap:5px}
@@ -181,7 +194,7 @@
     .timeline a{text-decoration:underline;text-underline-offset:3px}
     .timeline p{margin:3px 0 0}
 
-:root{color-scheme:light;--ink:#141921;--muted:#626c7c;--panel:#fff;--paper:#fff;--pine:#141e31;--grove:#2452d9;--line:#e2e6ec;--soft:#f5f7fa;--accent:#2455ee;--radius:17px;font-family:-apple-system,BlinkMacSystemFont,"Pretendard","Apple SD Gothic Neo","Noto Sans KR","Noto Sans CJK KR","Malgun Gothic",system-ui,sans-serif}
+:root{color-scheme:light;--ink:#141921;--muted:#626c7c;--panel:#fff;--paper:#fff;--pine:#141e31;--grove:#2452d9;--line:#e2e6ec;--soft:#f5f7fa;--accent:#2455ee;--radius:17px;font-family:var(--typeface)}
 *{box-sizing:border-box}
 [hidden]{display:none!important}
 html{scroll-padding-top:90px;overflow-y:scroll}
@@ -216,7 +229,7 @@ select{appearance:none;padding:5px 24px 5px 6px;background:transparent url("data
 .search:focus-within{border-color:#92aafa;background:#fff}
 .search input{outline:none;min-width:0;width:100%;font-size:.94rem;color:#121821}
 .search input::placeholder{color:#77808c}
-.search kbd{font:500 .8rem/19px system-ui;background:#fff;border:1px solid #dce0e6;border-radius:5px;min-width:19px;text-align:center}
+.search kbd{font:500 .8rem/19px var(--typeface);background:#fff;border:1px solid #dce0e6;border-radius:5px;min-width:19px;text-align:center}
 .search:focus-within kbd,.search:has(input:not(:placeholder-shown)) kbd{display:none}
 .saved{font-size:.96rem;font-weight:650;gap:6px}
 .saved[aria-current] svg{fill:currentColor}
@@ -502,7 +515,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 /* Keep the credit and original caption next to the exact figure they describe. */
 .source-caption{padding:18px clamp(16px,3.5vw,30px) 12px;border-top:1px solid #e3e8ef;background:#fbfcfe;text-align:left}
 .source-caption strong,.redraw .architecture-contribution dt,.method-fallback strong{display:block;font-weight:760;color:#3f5477;letter-spacing:-.01em;font-size:.84rem;line-height:1.6}
-.detail-body .source-caption>p{margin:6px 0 0;white-space:pre-wrap;overflow-wrap:anywhere;font-size:.985rem;font-family:Georgia,'Times New Roman',serif;line-height:1.67;letter-spacing:0;word-break:normal;color:#25354c}
+.detail-body .source-caption>p{margin:6px 0 0;white-space:pre-wrap;overflow-wrap:anywhere;font-size:.985rem;font-family:var(--typeface);line-height:1.67;letter-spacing:0;word-break:normal;color:#25354c}
 .source-caption math{vertical-align:baseline;font-size:.99em;overflow:visible}
 .source-caption + .main-figure-attribution{padding-top:6px;background:#fbfcfe}
 .redraw .concept-kicker{width:fit-content;padding:4px 10px;border:1px solid #d5ddff;border-radius:6px;color:#294fb3;background:#edf2ff;margin:0 0 10px;font-size:.83rem}
@@ -620,6 +633,45 @@ html:has(.study-figure){overflow-anchor:none}
 .study-notes ul{padding-left:20px;color:#455a77;font-size:.93rem;line-height:1.8;margin-bottom:0}
 
 </style>
+<style>
+#language-switch{cursor:pointer;min-height:36px;padding:4px 9px;border:1px solid var(--line);border-radius:10px;color:var(--grove);font-size:.9rem;font-weight:650}
+#language-switch:hover{background:var(--soft)}
+.mast .actions{gap:14px}
+:lang(en) .tabs{gap:clamp(14px,1.8vw,26px)}
+html[lang=en] .hero h1{font-size:clamp(1.75rem,3.4vw,2.65rem);letter-spacing:-.035em;line-height:1.13}
+html[lang=en] :is(.card-copy,.reader,.hero,.track,.archive){word-break:normal}
+html[lang=en] .hero p{max-width:32em}
+html[lang=en] .mast{gap:2.2vw}
+html[lang=en] .brand{letter-spacing:-.04em}
+html[lang=en] .search{max-width:185px}
+@media(min-width:851px) and (max-width:1100px){
+  .mast :is(.saved span,.search kbd){display:none}
+  .mast .search{width:146px}
+  .mast .actions{gap:9px}
+  html[lang=en] .brand{font-size:1.2rem;gap:6px}
+  html[lang=en] .tabs{gap:14px}
+}
+@media(max-width:940px){
+  .mast,.mast:lang(en){flex-wrap:wrap;gap:0;padding-top:12px}
+  .mast .tabs{order:3;height:48px;flex-basis:100%;margin-top:4px}
+}
+@media(max-width:650px){
+  .mast .actions{gap:8px}
+  #language-switch{font-size:.81rem;padding:3px 7px;min-height:32px}
+  .mast .brand{font-size:1.14rem;gap:5px}
+  .mast .brand svg{width:24px}
+  .mast .search:not(:focus-within){width:clamp(40px,25vw,140px);padding-inline:7px}
+  .mast .search:focus-within{right:54px}
+  html[lang=en] .tabs{gap:7px}
+  html[lang=en] .tabs a{font-size:.84rem}
+}
+@media(max-width:420px){
+  .mast .search:not(:focus-within){width:36px;height:36px;justify-content:center;position:relative}
+  .mast .search:not(:focus-within) input{position:absolute;inset:0;width:100%;opacity:0;cursor:text}
+  .mast .search:not(:focus-within) svg{width:18px;pointer-events:none}
+  html[lang=en] .tabs a{font-size:clamp(.74rem,3.55vw,.88rem)}
+}
+</style>
 </head>
 <body>
 <a class="skip" href="#papers">본문으로 건너뛰기</a>
@@ -636,6 +688,7 @@ html:has(.study-figure){overflow-anchor:none}
         <a href="/#archive" data-route="archive">아카이브</a>
       </nav>
       <div class="actions">
+        <button id="language-switch" type="button" lang="en" aria-label="Read in English">English</button>
         <label class="search"><svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="7.45"></circle><path d="m16 16 5 5"></path></svg><input aria-label="논문 검색" id="query" type="search" placeholder="논문 검색" autocomplete="off"><kbd>/</kbd></label>
         <a class="saved" data-route="saved" href="/?scope=saved" aria-label="보관함"><svg aria-hidden="true" width="20" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="1.85"><path d="M5 4.7A1.7 1.7 0 0 1 6.7 3h10.6A1.7 1.7 0 0 1 19 4.7V21l-7-4.5L5 21Z"></path></svg><span>보관함</span></a>
       </div>
@@ -674,7 +727,7 @@ html:has(.study-figure){overflow-anchor:none}
         </details>
       </div>
       <div class="bar">
-        <div class="filters" id="filters" role="group" aria-label="주제 선택"><button class="filter" data-category="all" aria-pressed="true">전체</button><button class="filter" data-category="agents" aria-pressed="false">AI 에이전트</button><button class="filter" data-category="rag" aria-pressed="false">RAG</button><button class="filter" data-category="runtime" aria-pressed="false">모델 서빙</button><button class="filter" data-category="benchmark" aria-pressed="false">모델 평가</button><button class="filter" data-category="rl" aria-pressed="false">강화학습</button><button class="filter" data-category="evolution" aria-pressed="false">진화학습</button><button class="filter" data-category="other" aria-pressed="false">기타 AI</button></div>
+        <div class="filters" id="filters" role="group" aria-label="주제 선택"></div>
         <div class="tools">
           <select id="sort" aria-label="정렬 순서"><option value="recent">최신순</option><option value="date">발표일순</option><option value="old">오래된순</option></select>
           <details id="options"><summary aria-label="자료 필터" title="자료 필터"><svg width="19" height="19" stroke-width="1.8" stroke="currentColor" fill="none" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7h4m4 0h10M3 17h10m4 0h4"></path><circle cx="9" cy="7" r="2.4"></circle><circle cx="15" cy="17" r="2.4"></circle></svg></summary>
@@ -709,7 +762,380 @@ html:has(.study-figure){overflow-anchor:none}
 <footer><div class="wrap"><strong>AI 브리핑</strong><span>매일 오전 9시 업데이트 · 한국시간</span></div></footer>
 <div id="toast" role="status" hidden=""></div>
 <script>
-(()=>{// A single reading surface for the published figure and the Korean explanatory drawing.
+(()=>{
+// Keep one reader and one set of paper IDs, regardless of language.
+const requestedLanguage = new URL(location.href).searchParams.get('lang');
+const language = ['en','ko'].includes(requestedLanguage) ? requestedLanguage : (() => {
+  try { return localStorage.getItem('briefing.language') === 'en' ? 'en' : 'ko' }
+  catch { return 'ko' }
+})();
+const english = language === 'en';
+const locale = english ? 'en-US' : 'ko-KR';
+const snapshot = document.getElementById('briefing-snapshot');
+const embedded = snapshot ? JSON.parse(snapshot.textContent) : null;
+const termsEN = {
+  "본문으로 건너뛰기": "Skip to content",
+  "AI 브리핑 홈": "AI Briefing home",
+  "AI 브리핑": "AI Briefing",
+  "메인 메뉴": "Main menu",
+  "브리핑": "Briefings",
+  "트렌딩": "Trending",
+  "연구 흐름": "Research tracks",
+  "아카이브": "Archive",
+  "논문 검색": "Search papers",
+  "보관함": "Saved",
+  "논문 상세": "Paper details",
+  "추천 브리핑": "Editor’s picks",
+  "브리핑 읽기": "Read briefing",
+  "이전 추천 브리핑": "Previous feature",
+  "다음 추천 브리핑": "Next feature",
+  "최신 브리핑": "Latest briefings",
+  "이 브라우저에서 저장한 브리핑입니다.": "These briefings are saved in this browser.",
+  "집계일": "Ranking date",
+  "등재 유형": "Listing type",
+  "전체": "All",
+  "신규 발표": "New release",
+  "재등장": "Returning",
+  "연속 등재": "Continuing",
+  "이전 발표": "Earlier release",
+  "주제 선택": "Choose a topic",
+  "AI 에이전트": "Agents",
+  "모델 서빙": "Serving",
+  "모델 평가": "Evaluation",
+  "강화학습": "Reinforcement learning",
+  "진화학습": "Evolutionary learning",
+  "기타 AI": "Other AI",
+  "정렬 순서": "Sort order",
+  "최신순": "Newest first",
+  "발표일순": "Paper date",
+  "오래된순": "Oldest first",
+  "자료 필터": "Filter briefings",
+  "자료 유형": "Source type",
+  "모든 자료": "All sources",
+  "쉬운 해설이 있는 자료": "With a plain-language guide",
+  "자동 수집 자료": "Automatically collected",
+  "arXiv 논문": "arXiv papers",
+  "공식 기술 블로그": "Technical blogs",
+  "브리핑 날짜": "Briefing date",
+  "필터 초기화": "Clear filters",
+  "카드로 보기": "Grid view",
+  "목록으로 보기": "List view",
+  "더 보기": "Show more",
+  "논문과 연구 아카이브를 보려면 자바스크립트를 켜주세요.": "Enable JavaScript to browse the papers and archive.",
+  "분야별로 주요 연구를 따라가며 무엇이 달라졌고 어떤 질문이 남았는지 살펴보세요.": "Follow key papers in each field and explore the questions that remain.",
+  "연구 아카이브": "Research archive",
+  "이전 주간 브리핑과 연구 기록, 첨부 자료를 한곳에 모았습니다.": "Browse previous weekly briefings and research notes. Original archive materials are in Korean.",
+  "매일 오전 9시 업데이트 · 한국시간": "Updated daily at 09:00 KST",
+  "매일 오전 9시 업데이트": "Updated daily at 09:00 KST",
+  "집계일까지 7일 안에 공개된 논문은 ‘신규 발표’입니다. 그보다 오래된 논문은 전날에도 순위에 있으면 ‘연속 등재’, 이전에 순위에 올랐고 전날 목록에서 빠진 것이 확인되면 ‘재등장’으로 분류합니다. 나머지는 ‘이전 발표’로 표시합니다. 순위는 관심도의 지표이며 논문의 품질을 평가한 점수가 아닙니다.": "New releases appeared within seven days of the ranking date. Older papers are continuing if listed the day before, or returning if they were listed earlier but absent the previous day. The rest are earlier releases. Rank reflects attention and does not measure research quality.",
+  "보관함에서 삭제": "Remove from saved",
+  "보관함에 저장": "Save briefing",
+  "저장됨": "Saved",
+  "저장": "Save",
+  "현재 탭에서만 보관함을 사용할 수 있습니다.": "Saved items are available only in this tab.",
+  "보관함에 저장했습니다.": "Briefing saved.",
+  "보관함에서 삭제했습니다.": "Removed from saved.",
+  "이미지 생성": "Image generation",
+  "컴퓨터 비전": "Computer vision",
+  "문서 이해": "Document AI",
+  "음성·음악": "Audio and music",
+  "로봇": "Robotics",
+  "영상 AI": "Video AI",
+  "원문 공개 ": "Published ",
+  "발표 ": "Published ",
+  "원문 공개일": "Publication date",
+  "브리핑 게시일": "Briefing date",
+  "브리핑 ": "Briefing ",
+  "읽기 우선순위 ": "Reading priority ",
+  "트렌딩 확인 ": "Trending on ",
+  "수집 기록 없음": "No rankings yet",
+  "검색 결과": "Search results",
+  "날짜별 트렌딩": "Trending by date",
+  "전체 브리핑": "All briefings",
+  "초기화": "Reset",
+  "집계 기준": "About these rankings",
+  "조건에 맞는 브리핑이 없습니다.": "No briefings match your filters.",
+  "이날의 트렌딩 브리핑이 없습니다.": "No trending briefings for this date.",
+  "아직 보관한 브리핑이 없습니다.": "No saved briefings yet.",
+  "등록된 브리핑이 없습니다.": "No briefings yet.",
+  "검색과 필터 초기화": "Clear search and filters",
+  "브리핑 둘러보기": "Browse briefings",
+  "관심 있는 논문의 책갈피를 눌러 저장해 보세요.": "Use the bookmark on a paper to save it.",
+  "더 보기 (": "Show more (",
+  "목록으로 돌아가기": "Back to results",
+  "이 브리핑을 불러오지 못했습니다.": "Unable to load this briefing.",
+  "이 브리핑을 찾을 수 없습니다.": "Briefing not found.",
+  "브리핑을 불러오고 있습니다.": "Loading briefings…",
+  " · AI 브리핑": " · AI Briefing",
+  "공식 글 읽기": "Read the post",
+  "arXiv 원문": "View on arXiv",
+  "그림 해설": "Figure guide",
+  "링크 복사": "Copy link",
+  "브리핑 링크를 복사했습니다.": "Link copied.",
+  "브리핑 주소": "Briefing URL",
+  "핵심 답변": "Short answer",
+  "예를 들어 볼까요?": "An example",
+  "이해를 돕는 가상 예시": "Illustrative scenario",
+  "개발팀이 공개한 결과": "What the developers reported",
+  "연구진이 보고한 결과": "What the authors reported",
+  "공식 글에서 확인": "Read the original post",
+  "연구 원문에서 확인": "Check the paper",
+  "어디까지 해석할 수 있을까?": "Limitations",
+  "해석할 때 참고할 점": "Interpretation",
+  "연구 방법과 기술 요약": "Method in three steps",
+  "출처와 원문": "Sources",
+  " · arXiv 등록만으로 동료심사 여부를 판단할 수 없습니다.": " · An arXiv listing alone does not establish peer review.",
+  "관련 그림과 본문": "Figure and discussion",
+  "Hugging Face Papers에서 보기": "View on Hugging Face Papers",
+  "연구 흐름을": "Research tracks",
+  "지난 브리핑을": "Archive",
+  " 업데이트": " update",
+  " · 요약 대기 ": " · Pending summaries: ",
+  "편": "",
+  " · 일부 출처 확인 지연": " · Some sources delayed",
+  "최근 업데이트 확인 실패": "Update status unavailable",
+  "브리핑을 불러오지 못했습니다.": "Unable to load briefings.",
+  "다시 시도": "Retry",
+  "최근 연구 방향": "Current directions",
+  "남은 질문": "Open questions",
+  " 불러오는 중입니다.": " loading…",
+  "표시할 자료가 없습니다.": "No entries yet.",
+  " 불러오지 못했습니다.": " unavailable.",
+  "개 기록": " records",
+  "첨부 파일 ": "Attachments · ",
+  "개": "",
+  "기존 운영 지침": "Original instructions",
+  "연구 개념도": "Research overview",
+  "방법 요약": "Method",
+  "연구 방법": "Method",
+  "개념도 근거 · 본문": "Based on the paper",
+  "개념도 근거 · 초록": "Based on the abstract",
+  "비교 기준": "Baseline",
+  "주요 기여·결과": "Contribution and results",
+  "↶ 결과를 다음 반복에 반영": "↶ Feed the result into the next iteration",
+  "전체 보기": "Fit to view",
+  "축소": "Zoom out",
+  "확대": "Zoom in",
+  "닫기": "Close",
+  "논문 원본": "Original",
+  "AI 재구성": "AI reconstruction",
+  "그림 선택": "Select figure",
+  " 확대 보기": " · Enlarge",
+  "로 그림 저장": " export",
+  " · 논문 기반 해설": " · Based on the paper",
+  " 그림": " figure",
+  "논문에서 보기": "View in paper",
+  "AI 재구성 캡션": "AI reconstruction caption",
+  "참고한 원문 그림의 캡션": "Original caption",
+  "원본 이미지 열기": "Open original image",
+  "논문": "Paper",
+  " 원문": " source",
+  "라이선스": "License",
+  "그림 선정 이유와 해석 범위": "Figure selection and limitations",
+  "재구성도에 나온 개념과 연결 관계": "Concepts and relationships",
+  "원문 캡션": "Original caption",
+  "그림 읽는 순서": "How to read the figure",
+  "그림 저장": "Save figure",
+  "메인 아키텍처": "Architecture",
+  "핵심 방법 구조": "Method",
+  "평가 설계": "Evaluation design",
+  "데이터 흐름": "Data flow",
+  "제어 흐름": "Control flow",
+  "피드백": "Feedback",
+  "AI 재구성 · ": "AI reconstruction · ",
+  "초록에서 확인한 범위": "Based on the abstract",
+  " 도식": " diagram",
+  "핵심 기여 모듈": "Main contribution",
+  "↔ 가로로 이동해 전체 도식 보기": "↔ Scroll to see the full diagram",
+  "논문의 기여": "Contribution",
+  "모듈 연결 보기": "Module connections",
+  " 원문 보기": " source",
+  "이 그림을 고른 이유": "Why this figure",
+  "원문 그림 읽는 순서": "How to read the original figure",
+  "그림에 나온 사례": "Example",
+  "질문이 처리되는 과정": "How the question is processed",
+  "근거에 따른 응답 동작": "Responding to evidence",
+  "논문 원본 그림": "Original figure",
+  "원문 그림 링크": "Source figure",
+  "논문에서 원본 그림 보기": "View in paper",
+  "논문 그림": "Paper figure",
+  "원본 이미지 확대": "Enlarge original",
+  "AI 재구성 · 연구 방법": "AI reconstruction · Method",
+  "논문 인터랙티브 Figure": "Interactive figure",
+  "원본 인터랙티브 그림": "Original interactive figure",
+  " 출처": " source",
+  " 연구 개념도": " research overview",
+  "이미지를 불러올 수 없습니다. ": "Unable to load the image. ",
+  "원본을 불러올 수 없어 한국어 재구성도를 표시했습니다. 논문 원본을 누르면 다시 시도합니다.": "The original was unavailable. Showing a Korean reconstruction. Select Original to retry.",
+  "바뀐 안내문을 보고 AI가 어떻게 답했을까요?": "How might the model respond to an updated notice?",
+  "7일": "7 days",
+  "14일": "14 days",
+  "둘 다 언급": "Both",
+  "예전 숫자를 유지했습니다. 논문의 기준으로는 기존 지식에 의존한 경우에 해당합니다.": "It kept the old number. The authors classified this as relying on prior knowledge.",
+  "바뀐 안내문을 따라 답도 바뀌었습니다. 이 실험에서는 문서의 영향을 받았다고 분류합니다.": "The answer changed with the notice. The researchers attributed this to the document.",
+  "연구진은 두 값이 모두 나오거나 둘 다 나오지 않으면 어느 쪽인지 판정하지 않았습니다.": "The researchers left responses with both or neither number unclassified.",
+  "가상의 답을 하나 골라 연구진의 판정 기준을 확인해 보세요.": "Choose a hypothetical answer to see how the researchers scored it.",
+  "보완 그림 · ": "Supporting figure · ",
+  " 원본 이미지 확대 (새 창)": " · Enlarge in a new tab",
+  "불러오지 못한 원문 그림의 캡션": "Original caption (image unavailable)",
+  "원문 보완 그림의 캡션": "Original supporting figure caption",
+  "AI 재구성 · 원본 이미지를 불러오지 못해 연구 과정을 그렸습니다.": "AI reconstruction · The original image could not be loaded.",
+  "AI 재구성 · 보완 그림을 불러오지 못해 논문의 핵심 과정을 표시합니다.": "AI reconstruction · The supporting figure could not be loaded."
+};
+const archiveEN = {
+  "AI 에이전트 오케스트레이션": "Agent orchestration",
+  "모델이 외부 도구를 사용하는 단계에서 여러 에이전트에 일을 나누고 작업 흐름을 평가하는 단계로 발전했습니다.": "Research has moved from using tools to delegating work and evaluating entire workflows.",
+  "같은 실행 모델과 도구를 두고 위임 정책을 바꿔 보면, 모델 자체의 능력과 작업 분배의 효과를 분리해 볼 수 있습니다.": "Keep the models and tools fixed while varying the delegation policy to isolate its effects.",
+  "어떤 과업에서 한 모델로 처리할 때보다 위임했을 때 성공률이 높아지는가?": "When does delegation outperform a single model?",
+  "도구 오류 뒤에 정상 작업을 얼마나 보존하고 어느 단계부터 복구할 수 있는가?": "After a tool fails, how much work can the agent keep and where can it resume?",
+  "ReAct · 추론과 행동을 한 흐름에": "ReAct · Reasoning and acting",
+  "모델이 계획을 세우고 도구로 새 정보를 얻어 다음 행동에 반영하도록 했습니다.": "The model plans, uses tools, and factors new observations into its next action.",
+  "AutoGen · 대화로 협업하는 에이전트": "AutoGen · Collaboration through conversation",
+  "모델, 도구, 사람의 입력을 조합할 수 있는 에이전트를 구성하고, 에이전트 간 대화로 작업을 진행하는 프레임워크를 제시했습니다.": "Agents combine models, tools, and human input to coordinate tasks through dialogue.",
+  "WorkflowArena · 위임과 실행을 함께 평가": "WorkflowArena · Evaluating delegation",
+  "145개 장기 과업에서 모델이 위임 구조를 직접 구성하게 하고, 최종 산출물과 실제 위임 기록을 함께 평가했습니다.": "Across 145 long tasks, the evaluation examines both the final output and the actual delegation trace.",
+  "검색 증강 생성 · RAG": "Retrieval-augmented generation",
+  "외부 문서를 답변에 활용하는 방식에서, 언제 검색하고 어떤 근거가 답을 지지하거나 반박하는지 검증하는 방향으로 발전했습니다.": "Work on grounding answers in documents now asks when to search and how to check evidence for and against an answer.",
+  "예외 조항이나 후속 개정이 있는 문서에서는 근거 검색의 완전성, 인용의 정확성, 답변이 실제로 그 근거를 사용했는지를 따로 평가할 수 있습니다.": "Measure evidence coverage, citation accuracy, and actual use of the source separately, especially for exceptions or amendments.",
+  "같은 토큰 예산에서 근거가 되는 문장만 선택하면 정답률과 응답 시간이 어떻게 달라지는가?": "With a fixed token budget, how does sentence selection affect accuracy and latency?",
+  "검색된 근거에서 날짜나 금액을 바꾸면 답변도 올바르게 바뀌는가?": "If a date or price changes in the evidence, does the answer change accordingly?",
+  "RAG · 검색 인덱스와 언어 모델 결합": "RAG · An index and a language model",
+  "위키피디아의 벡터 인덱스를 검색하고, 찾아낸 문단을 언어 모델이 답을 생성하는 데 활용했습니다.": "A vector index retrieves Wikipedia passages for the language model to use in its answer.",
+  "Self-RAG · 필요할 때 검색하고 답변을 검토": "Self-RAG · Retrieval and reflection",
+  "특수 토큰을 학습해 모델이 검색의 필요성, 찾은 문단의 관련성, 생성한 답변에 대한 평가를 표시하도록 했습니다.": "Special tokens indicate when to retrieve, how relevant each passage is, and how the model judges its answer.",
+  "Two-Sided CES · 지지와 반박 근거를 따로 보정": "Two-Sided CES · Separating evidence",
+  "두 종류의 근거를 별도로 제시하고 포함률을 검증했습니다. 평가 데이터 분포가 바뀌면 포함률이 목표에 미달할 수 있다는 점도 확인했습니다.": "The study calibrates supporting and conflicting evidence separately. Coverage can fall below the target when the data distribution changes.",
+  "vLLM·GPU 서빙": "vLLM and GPU serving",
+  "GPU 메모리를 효율적으로 쓰는 방법에서 추론 단계를 독립적으로 배치하고 부하에 맞춰 자원을 나누는 방법으로 연구가 확장됐습니다.": "Researchers have expanded from memory management to scheduling inference stages independently according to load.",
+  "텍스트와 멀티모달 요청을 나눠 보고, 같은 자원 예산에서 배치 구조와 캐시 정책이 지연·처리량에 주는 효과를 측정할 수 있습니다.": "Compare cache and scheduling policies under the same resource budget, separating text and multimodal workloads.",
+  "어느 동시성부터 단계 분리의 이득이 전송 비용과 추가 GPU 비용을 넘는가?": "At what concurrency do the benefits of splitting stages exceed communication and hardware costs?",
+  "실제 요청 길이와 재사용 패턴에서 첫 토큰 지연의 상위 5%는 어느 단계가 좌우하는가?": "Which stage drives the slowest five percent of first-token latencies under real usage?",
+  "PagedAttention · KV 캐시의 블록 관리": "PagedAttention · Managing the KV cache in blocks",
+  "가상 메모리의 페이지 관리 방식을 적용해 KV 캐시의 빈 공간과 복제를 줄이고, 더 많은 요청을 함께 처리할 수 있게 했습니다.": "Virtual memory techniques reduce wasted space and duplication so the server can batch more requests.",
+  "DistServe · 입력 처리와 토큰 생성 분리": "DistServe · Separating prefill and decoding",
+  "Prefill과 Decode를 서로 다른 GPU에 배치해 첫 토큰까지 걸리는 시간과 이후 토큰 생성 간격을 각각 관리했습니다.": "Separate GPUs handle prefill and decoding to control time to first token and the interval between tokens independently.",
+  "vLLM EPD · 멀티모달 인코더까지 분리": "vLLM EPD · Separating multimodal encoders",
+  "이미지·영상·오디오의 인코딩을 별도로 배치하고 인코딩 결과를 공유했습니다. 문서 QA에서 동시성에 따라 GPU당 처리량의 손익이 달라졌습니다.": "Workers share encoded image, video, and audio inputs. In document QA, changes in throughput per GPU depend on concurrency.",
+  "모델 평가": "Model evaluation",
+  "여러 과목의 정답률을 비교하는 평가에 정확도 밖의 지표, 사람의 선호, 실제 작업 맥락을 반영하는 방식이 더해졌습니다.": "Beyond subject tests, evaluations now consider human preferences, reliability, and practical tasks.",
+  "실제 사용 사례의 정답 기준과 응답 선호를 함께 수집하고, 사용자 집단별 결과와 평가 오차를 살펴볼 수 있습니다.": "Collect reference answers and user preferences together, then examine results and uncertainty across user groups.",
+  "사람이 선호한 답변이 사실 정확성이나 요구사항 충족에서도 좋은가?": "Do preferred responses also satisfy the facts and the requirements?",
+  "시간에 따라 정답이 바뀌거나 기존 작업 이력이 남아 있는 과제에서 모델 순위가 어떻게 달라지는가?": "How do rankings change for tasks with changing answers or a history of prior actions?",
+  "MMLU · 교과와 전문 지식의 폭": "MMLU · Breadth of knowledge",
+  "수학, 법률, 컴퓨터과학 등 57개 과목으로 모델의 지식과 문제 해결 능력을 비교했습니다.": "The benchmark covers 57 subjects including mathematics, law, and computer science.",
+  "HELM · 같은 조건에서 여러 지표 측정": "HELM · Multiple metrics in common scenarios",
+  "같은 시나리오에서 정확도, 보정, 강건성, 공정성, 편향, 유해성, 효율을 측정하는 공통 평가 체계를 제시했습니다.": "HELM compares accuracy, calibration, robustness, fairness, bias, toxicity, and efficiency.",
+  "Chatbot Arena · 사용자 선호의 쌍대 비교": "Chatbot Arena · Pairwise preference",
+  "사용자가 같은 질문에 대한 두 답변을 비교한 결과를 모으고, 이를 바탕으로 모델 선호를 추정하는 공개 평가 방식을 보고했습니다.": "Users compare two answers to the same question. Aggregated votes estimate preferences between models.",
+  "강화학습": "Reinforcement learning",
+  "행동 가치의 학습과 수렴 분석에서 정책을 직접 갱신하는 방법, 축적된 데이터로 정책을 학습하는 방법까지 발전했습니다.": "Research on action values and convergence expanded to direct policy updates and learning from logged data.",
+  "과거 로그, 시뮬레이터, 실제 상호작용을 함께 쓸 때 각 데이터가 정책 성능과 안전 제약에 미치는 영향을 구분해 볼 수 있습니다.": "Separate the effects of historical data, simulation, and real interactions on performance and safety.",
+  "시뮬레이터와 실제 환경이 다를 때 상호작용 비용을 얼마나 줄일 수 있는가?": "How much interaction can we save when simulations differ from reality?",
+  "오프라인 정책을 온라인에 적응시킬 때 초기 성능 하락과 최종 성능을 어떻게 함께 관리할 수 있는가?": "How can a policy adapt online while limiting early losses and improving final performance?",
+  "Q-learning · 경험에서 행동 가치 학습": "Q-learning · Learning from experience",
+  "환경의 전이 모델 없이 상태와 행동의 가치를 갱신하고, 필요한 탐색과 학습률 조건에서 그 값이 수렴함을 보였습니다.": "The method updates action values without a transition model. Convergence requires suitable exploration and learning rates.",
+  "PPO · 한 번 모은 데이터로 정책을 여러 번 갱신": "PPO · Reusing collected samples",
+  "새 정책이 이전 정책의 행동 확률에서 크게 벗어나는 데 따른 이득을 제한하는 목적함수로, 수집한 데이터를 여러 번 활용했습니다.": "Clipping limits the benefit of changing action probabilities too much, allowing several updates per batch.",
+  "CQL · 오프라인 데이터의 범위에 맞춘 가치 추정": "CQL · Conservative value estimates",
+  "과거 데이터만으로 학습할 때 드물게 관측된 행동의 가치를 과대평가하는 문제를 줄이기 위해 보수적인 가치 추정을 제시했습니다.": "Conservative estimates counter overvaluation of poorly represented actions in offline training.",
+  "진화학습": "Evolutionary learning",
+  "탐색 방향을 적응적으로 조절하는 진화 전략에 여러 목표 간 균형과 다양한 우수 해의 보관이라는 연구 축이 더해졌습니다.": "Adaptive search now also considers competing objectives and retaining many distinct high-performing solutions.",
+  "함수 평가 횟수나 실행시간을 맞춘 뒤 최종 품질과 해의 다양성을 함께 비교하면, 여러 선택지가 필요한 설계 문제에서 장점을 확인할 수 있습니다.": "Match the number of evaluations or running time, then compare both solution quality and diversity.",
+  "해를 구분하는 특징을 바꾸면 발견하는 정책이나 설계의 다양성이 얼마나 달라지는가?": "How do feature choices affect the range of policies or designs discovered?",
+  "함수 평가 예산이 제한될 때 다양성을 확보하는 비용이 최종 해의 품질에 어떤 영향을 주는가?": "With a fixed budget, how does exploring diverse solutions affect final quality?",
+  "CMA-ES · 변이 분포의 공분산 적응": "CMA-ES · Adapting a search distribution",
+  "선택된 탐색 방향의 이력을 모아 가우시안 변이의 공분산을 조절하는 방법을 정리했습니다.": "Selected search directions inform the covariance of Gaussian mutations.",
+  "NSGA-II · 여러 목표 사이의 우수 해 탐색": "NSGA-II · Balancing several objectives",
+  "비지배 정렬로 목적 간 상충을 다루고, 밀집도를 고려해 다양한 Pareto 후보가 남도록 했습니다.": "Nondominated sorting and crowding distance preserve diverse Pareto candidates.",
+  "MAP-Elites · 다양한 유형의 우수 해 보관": "MAP-Elites · Keeping distinct solutions",
+  "사용자가 정한 특징으로 탐색 공간을 나누고, 각 구역에서 성능이 가장 좋은 해를 기록했습니다.": "Features define cells of the search space. Each cell retains its best solution.",
+  "AI 에이전트 오케스트레이션, RAG, vLLM·GPU 기반 LLM 서빙, 모델 평가의 새 논문과 기술 보고서를 축적합니다. 한국어 분석, 원문 근거, 읽기 우선순위와 실무 검증 아이디어를 함께 관리합니다.": "A collection of applied AI papers and technical reports on agents, retrieval, GPU serving, and evaluation, with sources, reading priorities, and practical tests.",
+  "강화학습과 진화학습의 새로운 방법을 같은 깊이로 검토하고, 실제 AI R&D에서 읽을 논문과 검증할 실험을 고르는 연구 기록이다. 정책 성능뿐 아니라 데이터 효율, 탐색 다양성, 계산량, 재현성, 정리의 가정과 실험 근거를 함께 평가한다. 설명은 한국어로 작성하며 논문 원제·알고리즘명·수식은 유지한다.": "Research notes on reinforcement and evolutionary learning, including data efficiency, diversity, compute, reproducibility, assumptions, and experiments.",
+  "AI 실무 연구 브리핑": "Applied AI research briefing",
+  "강화학습과 진화학습 연구": "Reinforcement and evolutionary learning",
+  "주간 AI 논문 트래커": "Weekly AI paper tracker",
+  "RL·진화학습 연구 분석": "Reinforcement and evolutionary learning analysis",
+  "수록 주제": "Topics",
+  "- 연구 브리핑": "- Research briefing",
+  "- 개요\n- 최근 브리핑\n- 논문 탐색\n- 분야별 색인\n- 날짜별 아카이브\n- 누적 논문 기록\n- 기록과 선정 기준\n- 갱신 상태": "- Overview\n- Recent briefings\n- Browse papers\n- Topic index\n- By date\n- All papers\n- Selection criteria\n- Update status",
+  "- 연구 목적\n- 연구 분석과 브리핑\n- 시작 자료": "- Research goals\n- Analysis and briefings\n- Starting points",
+  "- 개요\n- 최신 브리핑과 업데이트\n- 연구 범위와 선정 기준\n- 초기 연구 비교\n- 논문별 상세 분석\n- 근거 정정 기록\n- 검증 실험 우선순위\n- 누적 논문 기록\n- 브리핑 아카이브와 제공 파일": "- Overview\n- Latest updates\n- Scope and selection\n- Initial comparisons\n- Paper analyses\n- Corrections\n- Experiment priorities\n- All papers\n- Briefings and files"
+};
+function uiText(label) {
+  return english && Object.hasOwn(termsEN,label) ? termsEN[label] : label;
+}
+function collectionText(value) {
+  if (!english) return value;
+  if (typeof value === 'string') return Object.hasOwn(archiveEN,value) ? archiveEN[value] : value;
+  if (Array.isArray(value)) return value.map(collectionText);
+  if (value && typeof value === 'object') return Object.fromEntries(
+    Object.entries(value).map(([key,entry]) => [key,collectionText(entry)]));
+  return value;
+}
+async function readData(path) {
+  if (embedded && Object.hasOwn(embedded,path)) return embedded[path];
+  const response = await fetch(path,{cache:'no-store'});
+  if (!response.ok) throw new Error('Briefing data unavailable');
+  return response.json();
+}
+function localizePaper(p, translations) {
+  if (!english) return p;
+  const entry = translations?.[p.id];
+  if (!entry?.question || !entry.answer || !entry.finding || !Array.isArray(entry.steps)) {
+    return {...p,untranslated:true};
+  }
+  const {steps, ...guide} = entry;
+  return {...p,originalSearch:p.summary,
+    summary:guide.answer+' '+guide.finding,
+    concept:{...p.concept,steps,guide}};
+}
+function paperId() {
+  return embedded ? new URL(location.href).searchParams.get('paper') || ''
+    : location.pathname.startsWith('/paper/') ? decodeURIComponentSafe(location.pathname.split('/')[2]) : '';
+}
+function decodeURIComponentSafe(text) {
+  try { return decodeURIComponent(text) } catch { return '' }
+}
+function localLink(path) {
+  const u = new URL(path, location.href);
+  u.searchParams.set('lang',language);
+  if (embedded && (u.pathname==='/' || u.pathname.startsWith('/paper/'))) {
+    if (u.pathname.startsWith('/paper/')) u.searchParams.set('paper',decodeURIComponentSafe(u.pathname.split('/')[2]));
+    u.pathname=location.pathname;
+  }
+  return u.href;
+}
+function setupLanguage() {
+  document.documentElement.lang=language;
+  try { localStorage.setItem('briefing.language', language) } catch {}
+  const toggle = document.getElementById('language-switch');
+  toggle.textContent=english?'한국어':'English';
+  toggle.lang=english?'ko':'en';
+  toggle.setAttribute('aria-label',english?'한국어로 보기':'Read in English');
+  toggle.onclick=()=>{
+    const url=new URL(location.href);
+    url.searchParams.set('lang',english?'ko':'en');
+    remember();
+    history.replaceState({...history.state,restoreLanguage:true},'',url.href);
+    location.reload();
+  };
+  for (const a of document.querySelectorAll('.brand,[data-route]')) a.href=localLink(a.href);
+  if (!english) return;
+  for (const node of document.querySelectorAll('body *:not(script):not(style)')) {
+    if (node.closest('script,style,svg')) continue;
+    for (const child of node.childNodes) {
+      if (child.nodeType!==Node.TEXT_NODE) continue;
+      const key=child.nodeValue.trim();
+      if (Object.hasOwn(termsEN,key)) child.nodeValue=child.nodeValue.replace(key,termsEN[key]);
+    }
+    for (const key of ['aria-label','placeholder','title']) {
+      if (node.hasAttribute(key)) node.setAttribute(key,uiText(node.getAttribute(key)));
+    }
+  }
+}
+setupLanguage();
+
+// A single reading surface for the published figure and the Korean explanatory drawing.
 function figureButton(label, symbol, handler) {
   const b=element('button','figure-control',label);
   b.type='button';
@@ -720,7 +1146,7 @@ function figureButton(label, symbol, handler) {
 
 function enlargeFigure(images,title,kind) {
   const dialog=element('dialog','figure-reader');
-  dialog.setAttribute('aria-label',title+' 확대 보기');
+  dialog.setAttribute('aria-label',title+uiText(' 확대 보기'));
   const bar=element('div','reader-controls'),pane=element('div','figure-pan');
   const content=images.cloneNode(true);
   pane.tabIndex=0;
@@ -739,9 +1165,9 @@ function enlargeFigure(images,title,kind) {
   };
   const zoomOut=figureButton('','minus',()=>resize(scale/1.4));
   const zoomIn=figureButton('','plus',()=>resize(scale*1.4));
-  const fit=figureButton('전체 보기',null,()=>resize(1));
+  const fit=figureButton(uiText('전체 보기'),null,()=>resize(1));
   const close=figureButton('','close',()=>dialog.close());
-  for(const [b,txt] of [[zoomOut,'축소'],[zoomIn,'확대'],[close,'닫기']]){
+  for(const [b,txt] of [[zoomOut,uiText('축소')],[zoomIn,uiText('확대')],[close,uiText('닫기')]]){
     b.title=txt;b.setAttribute('aria-label',txt);
   }
   bar.append(element('strong','',kind),element('span','',title),zoomOut,zoomIn,fit,close);
@@ -787,16 +1213,16 @@ function studyFigure(paper) {
   const annotations=element('div','study-captions');
   const notice=element('p','image-notice');
   notice.hidden=true;
-  const showOriginal=figureButton('논문 원본',null,()=>selectView(false));
-  const showDrawing=figureButton('AI 재구성',null,()=>selectView(true));
+  const showOriginal=figureButton(uiText('논문 원본'),null,()=>selectView(false));
+  const showDrawing=figureButton(uiText('AI 재구성'),null,()=>selectView(true));
   const open=()=>{if(handle.firstChild)enlargeFigure(handle.firstChild,title.textContent,fig.dataset.kind)};
-  const zoom=figureButton('확대','zoom',open);
+  const zoom=figureButton(uiText('확대'),'zoom',open);
   const savePNG=figureButton('PNG','download'),saveSVG=figureButton('SVG','download');
   for(const [b,fmt] of [[savePNG,'png'],[saveSVG,'svg']]){
-    b.dataset.exportFigure=fmt;b.setAttribute('aria-label',fmt.toUpperCase()+'로 그림 저장');
+    b.dataset.exportFigure=fmt;b.setAttribute('aria-label',fmt.toUpperCase()+uiText('로 그림 저장'));
   }
   if(dual){
-    tabs.setAttribute('role','group');tabs.setAttribute('aria-label','그림 선택');
+    tabs.setAttribute('role','group');tabs.setAttribute('aria-label',uiText('그림 선택'));
     tabs.append(showOriginal,showDrawing);
   }
   tools.append(dual?tabs:single,zoom,savePNG,saveSVG);
@@ -807,11 +1233,11 @@ function studyFigure(paper) {
   const source=validUrl(data.source);
   const license=validUrl(data.licenseUrl);
   function selectView(redrawn){
-    const kind=redrawn?'AI 재구성':'논문 원본';
+    const kind=redrawn?uiText('AI 재구성'):uiText('논문 원본');
     const view=redrawn?drawing:data;
     const name=redrawn?(paper.concept.architecture?.title || view.title):view.title;
     title.textContent=name;
-    single.textContent=kind+(redrawn?' · 논문 기반 해설':' 그림');
+    single.textContent=kind+(redrawn?uiText(' · 논문 기반 해설'):uiText(' 그림'));
     fig.dataset.kind=kind;
     fig.dataset.mode=redrawn?'drawing':'original';
     if(redrawn)fig.dataset.plate=view.drawingSrc;
@@ -820,7 +1246,7 @@ function studyFigure(paper) {
     savePNG.hidden=saveSVG.hidden=!redrawn;
     credits.replaceChildren();annotations.replaceChildren();
     handle.hidden=zoom.hidden=false;
-    handle.setAttribute('aria-label',kind+' 확대 보기');
+    handle.setAttribute('aria-label',kind+uiText(' 확대 보기'));
     const images=element('span','figure-images');
     images.dataset.layout=view.layout||'stack';
     handle.replaceChildren(images);
@@ -830,13 +1256,13 @@ function studyFigure(paper) {
       if(images.parentNode!==handle||handle.hidden)return;
       if(dual&&!redrawn){
         selectView(true);
-        notice.textContent='원본을 불러올 수 없어 한국어 재구성도를 표시했습니다. 논문 원본을 누르면 다시 시도합니다.';
+        notice.textContent=uiText('원본을 불러올 수 없어 한국어 재구성도를 표시했습니다. 논문 원본을 누르면 다시 시도합니다.');
         notice.hidden=false;
         return;
       }
       handle.hidden=zoom.hidden=savePNG.hidden=saveSVG.hidden=true;
-      notice.replaceChildren(element('span','','이미지를 불러올 수 없습니다. '),figureButton('다시 시도',null,()=>{notice.hidden=true;selectView(redrawn)}));
-      if(source)notice.append(linkFor(source,'논문에서 보기','inline-link'));
+      notice.replaceChildren(element('span','',uiText('이미지를 불러올 수 없습니다. ')),figureButton(uiText('다시 시도'),null,()=>{notice.hidden=true;selectView(redrawn)}));
+      if(source)notice.append(linkFor(source,uiText('논문에서 보기'),'inline-link'));
       notice.hidden=false;
     };
     for(const [i,url] of urls.entries()){
@@ -848,25 +1274,25 @@ function studyFigure(paper) {
     }
     if(redrawn){
       const caption=element('div','drawing-caption');
-      caption.append(element('strong','','AI 재구성 캡션'),element('p','',view.caption));
+      caption.append(element('strong','',uiText('AI 재구성 캡션')),element('p','',view.caption));
       annotations.append(caption);
-      if(data.originalCaption || dual)annotations.append(sourceCaption(dual?data.caption:data.originalCaption,'참고한 원문 그림의 캡션'));
+      if(data.originalCaption || dual)annotations.append(sourceCaption(dual?data.caption:data.originalCaption,uiText('참고한 원문 그림의 캡션')));
     }else{
       annotations.append(sourceCaption(data.caption));
-      if(urls.length===1)credits.append(linkFor(view.src,'원본 이미지 열기'));
+      if(urls.length===1)credits.append(linkFor(view.src,uiText('원본 이미지 열기')));
     }
-    if(source)credits.append(linkFor(source,(data.reference||'논문')+' 원문','study-source'));
+    if(source)credits.append(linkFor(source,(data.reference||uiText('논문'))+uiText(' 원문'),'study-source'));
     if(data.credit)credits.append(element('span','',data.credit));
-    if(license&&!redrawn)credits.append(linkFor(license,/\/licenses\/by\/4\.0\//.test(license)?'CC BY 4.0':'라이선스'));
+    if(license&&!redrawn)credits.append(linkFor(license,/\/licenses\/by\/4\.0\//.test(license)?'CC BY 4.0':uiText('라이선스')));
   }
   selectView(!isOriginal || (dual && new URLSearchParams(location.search).get('view')==='drawing'));
   const selection=element('details','study-notes');
-  selection.append(element('summary','','그림 선정 이유와 해석 범위'),element('p','',data.reason));
+  selection.append(element('summary','',uiText('그림 선정 이유와 해석 범위')),element('p','',data.reason));
   if(data.limits&&!/이미지 주소|직접 로드|업로드|추출하지|직접 URL|파일 주소|별도 이미지|원문 앵커|원본 URL|원본 링크|원문 링크|벡터 그림|독립 이미지|직접 불러|분리되어|링크로/.test(data.limits))selection.append(element('p','',data.limits));
   if(data.reason)fig.append(selection);
   if (drawing && paper.concept.architecture?.nodes?.length) {
     const details=element('details','study-notes');
-    details.append(element('summary','','재구성도에 나온 개념과 연결 관계'));
+    details.append(element('summary','',uiText('재구성도에 나온 개념과 연결 관계')));
     const nodes=paper.concept.architecture.nodes, names=new Map(nodes.map(n=>[n.id,n.label]));
     const definitions=element('dl','diagram-definitions');
     for(const node of nodes)definitions.append(element('dt','',node.label),element('dd','',node.detail));
@@ -957,9 +1383,9 @@ function studyFigure(paper) {
     }
 
     const architectureTitles = {
-      architecture:'메인 아키텍처', method:'핵심 방법 구조', evaluation:'평가 설계'
+      architecture:uiText('메인 아키텍처'), method:uiText('핵심 방법 구조'), evaluation:uiText('평가 설계')
     };
-    const architectureEdgeLabels = {flow:'데이터 흐름',control:'제어 흐름',feedback:'피드백'};
+    const architectureEdgeLabels = {flow:uiText('데이터 흐름'),control:uiText('제어 흐름'),feedback:uiText('피드백')};
     const architectureRoleTiles = {input:0,core:1,process:2,store:3,output:4,evaluation:5};
     const discernTiles = {log:0,entity:7,fact:8};
 
@@ -1151,23 +1577,23 @@ function studyFigure(paper) {
       if (editorialFigure?.caption) figure.setAttribute('aria-description',editorialFigure.caption);
       const caption = element('figcaption');
       const captionText = element('div');
-      const kicker = editorialFigure ? 'AI 재구성 · ' + architectureTitles[graph.kind] : architectureTitles[graph.kind];
+      const kicker = editorialFigure ? uiText('AI 재구성 · ') + architectureTitles[graph.kind] : architectureTitles[graph.kind];
       captionText.append(element('span','concept-kicker',kicker),element('h2','',graph.title));
       if (editorialFigure?.reason && !editorialFigure.originalCaption) captionText.append(element('p','figure-selection',editorialFigure.reason));
       const actions = element('div','architecture-actions');
-      if (graph.evidence === 'abstract') actions.append(element('span','architecture-evidence','초록에서 확인한 범위'));
-      for (const [format,label] of [['png','그림 저장'],['svg','SVG']]) {
+      if (graph.evidence === 'abstract') actions.append(element('span','architecture-evidence',uiText('초록에서 확인한 범위')));
+      for (const [format,label] of [['png',uiText('그림 저장')],['svg','SVG']]) {
         const button = element('button','architecture-save',label);
         button.type = 'button';
         button.dataset.exportFigure = format;
-        button.setAttribute('aria-label',format.toUpperCase() + '로 그림 저장');
+        button.setAttribute('aria-label',format.toUpperCase() + uiText('로 그림 저장'));
         actions.append(button);
       }
       caption.append(captionText,actions);
 
       const viewport = element('div','architecture-viewport');
       viewport.setAttribute('role','region');
-      viewport.setAttribute('aria-label',graph.title + ' 도식');
+      viewport.setAttribute('aria-label',graph.title + uiText(' 도식'));
       const canvas = element('div','architecture-canvas');
       const columns = Math.max(...graph.nodes.map(node => node.col));
       const rows = Math.max(...graph.nodes.map(node => node.row));
@@ -1206,30 +1632,30 @@ function studyFigure(paper) {
       }
       if (graph.nodes.some(node => node.role === 'core')) {
         const core = element('span','architecture-core-key');
-        core.append(element('i'),'핵심 기여 모듈');
+        core.append(element('i'),uiText('핵심 기여 모듈'));
         key.append(core);
       }
-      const hint = element('span','architecture-scroll-hint','↔ 가로로 이동해 전체 도식 보기');
+      const hint = element('span','architecture-scroll-hint',uiText('↔ 가로로 이동해 전체 도식 보기'));
       hint.hidden = true;
       caption.append(hint);
       const contribution = element('dl','architecture-contribution');
-      contribution.append(element('dt','',editorialFigure ? 'AI 재구성 캡션' : '논문의 기여'),element('dd','',editorialFigure?.caption || graph.contribution));
+      contribution.append(element('dt','',editorialFigure ? uiText('AI 재구성 캡션') : uiText('논문의 기여')),element('dd','',editorialFigure?.caption || graph.contribution));
       const relationships = element('details','architecture-connections');
       const connections = element('ul');
       for (const edge of graph.edges) {
         const label = edge.label || architectureEdgeLabels[architectureEdgeType(edge)];
         connections.append(element('li','',labels.get(edge.from) + ' → ' + labels.get(edge.to) + ' · ' + label));
       }
-      relationships.append(element('summary','','모듈 연결 보기'),connections);
+      relationships.append(element('summary','',uiText('모듈 연결 보기')),connections);
       footer.append(key,contribution,relationships);
       const source = validUrl(graph.source);
-      if (source) footer.append(linkFor(source, graph.reference + ' 원문 보기','diagram-source'));
+      if (source) footer.append(linkFor(source, graph.reference + uiText(' 원문 보기'),'diagram-source'));
       figure.append(caption,viewport,footer);
       if (editorialFigure?.originalCaption) {
-        const original = sourceCaption(editorialFigure.originalCaption, '참고한 원문 그림의 캡션');
+        const original = sourceCaption(editorialFigure.originalCaption, uiText('참고한 원문 그림의 캡션'));
         if (editorialFigure.reason) {
           const selection = element('details','selection-note');
-          selection.append(element('summary','','이 그림을 고른 이유'),element('p','figure-selection',editorialFigure.reason));
+          selection.append(element('summary','',uiText('이 그림을 고른 이유')),element('p','figure-selection',editorialFigure.reason));
           original.append(selection);
         }
         figure.append(original);
@@ -1271,13 +1697,13 @@ function studyFigure(paper) {
           panel.append(element('h4','',title),element('p','',body));
           list.append(panel);
         }
-        const heading = data.originalCaption ? '원문 그림 읽는 순서' : '그림 읽는 순서';
+        const heading = data.originalCaption ? uiText('원문 그림 읽는 순서') : uiText('그림 읽는 순서');
         section.append(element('h3','',heading),list);
         guide.append(section);
       }
       if (examples.length) {
         const section = element('section');
-        section.append(element('h3','','그림에 나온 사례'),mainFigureDefinitions(examples,'term','body','is-example'));
+        section.append(element('h3','',uiText('그림에 나온 사례')),mainFigureDefinitions(examples,'term','body','is-example'));
         guide.append(section);
       }
       const workflow = element('div','main-figure-workflow');
@@ -1289,12 +1715,12 @@ function studyFigure(paper) {
           step.append(element('strong','',action),element('span','',result));
           steps.append(step);
         }
-        section.append(element('h3','','질문이 처리되는 과정'),steps);
+        section.append(element('h3','',uiText('질문이 처리되는 과정')),steps);
         workflow.append(section);
       }
       if (outcomes.length) {
         const section = element('section');
-        section.append(element('h3','','근거에 따른 응답 동작'),mainFigureDefinitions(outcomes,'action','detail'));
+        section.append(element('h3','',uiText('근거에 따른 응답 동작')),mainFigureDefinitions(outcomes,'action','detail'));
         workflow.append(section);
       }
       if (workflow.childElementCount) guide.append(workflow);
@@ -1313,7 +1739,7 @@ function studyFigure(paper) {
       node.append(...parts.map(authorMath));
       return node;
     }
-    function sourceCaption(text,label='원문 캡션') {
+    function sourceCaption(text,label=uiText('원문 캡션')) {
       const block = element('div','source-caption');
       const body = element('p');
       body.dir = 'auto';
@@ -1340,7 +1766,7 @@ function studyFigure(paper) {
       const box=element('div','method-fallback');
       const list=element('ol');
       for (const step of paper.concept.steps) list.append(element('li','',step));
-      box.append(element('strong','','AI 재구성 · 원본 이미지를 불러오지 못해 연구 과정을 그렸습니다.'),list,
+      box.append(element('strong','',uiText('AI 재구성 · 원본 이미지를 불러오지 못해 연구 과정을 그렸습니다.')),list,
         element('p','',paper.concept.guide?.answer || data.alt));
       return box;
     }
@@ -1351,7 +1777,7 @@ function studyFigure(paper) {
       const supportingFigure = drawMainFigure(data.companion,true,undefined,data);
       if (!supportingFigure) return;
       const companion = element('details','figure-companion');
-      companion.append(element('summary','','보완 그림 · ' + data.companion.title),supportingFigure);
+      companion.append(element('summary','',uiText('보완 그림 · ') + data.companion.title),supportingFigure);
       figure.append(companion);
     }
 
@@ -1363,7 +1789,7 @@ function studyFigure(paper) {
       if ((!asset || asset.startsWith('#')) && !interactive && !linked) return null;
       const figure = element('figure','concept main-figure');
       const caption = element('figcaption');
-      if (!isCompanion) caption.append(element('span','concept-kicker',linked ? '원문 그림 링크' : '논문 원본 그림'));
+      if (!isCompanion) caption.append(element('span','concept-kicker',linked ? uiText('원문 그림 링크') : uiText('논문 원본 그림')));
       caption.append(element(isCompanion ? 'h3' : 'h2','',data.title || data.reference));
       const explanation = isCompanion ? data.detail : data.reason;
       if (explanation) caption.append(element('p','figure-selection',explanation));
@@ -1371,57 +1797,57 @@ function studyFigure(paper) {
       const attribution = element('div','main-figure-attribution');
       figure.append(caption);
       if (linked) {
-        const target = linkFor(source,'논문에서 원본 그림 보기','open-original');
+        const target = linkFor(source,uiText('논문에서 원본 그림 보기'),'open-original');
         target.prepend(icon('file',17));
         figure.append(target);
       }
       if (asset) {
         const link = linkFor(asset,'','main-figure-image');
-        link.setAttribute('aria-label',(data.reference || '논문 그림') + ' 원본 이미지 확대 (새 창)');
+        link.setAttribute('aria-label',(data.reference || uiText('논문 그림')) + uiText(' 원본 이미지 확대 (새 창)'));
         const image = element('img');
-        image.alt = data.alt || data.title || data.reference || '논문 원본 그림';
+        image.alt = data.alt || data.title || data.reference || uiText('논문 원본 그림');
         image.decoding = 'async';
         if (isCompanion) image.loading = 'lazy';
         image.referrerPolicy = 'no-referrer';
-        const zoom = linkFor(asset,'원본 이미지 확대');
+        const zoom = linkFor(asset,uiText('원본 이미지 확대'));
         attribution.append(zoom);
         image.addEventListener('error',() => {
           if (paper?.concept?.steps?.length) {
             link.replaceWith(methodFallback(paper,data));
             zoom.remove();
-            caption.querySelector('.concept-kicker').textContent = 'AI 재구성 · 연구 방법';
+            caption.querySelector('.concept-kicker').textContent = uiText('AI 재구성 · 연구 방법');
             const label=figure.querySelector('.source-caption strong');
-            if (label) label.textContent='불러오지 못한 원문 그림의 캡션';
+            if (label) label.textContent=uiText('불러오지 못한 원문 그림의 캡션');
           } else if (isCompanion && parentFigure?.panels?.length) {
             const method = {concept:{steps:parentFigure.panels.map(panel=>panel.title),guide:{answer:parentFigure.caption && parentFigure.status==='reconstructed' ? parentFigure.caption : parentFigure.alt}}};
             const replacement=methodFallback(method,parentFigure);
-            replacement.querySelector('strong').textContent='AI 재구성 · 보완 그림을 불러오지 못해 논문의 핵심 과정을 표시합니다.';
+            replacement.querySelector('strong').textContent=uiText('AI 재구성 · 보완 그림을 불러오지 못해 논문의 핵심 과정을 표시합니다.');
             link.replaceWith(replacement);
             zoom.remove();
             const label=figure.querySelector('.source-caption strong');
-            if (label) label.textContent='원문 보완 그림의 캡션';
+            if (label) label.textContent=uiText('원문 보완 그림의 캡션');
           } else if (source) {
-            const fallback = linkFor(source,'논문에서 원본 그림 보기','open-original');
+            const fallback = linkFor(source,uiText('논문에서 원본 그림 보기'),'open-original');
             fallback.prepend(icon('file',17));link.replaceWith(fallback);
             zoom.remove();
-          } else {link.remove();zoom.textContent = '원본 이미지 열기'}
+          } else {link.remove();zoom.textContent = uiText('원본 이미지 열기')}
         },{once:true});
         image.src = asset;
         link.append(image);
         figure.append(link);
       } else if (interactive) {
         const frame = element('iframe','main-figure-frame');
-        frame.title = data.alt || data.title || '논문 인터랙티브 Figure';
+        frame.title = data.alt || data.title || uiText('논문 인터랙티브 Figure');
         frame.setAttribute('sandbox','allow-scripts');
         frame.referrerPolicy = 'no-referrer';
         frame.src = interactive;
         figure.append(frame);
-        attribution.append(linkFor(interactive,'원본 인터랙티브 그림'));
+        attribution.append(linkFor(interactive,uiText('원본 인터랙티브 그림')));
       }
-      if (source) attribution.append(linkFor(source,(data.reference || '논문') + ' 원문'));
+      if (source) attribution.append(linkFor(source,(data.reference || uiText('논문')) + uiText(' 원문')));
       if (data.credit) attribution.append(element('span','',data.credit));
       const license = validUrl(data.licenseUrl);
-      if (license) attribution.append(linkFor(license,/\/licenses\/by\/4\.0\//.test(license) ? 'CC BY 4.0' : '라이선스'));
+      if (license) attribution.append(linkFor(license,/\/licenses\/by\/4\.0\//.test(license) ? 'CC BY 4.0' : uiText('라이선스')));
       if (data.caption) figure.append(sourceCaption(data.caption));
       figure.append(attribution);
       if (!isCompanion) appendFigureContext(figure,data);
@@ -1446,15 +1872,15 @@ function studyFigure(paper) {
       if (!diagram) {
         const imageUrl = archiveUrl(paper.image?.url);
         if (imageUrl?.startsWith('/archive-files/') && imageUrl.endsWith('.png')) {
-          caption.append(element('h2','','연구 개념도'));
+          caption.append(element('h2','',uiText('연구 개념도')));
           const image = element('img');
           image.src = imageUrl;
-          image.alt = paper.image.alt || paper.title + ' 연구 개념도';
+          image.alt = paper.image.alt || paper.title + uiText(' 연구 개념도');
           figure.append(image);
         } else {
           const steps = paper.concept?.steps;
           if (!Array.isArray(steps) || !steps.length) return null;
-          caption.append(element('h2','','방법 요약'));
+          caption.append(element('h2','',uiText('방법 요약')));
           const list = element('ol','concept-steps');
           for (const step of steps) list.append(element('li','',step));
           figure.append(list);
@@ -1462,7 +1888,7 @@ function studyFigure(paper) {
         return figure;
       }
 
-      caption.append(element('span','concept-kicker','연구 개념도'),element('h2','',diagram.title));
+      caption.append(element('span','concept-kicker',uiText('연구 개념도')),element('h2','',diagram.title));
       const graph = element('div','diagram');
       const branched = diagram.type === 'compare' || diagram.type === 'split';
       const grid = element('div','diagram-grid ' + (branched ? 'diagram-branch' : 'diagram-line'));
@@ -1476,22 +1902,22 @@ function studyFigure(paper) {
         });
       }
       graph.append(grid);
-      if (diagram.type === 'loop') graph.append(element('div','diagram-feedback','↶ 결과를 다음 반복에 반영'));
+      if (diagram.type === 'loop') graph.append(element('div','diagram-feedback',uiText('↶ 결과를 다음 반복에 반영')));
       figure.append(graph);
       const notes = element('dl','diagram-notes');
-      for (const [label,content] of [['비교 기준',diagram.baseline],['주요 기여·결과',diagram.takeaway]]) {
+      for (const [label,content] of [[uiText('비교 기준'),diagram.baseline],[uiText('주요 기여·결과'),diagram.takeaway]]) {
         const note = element('div');
         note.append(element('dt','',label),element('dd','',content));
         notes.append(note);
       }
       figure.append(notes);
       const source = validUrl(diagram.source);
-      if (source) figure.append(linkFor(source,diagram.evidence === 'full' ? '개념도 근거 · 본문' : '개념도 근거 · 초록','diagram-source'));
+      if (source) figure.append(linkFor(source,diagram.evidence === 'full' ? uiText('개념도 근거 · 본문') : uiText('개념도 근거 · 초록'),'diagram-source'));
       return figure;
     }
 
     function retryButton(action) {
-      const retry = element('button','','다시 시도');
+      const retry = element('button','',uiText('다시 시도'));
       retry.type = 'button';
       retry.addEventListener('click',action);
       return retry;
@@ -1647,7 +2073,7 @@ function studyFigure(paper) {
         }
         if (entry.instructions?.length) {
           const notes = element('details');
-          notes.append(element('summary','','기존 운영 지침'));
+          notes.append(element('summary','',uiText('기존 운영 지침')));
           for (const text of entry.instructions) renderMarkdown(notes,text);
           reading.append(notes);
         }
@@ -1658,7 +2084,7 @@ function studyFigure(paper) {
     function drawArchive(group) {
       const panel = element('details','archive-panel');
       const label = element('summary','',group.title);
-      label.append(element('span','',group.entries.length + '개 기록'));
+      label.append(element('span','',group.entries.length + uiText('개 기록')));
       const content = element('div','archive-content');
       if (group.description) content.append(element('p','',group.description));
       for (const entry of group.entries) content.append(drawArchiveEntry(entry));
@@ -1673,7 +2099,7 @@ function studyFigure(paper) {
           links.append(li);
         }
         if (links.childNodes.length) {
-          attachments.append(element('summary','','첨부 파일 ' + links.childNodes.length + '개'),links);
+          attachments.append(element('summary','',uiText('첨부 파일 ') + links.childNodes.length + uiText('개')),links);
           content.append(attachments);
         }
       }
@@ -1707,11 +2133,11 @@ function studyFigure(paper) {
         timeline.append(li);
       }
       body.append(timeline);
-      if (track.direction) body.append(element('h3','','최근 연구 방향'),element('p','',track.direction));
+      if (track.direction) body.append(element('h3','',uiText('최근 연구 방향')),element('p','',track.direction));
       if (track.questions?.length) {
         const questions = element('ul');
         for (const q of track.questions) questions.append(element('li','',q));
-        body.append(element('h3','','남은 질문'),questions);
+        body.append(element('h3','',uiText('남은 질문')),questions);
       }
       item.append(element('summary','',track.title),body);
       return item;
@@ -1719,19 +2145,17 @@ function studyFigure(paper) {
 
     async function loadSection(target, path, field, name, renderer, afterRender) {
       target.setAttribute('aria-busy','true');
-      const notice = element('div','status',name + ' 불러오는 중입니다.');
+      const notice = element('div','status',name + uiText(' 불러오는 중입니다.'));
       notice.setAttribute('role','status');
       target.replaceChildren(notice);
       try {
-        const response = await fetch(path,{cache:'no-store'});
-        if (!response.ok) throw new Error('Section request failed.');
-        const records = (await response.json())[field];
+        const records = collectionText((await readData(path))[field]);
         if (!Array.isArray(records)) throw new Error('Invalid section data.');
         target.replaceChildren(...records.map(renderer));
-        if (!records.length) target.append(element('div','status','표시할 자료가 없습니다.'));
+        if (!records.length) target.append(element('div','status',uiText('표시할 자료가 없습니다.')));
         afterRender?.();
       } catch {
-        notice.replaceChildren(element('div','',name + ' 불러오지 못했습니다.'),retryButton(() => loadSection(target,path,field,name,renderer,afterRender)));
+        notice.replaceChildren(element('div','',name + uiText(' 불러오지 못했습니다.')),retryButton(() => loadSection(target,path,field,name,renderer,afterRender)));
         target.replaceChildren(notice);
       } finally {
         target.setAttribute('aria-busy','false');
@@ -1741,11 +2165,15 @@ function studyFigure(paper) {
 const $ = id => document.getElementById(id);
 const query=$('query'), scope=$('scope'), day=$('trend-day'),kind=$('trend-kind'), sort=$('sort'),date=$('date');
 const list=$('list'), status=$('status'),detail=$('paper-detail'),hero=$('top');
-const categories={all:'전체',agents:'AI 에이전트',rag:'RAG',runtime:'모델 서빙',benchmark:'모델 평가',rl:'강화학습',evolution:'진화학습',other:'기타 AI'};
-const trendLabels={new:'신규 발표',returning:'재등장',continuing:'연속 등재',older:'이전 발표'};
-const dayFormat=new Intl.DateTimeFormat('ko-KR',{timeZone:'Asia/Seoul',year:'numeric',month:'long',day:'numeric'});
-const stamp=new Intl.DateTimeFormat('ko-KR',{timeZone:'Asia/Seoul',hourCycle:'h23',hour:'2-digit',minute:'2-digit'});
-const picks=[
+const categories={all:uiText('전체'),agents:uiText('AI 에이전트'),rag:'RAG',runtime:uiText('모델 서빙'),benchmark:uiText('모델 평가'),rl:uiText('강화학습'),evolution:uiText('진화학습'),other:uiText('기타 AI')};
+const trendLabels={new:uiText('신규 발표'),returning:uiText('재등장'),continuing:uiText('연속 등재'),older:uiText('이전 발표')};
+const dayFormat=new Intl.DateTimeFormat(locale,{timeZone:'Asia/Seoul',year:'numeric',month:'long',day:'numeric'});
+const stamp=new Intl.DateTimeFormat(locale,{timeZone:'Asia/Seoul',hourCycle:'h23',hour:'2-digit',minute:'2-digit'});
+const picks=english?[
+ ['2611.17161','Did the AI really read','the source it cited?', 'When researchers changed a number in a document, some answers kept the old value. A correct citation alone cannot show which source the model used.'],
+ ['2504.19413','How much of a chat','does AI need to recall?', 'Storing selected facts helped the system answer faster and at lower cost than reading the whole conversation again.'],
+ ['2611.03223','Do rules survive','a shorter conversation?', 'Models sometimes broke instructions that survived summarization word for word. The study compares these failures with the original conversations.']
+]:[
  ['2611.17161','AI가 인용한 문서,','정말 읽고 답했을까?', '문서의 숫자를 바꿔도 AI가 예전 답을 되풀이한 경우가 있었습니다. 출처와 답이 일치해도 실제로 그 문서를 썼는지는 알기 어렵습니다.'],
  ['2504.19413','AI는 대화를 전부 읽어야','나를 기억할 수 있을까?', '대화에서 중요한 사실만 골라 저장하고 필요할 때 꺼내 쓰는 방법입니다. 연구진은 대화 전체를 다시 읽힐 때보다 응답 시간과 비용을 줄였습니다.'],
  ['2611.03223','대화 요약에 남긴 규칙,','AI는 끝까지 지킬까?', '대화를 줄일 때 규칙을 그대로 남겨도 AI는 종종 그 규칙을 어겼습니다. 연구진은 대화 전체를 보여 줬을 때와 위반 비율을 비교했습니다.']
@@ -1780,10 +2208,10 @@ function toast(message){
 function syncSave(btn,paper){
  const on=saved.has(paper.id);
  btn.setAttribute('aria-pressed',String(on));
- btn.title=on?'보관함에서 삭제':'보관함에 저장';
+ btn.title=on?uiText('보관함에서 삭제'):uiText('보관함에 저장');
  btn.setAttribute('aria-label',btn.title+' · '+(paper.concept.guide?.question||paper.title));
  btn.replaceChildren(icon('save',19));
- if(btn.classList.contains('save-detail'))btn.append(on?'저장됨':'저장');
+ if(btn.classList.contains('save-detail'))btn.append(on?uiText('저장됨'):uiText('저장'));
 }
 function saveButton(paper,full=false){
  const b=element('button',full?'mark save-detail':'mark');
@@ -1792,13 +2220,13 @@ function saveButton(paper,full=false){
   if(saved.has(paper.id))saved.delete(paper.id);else saved.add(paper.id);
   const persisted=savePref('saved',[...saved]);
   for(const other of document.querySelectorAll('.mark'))if(other.dataset.key===paper.id)syncSave(other,paper);
-  toast(!persisted?'현재 탭에서만 보관함을 사용할 수 있습니다.':saved.has(paper.id)?'보관함에 저장했습니다.':'보관함에서 삭제했습니다.');
-  if(mode==='saved'&&!location.pathname.startsWith('/paper/'))render();
+  toast(!persisted?uiText('현재 탭에서만 보관함을 사용할 수 있습니다.'):saved.has(paper.id)?uiText('보관함에 저장했습니다.'):uiText('보관함에서 삭제했습니다.'));
+  if(mode==='saved'&&!paperId())render();
  };
  return b;
 }
 function paperLink(p,cl){
- const a=element('a',cl);a.href='/paper/'+encodeURIComponent(p.id);a.dataset.paper=p.id;return a;
+ const a=element('a',cl);a.href=localLink('/paper/'+encodeURIComponent(p.id));a.dataset.paper=p.id;return a;
 }
 function coverId(p){
  const t=p.title.toLowerCase();
@@ -1826,20 +2254,21 @@ function cover(p){
 function dateText(s){return s?.replaceAll('-','.')||''}
 function topicLabel(p){
  const subject=coverId(p);
- if(p.category==='other'||p.id==='2611.30844')return ({0:'이미지 생성',6:'컴퓨터 비전',3:'문서 이해',10:'음성·음악',8:'로봇',11:'영상 AI'})[subject]||'기타 AI';
- return categories[p.category]||'기타 AI';
+ if(p.category==='other'||p.id==='2611.30844')return ({0:uiText('이미지 생성'),6:uiText('컴퓨터 비전'),3:uiText('문서 이해'),10:uiText('음성·음악'),8:uiText('로봇'),11:uiText('영상 AI')})[subject]||uiText('기타 AI');
+ return categories[p.category]||uiText('기타 AI');
 }
 function meta(p,trend,full=false){
  const box=element('div','meta');
  const tag=element('span','cat',topicLabel(p));tag.dataset.cat=p.category;
+ if(p.untranslated)box.append(element('span','','KO'));
  if(trend)box.append(element('b','rank','#'+trend.rank),element('span','',trendLabels[trend.kind]));
  box.append(tag);
- const dateLabel=full?'원문 공개 ':sort.value==='date'?'발표 ':'';
+ const dateLabel=full?uiText('원문 공개 '):sort.value==='date'?uiText('발표 '):'';
  const raw=full||sort.value==='date'?p.date:(p.briefDate||p.date);
- const time=element('time','',dateLabel+dateText(raw));time.dateTime=raw;time.title=full||sort.value==='date'?'원문 공개일':'브리핑 게시일';box.append(time);
- if(full&&p.briefDate)box.append(element('span','','브리핑 '+dateText(p.briefDate)));
- if(full&&p.priority)box.append(element('span','','읽기 우선순위 '+p.priority));
- if(full&&p.seenOn)box.append(element('span','','트렌딩 확인 '+dateText(p.seenOn)));
+ const time=element('time','',dateLabel+dateText(raw));time.dateTime=raw;time.title=full||sort.value==='date'?uiText('원문 공개일'):uiText('브리핑 게시일');box.append(time);
+ if(full&&p.briefDate)box.append(element('span','',uiText('브리핑 ')+dateText(p.briefDate)));
+ if(full&&p.priority)box.append(element('span','',uiText('읽기 우선순위 ')+p.priority));
+ if(full&&p.seenOn)box.append(element('span','',uiText('트렌딩 확인 ')+dateText(p.seenOn)));
  return box;
 }
 function drawCard(p,trend){
@@ -1858,7 +2287,7 @@ function drawHero(){
  const title=$('feature-title');
  title.replaceChildren(first,element('br'),last);
  $('feature-description').textContent=description;
- $('feature-link').href='/paper/'+id;$('feature-link').dataset.paper=id;
+ $('feature-link').href=localLink('/paper/'+id);$('feature-link').dataset.paper=id;
  $('position').replaceChildren(element('b','',String(slide+1)),' / '+picks.length);
 }
 $('prev').onclick=()=>{slide=(slide+picks.length-1)%picks.length;drawHero()};
@@ -1888,7 +2317,7 @@ function setDays(data){
  days=data||[];
  day.replaceChildren(...days.map(d=>{const op=element('option','',dateLabel(d.date,dayFormat));op.value=d.date;return op}));
  day.disabled=kind.disabled=!days.length;
- if(!days.length)day.append(element('option','','수집 기록 없음'));
+ if(!days.length)day.append(element('option','',uiText('수집 기록 없음')));
 }
 function render(){
  const trending=mode==='trending',collection=mode==='saved';
@@ -1896,12 +2325,12 @@ function render(){
  hero.hidden=mode!=='home'||terms.length>0||category!=='all'||!!date.value||scope.value!=='all'||sort.value!=='recent';
  $('device').hidden=!collection;$('trend-options').hidden=!trending;
  $('sort').hidden=trending;$('options').hidden=trending;
- $('paper-heading').textContent=terms.length?'검색 결과':trending?'날짜별 트렌딩':collection?'보관함':sort.value==='recent'?'최신 브리핑':'전체 브리핑';
+ $('paper-heading').textContent=terms.length?uiText('검색 결과'):trending?uiText('날짜별 트렌딩'):collection?uiText('보관함'):sort.value==='recent'?uiText('최신 브리핑'):uiText('전체 브리핑');
  for(const b of $('filters').children)b.setAttribute('aria-pressed',String(category===b.dataset.category));
  const custom=scope.value!=='all'||!!date.value;
  $('applied').hidden=!custom;
  if(custom){
-  const clear=element('button','','초기화');clear.prepend(icon('close',14));
+  const clear=element('button','',uiText('초기화'));clear.prepend(icon('close',14));
   clear.onclick=()=>{date.value='';scope.value='all';more=12;render()};
   $('applied').replaceChildren([scope.value==='all'?'':scope.selectedOptions[0].textContent,date.value].filter(Boolean).join(' · '),clear);
  }
@@ -1910,7 +2339,7 @@ function render(){
  let rows=trending?(selected?.entries||[]).map(trend=>({p:byId.get(trend.id),trend})).filter(x=>x.p)
    :papers.filter(p=>!collection||saved.has(p.id)).map(p=>({p}));
  const total=rows.length;
- if(trending)$('trend-context').textContent=selected?'한국시간 기준 '+selected.total+'편 중 브리핑 '+total+'편 · 집계 기준':'집계 기준';
+ if(trending)$('trend-context').textContent=selected?english ? total+' briefings from '+selected.total+' ranked papers · About these rankings' : '한국시간 기준 '+selected.total+'편 중 브리핑 '+total+'편 · 집계 기준':uiText('집계 기준');
  rows=rows.filter(({p,trend})=>{
    if(category!=='all'&&p.category!==category&&!(category==='other'&&p.id==='2611.30844'))return false;
    if(trending&&kind.value!=='all'&&trend.kind!==kind.value)return false;
@@ -1923,22 +2352,22 @@ function render(){
  if(!trending&&sort.value==='date')rows.sort((a,b)=>b.p.date.localeCompare(a.p.date));
  if(!trending&&sort.value==='old')rows.reverse();
  const count=rows.length;
- $('count').textContent=count.toLocaleString('ko-KR');
+ $('count').textContent=count.toLocaleString(locale);
  list.replaceChildren(...rows.slice(0,more).map(({p,trend})=>drawCard(p,trend)));
  status.replaceChildren();
  if(!count){
-   const empty=total?'조건에 맞는 브리핑이 없습니다.':trending?'이날의 트렌딩 브리핑이 없습니다.':collection?'아직 보관한 브리핑이 없습니다.':'등록된 브리핑이 없습니다.';
+   const empty=total?uiText('조건에 맞는 브리핑이 없습니다.'):trending?uiText('이날의 트렌딩 브리핑이 없습니다.'):collection?uiText('아직 보관한 브리핑이 없습니다.'):uiText('등록된 브리핑이 없습니다.');
    status.append(element('strong','',empty));
-   if(total){const b=element('button','','검색과 필터 초기화');b.onclick=reset;status.append(b)}
-   else if(collection){const b=element('a','primary','브리핑 둘러보기');b.href='/';status.append(element('p','','관심 있는 논문의 책갈피를 눌러 저장해 보세요.'),b)}
+   if(total){const b=element('button','',uiText('검색과 필터 초기화'));b.onclick=reset;status.append(b)}
+   else if(collection){const b=element('a','primary',uiText('브리핑 둘러보기'));b.href=localLink('/');status.append(element('p','',uiText('관심 있는 논문의 책갈피를 눌러 저장해 보세요.')),b)}
  }
  $('more').hidden=count<=more;
- $('more').textContent='더 보기 ('+Math.min(count,more)+' / '+count+')';
+ $('more').textContent=uiText('더 보기 (')+Math.min(count,more)+' / '+count+')';
 }
 $('more').onclick=()=>{const n=more;more+=12;render();list.children[n]?.querySelector('a')?.focus({preventScroll:true})};
 for(const control of [kind,sort,scope,date,day])control.onchange=()=>{
  more=12;
- if(control===day)history.replaceState(history.state,'','/?scope=trending&date='+day.value);
+ if(control===day)history.replaceState(history.state,'',localLink('/?scope=trending&date='+day.value));
  if(control===scope||control===date)$('options').open=false;
  render();
 };
@@ -1951,8 +2380,8 @@ const glossary=[
  ['GPU','많은 계산을 동시에 처리하는 장치입니다. AI 모델을 학습시키거나 실행하는 데 쓰입니다.'],
  ['파라미터','AI가 학습하면서 조정한 숫자입니다. 학습한 패턴을 이 숫자들에 담습니다.'],
  ['FID','생성한 이미지 묶음의 특징이 실제 이미지 묶음과 얼마나 다른지 재는 지표입니다. 같은 평가 조건에서 낮을수록 더 가깝습니다.'],
- ['강화학습','여러 행동을 해 보고 그 결과로 받은 점수를 바탕으로 다음 행동을 고르는 법을 익힙니다.'],
- ['진화학습','여러 후보를 만든 뒤 좋은 후보를 골라 변형하고 다시 평가하는 과정을 반복합니다.'],
+ [uiText('강화학습'),'여러 행동을 해 보고 그 결과로 받은 점수를 바탕으로 다음 행동을 고르는 법을 익힙니다.'],
+ [uiText('진화학습'),'여러 후보를 만든 뒤 좋은 후보를 골라 변형하고 다시 평가하는 과정을 반복합니다.'],
  ['추론','학습을 마친 모델이 새 입력을 받아 답이나 예측을 만들어 내는 과정입니다.'],
  ['캐시','앞서 읽거나 계산한 결과를 가까운 곳에 보관해 두었다가 다시 쓰는 공간입니다.'],
  ['F1','찾아낸 답 중 맞는 비율과 찾아야 할 정답을 빠짐없이 찾은 비율을 함께 반영한 점수입니다.'],
@@ -1968,77 +2397,78 @@ function simulation(){
  const box=element('div','simulation');
  const bar=element('div','choices'),verdict=element('p');
  verdict.setAttribute('aria-live','polite');
- box.append(element('strong','','바뀐 안내문을 보고 AI가 어떻게 답했을까요?'),bar,verdict);
- for(const [title,note] of [['7일','예전 숫자를 유지했습니다. 논문의 기준으로는 기존 지식에 의존한 경우에 해당합니다.'],['14일','바뀐 안내문을 따라 답도 바뀌었습니다. 이 실험에서는 문서의 영향을 받았다고 분류합니다.'],['둘 다 언급','연구진은 두 값이 모두 나오거나 둘 다 나오지 않으면 어느 쪽인지 판정하지 않았습니다.']]){
+ box.append(element('strong','',uiText('바뀐 안내문을 보고 AI가 어떻게 답했을까요?')),bar,verdict);
+ for(const [title,note] of [[uiText('7일'),uiText('예전 숫자를 유지했습니다. 논문의 기준으로는 기존 지식에 의존한 경우에 해당합니다.')],[uiText('14일'),uiText('바뀐 안내문을 따라 답도 바뀌었습니다. 이 실험에서는 문서의 영향을 받았다고 분류합니다.')],[uiText('둘 다 언급'),uiText('연구진은 두 값이 모두 나오거나 둘 다 나오지 않으면 어느 쪽인지 판정하지 않았습니다.')]]){
   const b=element('button','',title);
   b.setAttribute('aria-pressed','false');
   b.onclick=()=>{for(const other of bar.children)other.setAttribute('aria-pressed',String(other===b));verdict.textContent=note};
   bar.append(b);
  }
- verdict.textContent='가상의 답을 하나 골라 연구진의 판정 기준을 확인해 보세요.';
+ verdict.textContent=uiText('가상의 답을 하나 골라 연구진의 판정 기준을 확인해 보세요.');
  return box;
 }
 function renderDetail(id){
  detail.replaceChildren();
- const back=element('a','back',history.state?.fromIndex?'목록으로 돌아가기':'전체 브리핑');back.prepend(icon('back',17));back.href='/';
+ const back=element('a','back',history.state?.fromIndex?uiText('목록으로 돌아가기'):uiText('전체 브리핑'));back.prepend(icon('back',17));back.href=localLink('/');
  back.onclick=e=>{if(history.state?.fromIndex&&!modified(e)){e.preventDefault();history.back()}};
  detail.append(back);
  const p=byId.get(id);
  if(!p){
-   const notice=element('div','status',failed?'이 브리핑을 불러오지 못했습니다.':loaded?'이 브리핑을 찾을 수 없습니다.':'브리핑을 불러오고 있습니다.');
+   const notice=element('div','status',failed?uiText('이 브리핑을 불러오지 못했습니다.'):loaded?uiText('이 브리핑을 찾을 수 없습니다.'):uiText('브리핑을 불러오고 있습니다.'));
    if(failed)notice.append(retryButton(load));detail.append(notice);return;
  }
  const g=p.concept.guide,fig=p.concept.mainFigure;
+ if(p.untranslated)detail.append(element('p','subheading','English translation pending. The original Korean briefing follows.'));
  const article=element('article','reader');
  const head=element('header','reader-head'),title=element('h1','',g?.question||fig?.title||p.title);
- title.tabIndex=-1;document.title=title.textContent+' · AI 브리핑';
+ title.tabIndex=-1;document.title=title.textContent+uiText(' · AI 브리핑');
  const original=element('p','source-title',p.title);original.lang='en';
  const links=element('div','sources'),blog=p.id.startsWith('vllm:');
  if(validUrl(p.url)){
-  const originalLink=linkFor(p.url,blog?'공식 글 읽기':'arXiv 원문','source-btn');originalLink.prepend(icon('file',17));links.append(originalLink);
+  const originalLink=linkFor(p.url,blog?uiText('공식 글 읽기'):uiText('arXiv 원문'),'source-btn');originalLink.prepend(icon('file',17));links.append(originalLink);
  }
  const version=validUrl(fig?.source)?.split(p.id)[1]?.match(/^v\d+/)?.[0]||'';
  if(!blog&&/^\d{4}\.\d+$/.test(p.id))links.append(linkFor('https://arxiv.org/pdf/'+p.id+version,'PDF'+(version?' · '+version:''),'source-btn'));
  if(fig){
-  const readFigure=element('button','source-btn goto-figure','그림 해설');
+  const readFigure=element('button','source-btn goto-figure',uiText('그림 해설'));
   readFigure.onclick=()=>{const area=$('figure-guide');area.focus({preventScroll:true});area.scrollIntoView({block:'start'})};
   links.append(readFigure);
  }
- const copy=element('button','source-btn copy-link','링크 복사');copy.prepend(icon('copy',16));
+ const copy=element('button','source-btn copy-link',uiText('링크 복사'));copy.prepend(icon('copy',16));
  copy.onclick=async()=>{
-  try{await navigator.clipboard.writeText(location.href);toast('브리핑 링크를 복사했습니다.')}
-  catch{const field=element('input','copy-url');field.readOnly=true;field.value=location.href;field.setAttribute('aria-label','브리핑 주소');copy.replaceWith(field);field.select()}
+  try{await navigator.clipboard.writeText(location.href);toast(uiText('브리핑 링크를 복사했습니다.'))}
+  catch{const field=element('input','copy-url');field.readOnly=true;field.value=location.href;field.setAttribute('aria-label',uiText('브리핑 주소'));copy.replaceWith(field);field.select()}
  };
  links.append(saveButton(p,true),copy);
  head.append(meta(p,null,true),title,original,links);article.append(head);
- const intro=element('section','answer'),label=element('h2','','핵심 답변');
+ const intro=element('section','answer'),label=element('h2','',uiText('핵심 답변'));
  label.prepend(icon('book',19));intro.append(label,element('p','',g?.answer||p.summary));article.append(intro);
  const body=element('div','article-content');
  if(g?.example){
-   const ex=block('예를 들어 볼까요?',g.example,'bulb');
-   ex.querySelector('h2').append(element('span','example-label','이해를 돕는 가상 예시'));
+   const ex=block(uiText('예를 들어 볼까요?'),g.example,'bulb');
+   ex.querySelector('h2').append(element('span','example-label',uiText('이해를 돕는 가상 예시')));
    if(id==='2611.17161')ex.append(simulation());
    body.append(ex);
  }
  const result=g?.finding||p.concept.diagram?.takeaway;
  if(result){
-  const evidence=block(blog?'개발팀이 공개한 결과':'연구진이 보고한 결과',result,'graph');
+  const evidence=block(blog?uiText('개발팀이 공개한 결과'):uiText('연구진이 보고한 결과'),result,'graph');
   const evidenceUrl=validUrl(p.concept.diagram?.source)||(!blog&&version?'https://arxiv.org/abs/'+p.id+version:validUrl(p.url));
-  if(evidenceUrl)evidence.append(linkFor(evidenceUrl,blog?'공식 글에서 확인':'연구 원문에서 확인','inline-link'));
+  if(evidenceUrl)evidence.append(linkFor(evidenceUrl,blog?uiText('공식 글에서 확인'):uiText('연구 원문에서 확인'),'inline-link'));
   body.append(evidence);
  }
- if(g?.limit)body.append(block('어디까지 해석할 수 있을까?',g.limit,'warn'));
- else if(fig?.limits)body.append(block('해석할 때 참고할 점',fig.limits,'warn'));
- const words=glossary.filter(([word])=>[p.summary,p.title,fig?.title,categories[p.category],g?.finding,g?.answer,...(p.concept.steps||[])].join(' ').includes(word));
+ if(g?.limit)body.append(block(uiText('어디까지 해석할 수 있을까?'),g.limit,'warn'));
+ else if(fig?.limits)body.append(block(uiText('해석할 때 참고할 점'),fig.limits,'warn'));
+ const words=english?[]:glossary.filter(([word])=>[p.summary,p.title,fig?.title,categories[p.category],g?.finding,g?.answer,...(p.concept.steps||[])].join(' ').includes(word));
  if(words.length){
    const help=element('details','expand');help.append(element('summary','','용어 풀이 · '+words.slice(0,3).map(([w])=>w).join(', ')+(words.length>3?' 등':'')));
    const dl=element('dl');for(const [w,def] of words)dl.append(element('dt','',w),element('dd','',def));
    help.append(dl);body.append(help);
  }
- if(g||p.concept.steps?.length){
+ if((g||p.concept.steps?.length) && (!english || fig || p.concept.diagram)){
   const tech=element('details','expand');
-  tech.append(element('summary','','연구 방법과 기술 요약'));
-  if(g)tech.append(element('p','',p.summary));
+  tech.append(element('summary','',uiText('연구 방법과 기술 요약')));
+  if(g&&!english)tech.append(element('p','',p.summary));
   if(p.concept.steps?.length){
     const steps=element('ol');
     for(const s of p.concept.steps)steps.append(element('li','',s));
@@ -2050,20 +2480,21 @@ function renderDetail(id){
  article.append(body);
  const figures=element('div','detail-body'),concept=drawConcept(p);
  figures.id='figure-guide';figures.tabIndex=-1;
+ if(english && concept && (fig||p.concept.diagram))figures.append(element('p','subheading','Source figures and original captions are preserved. Some diagram labels are in Korean.'));
  if(concept)figures.append(concept);
  article.append(figures);
  const sources=element('section','originals');
- sources.append(element('h2','','출처와 원문'));
+ sources.append(element('h2','',uiText('출처와 원문')));
  if(validUrl(p.url))sources.append(linkFor(p.url,p.title,'paper-name'));
  if(fig?.credit)sources.append(element('p','',fig.credit));
- if(!blog)sources.append(element('p','','arXiv:'+p.id+version+' · arXiv 등록만으로 동료심사 여부를 판단할 수 없습니다.'));
- if(validUrl(fig?.source))sources.append(linkFor(fig.source,fig.reference||'관련 그림과 본문','inline-link'));
- if(p.source==='Hugging Face Trending'&&!blog)sources.append(linkFor('https://huggingface.co/papers/'+p.id,'Hugging Face Papers에서 보기','inline-link'));
+ if(!blog)sources.append(element('p','','arXiv:'+p.id+version+uiText(' · arXiv 등록만으로 동료심사 여부를 판단할 수 없습니다.')));
+ if(validUrl(fig?.source))sources.append(linkFor(fig.source,fig.reference||uiText('관련 그림과 본문'),'inline-link'));
+ if(p.source==='Hugging Face Trending'&&!blog)sources.append(linkFor('https://huggingface.co/papers/'+p.id,uiText('Hugging Face Papers에서 보기'),'inline-link'));
  article.append(sources);detail.append(article);
 }
 function modified(e){return e.button!==0||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey}
 function currentMode(){
- if(location.pathname.startsWith('/paper/'))return 'paper';
+ if(paperId())return 'paper';
  if(location.hash==='#history')return 'history';
  if(/^#archive(?:-|$)/.test(location.hash))return 'archive';
  if(location.hash==='#trending')return 'trending';
@@ -2072,7 +2503,7 @@ function currentMode(){
 function route(){
  architectureObserver?.disconnect();architectureObserver=undefined;
  mode=currentMode();const isPaper=mode==='paper';
- document.title='AI 브리핑';
+ document.title=uiText('AI 브리핑');
  const browsing=['saved','home','trending'].includes(mode);
  $('history').hidden=mode!=='history';$('archive').hidden=mode!=='archive';
  $('papers').hidden=!browsing;hero.hidden=true;detail.hidden=!isPaper;
@@ -2082,7 +2513,7 @@ function route(){
    else a.removeAttribute('aria-current');
  }
  if(isPaper){
-   let id='';try{id=decodeURIComponent(location.pathname.split('/')[2]).replace(/^arxiv:/,'')}catch{}
+   let id='';try{id=paperId().replace(/^arxiv:/,'')}catch{}
    renderDetail(id);
  }else{
   detail.replaceChildren();
@@ -2093,10 +2524,10 @@ function route(){
     }
     render();
   }else if(mode==='history'&&!historyLoaded){
-   historyLoaded=true;loadSection($('history-list'),'/api/history','tracks','연구 흐름을',drawTrack);
+   historyLoaded=true;loadSection($('history-list'),'/api/history','tracks',uiText('연구 흐름을'),drawTrack);
   }else if(mode==='archive'){
    if(!archiveLoaded){
-    archiveLoaded=true;loadSection($('archive-list'),'/api/archive','archives','지난 브리핑을',drawArchive,revealArchiveAnchor);
+    archiveLoaded=true;loadSection($('archive-list'),'/api/archive','archives',uiText('지난 브리핑을'),drawArchive,revealArchiveAnchor);
    }else revealArchiveAnchor();
   }
  }
@@ -2106,7 +2537,7 @@ function remember(){
 }
 function go(href,fromIndex=false){
  remember();
- history.pushState({fromIndex},'',href);
+ history.pushState({fromIndex},'',localLink(href));
  query.value='';resetScope();$('filters').scrollLeft=0;route();window.scrollTo(0,0);
  if(fromIndex)detail.querySelector('h1')?.focus({preventScroll:true});
 }
@@ -2124,7 +2555,7 @@ document.addEventListener('click',e=>{
  const a=e.target.closest('a');if(!a||modified(e)||a.target||a.origin!==location.origin)return;
  if(a.classList.contains('skip')){e.preventDefault();const section=$(a.hash.slice(1));section.tabIndex=-1;section.focus();section.scrollIntoView();return}
  if(a.hasAttribute('data-paper')){e.preventDefault();pendingFocus=a.dataset.paper;go(a.href,true)}
- else if(a.pathname==='/'&&!a.hash.startsWith('#archive-')){e.preventDefault();go(a.href)}
+ else if((a.pathname==='/' || (embedded && a.pathname===location.pathname))&&!a.hash.startsWith('#archive-')){e.preventDefault();go(a.href)}
 });
 window.addEventListener('hashchange',()=>{if(location.hash.startsWith('#archive-'))revealArchiveAnchor()});
 query.oninput=()=>{
@@ -2140,27 +2571,39 @@ document.addEventListener('keydown',e=>{
  }
 });
 async function load(){
- failed=false;status.textContent='브리핑을 불러오고 있습니다.';route();
+ failed=false;status.textContent=uiText('브리핑을 불러오고 있습니다.');route();
  try{
-  const res=await fetch('/api/feed',{cache:'no-store'});if(!res.ok)throw Error('Feed unavailable');
-  const data=await res.json();
+  const [data, translations] = await Promise.all([
+    readData('/api/feed'),
+    english ? readData('/api/english').catch(()=>({})) : {}
+  ]);
   const order=p=>p.briefDate||p.date;
-  papers=data.papers.sort((a,b)=>order(b).localeCompare(order(a))||b.date.localeCompare(a.date));
+  papers=data.papers.map(p=>localizePaper(p,translations)).sort((a,b)=>order(b).localeCompare(order(a))||b.date.localeCompare(a.date));
   byId=new Map();
   for(const p of papers){
-   p.search=[p.id,p.title,p.source,p.date,p.briefDate,p.summary,p.category,categories[p.category],topicLabel(p),p.concept.mainFigure?.credit,...Object.values(p.concept.guide||{})].join(' ').toLowerCase();
+   p.search=[p.originalSearch,p.id,p.title,p.source,p.date,p.briefDate,p.summary,p.category,categories[p.category],topicLabel(p),p.concept.mainFigure?.credit,...Object.values(p.concept.guide||{})].join(' ').toLowerCase();
    byId.set(p.id,p);
   }
   setDays(data.trendingDays);
   const u=data.update;
-  $('checked').textContent=u?.checkedAt?dateText(u.day)+' '+dateLabel(u.checkedAt,stamp)+' 업데이트':'매일 오전 9시 업데이트';
-  if(u?.pending)$('checked').textContent+=' · 요약 대기 '+u.pending+'편';
-  if(u?.sourcesOk<u?.sourcesTotal)$('checked').textContent+=' · 일부 출처 확인 지연';
+  $('checked').textContent=u?.checkedAt?dateText(u.day)+' '+dateLabel(u.checkedAt,stamp)+uiText(' 업데이트'):uiText('매일 오전 9시 업데이트');
+  if(u?.pending)$('checked').textContent+=uiText(' · 요약 대기 ')+u.pending+uiText('편');
+  if(u?.sourcesOk<u?.sourcesTotal)$('checked').textContent+=uiText(' · 일부 출처 확인 지연');
+  if(history.state?.restoreLanguage){
+    const st=history.state.params;
+    if(st){
+      query.value=st.q||''; category=st.category; kind.value=st.kind;
+      sort.value=st.sort; scope.value=st.scope; date.value=st.date;
+      more=st.more; slide=st.slide; drawHero();
+      requestAnimationFrame(()=>window.scrollTo(0,st.y||0));
+    }
+    history.replaceState({...history.state,restoreLanguage:false},'');
+  }
   loaded=true;
  }catch(e){
    failed=true;
-   $('checked').textContent='최근 업데이트 확인 실패';
-   status.replaceChildren(element('span','','브리핑을 불러오지 못했습니다.'),retryButton(load));
+   $('checked').textContent=uiText('최근 업데이트 확인 실패');
+   status.replaceChildren(element('span','',uiText('브리핑을 불러오지 못했습니다.')),retryButton(load));
  }
  route();
  if (mode==='paper' && location.hash==='#figure-guide') {
@@ -2173,7 +2616,7 @@ load();
 <script>
 (() => {
   const namespace = "http://www.w3.org/2000/svg";
-  const font = '"Noto Sans KR", "Noto Sans CJK KR", Arial, sans-serif';
+  const font = '"Pretendard Variable", Pretendard, "Noto Sans KR", sans-serif';
   const ink = "#182438";
 
   function svgElement(name, attributes = {}) {

@@ -105,6 +105,10 @@ export function startPreview(base = root, port = 4173) {
     }
     const path = req.url.split('?')[0];
     try {
+      if (path === '/api/english') return json(await readJson(base, 'data/english.json', {}));
+      if (path === '/archive-files/PretendardVariable.woff2') {
+        return send(200, 'font/woff2', await readLocal(base, 'site' + path));
+      }
       if (path === '/api/feed') return json(await feed(base));
       if (path === '/api/history') return json(await collection(base, 'tracks'));
       if (path === '/api/archive') return json(await collection(base, 'archives'));
