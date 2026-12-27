@@ -2,11 +2,11 @@
 
 [English](README.md) · **한국어**
 
-[Hugging Face Trending Papers](https://huggingface.co/papers/trending)에서 선별한 AI 논문을 매일 한국어로 소개합니다. 각 브리핑은 연구 질문과 핵심 방법을 세 단계로 풀어 쓰고 실험 결과와 한계를 함께 짚습니다. 자세한 내용은 연결된 논문 원문에서 확인할 수 있습니다.
+[Hugging Face Trending Papers](https://huggingface.co/papers/trending)에서 선별한 AI 논문을 매일 한국어와 영어로 소개합니다. 각 브리핑은 연구 질문과 핵심 방법을 세 단계로 풀어 쓰고 실험 결과와 한계를 함께 짚습니다. 자세한 내용은 연결된 논문 원문에서 확인할 수 있습니다.
 
 [브리핑 열기](https://research-briefing-papers.dsliner.chatgpt.site/) · [논문 목록](data/papers/) · [날짜별 순위](data/trending.json)
 
-운영 사이트는 로그인이 필요할 수 있습니다. 공개 자료는 계정 없이 로컬에서 열람할 수 있습니다. 화면과 논문 해설은 한국어로 제공됩니다.
+운영 사이트는 로그인이 필요할 수 있습니다. 공개 자료는 계정 없이 로컬에서 열람할 수 있습니다. 공개 소스의 상단 언어 버튼으로 한국어와 영어를 전환할 수 있습니다. 영어판에는 연구 질문, 핵심 답변, 예시, 결과, 한계, 세 단계 방법 설명이 포함됩니다. 원래 그림과 캡션, 과거 자료는 원래 언어를 유지합니다. 운영 사이트는 별도로 배포하므로 기능 반영 시점이 다를 수 있습니다.
 
 ## 로컬에서 보기
 
@@ -20,6 +20,8 @@ node scripts/preview.mjs
 
 [로컬 브리핑](http://127.0.0.1:4173/)에서 논문을 검색하고 연구 흐름과 날짜별 순위를 확인할 수 있습니다. 보관함은 사용 중인 브라우저에만 저장됩니다. 포트를 바꾸려면 실행 전에 환경 변수 `PORT`를 지정합니다.
 
+[영어판](http://127.0.0.1:4173/?lang=en)과 [한국어판](http://127.0.0.1:4173/?lang=ko)으로 바로 열 수도 있습니다. 주소에 지정한 언어가 브라우저에 저장한 선택보다 우선합니다. `node scripts/build-snapshot.mjs ./dist`를 실행하면 같은 화면을 정적 미리보기로 생성합니다. 글꼴은 [Pretendard Variable](site/archive-files/pretendard-OFL.txt)을 사용합니다.
+
 ## 공개 범위
 
 운영 사이트의 화면에서 HTML 구조를 추출하고 배포된 CSS와 JavaScript를 함께 저장했습니다. 동적으로 채워지는 목록은 로드 시 생성합니다. 호스팅 도구 모음과 계정 정보는 제거했습니다.
@@ -31,6 +33,7 @@ node scripts/preview.mjs
 | [site/index.html](site/index.html) | 브리핑 화면, 검색·필터, 상세 보기와 그림 표시 로직 |
 | [site/archive-files/](site/archive-files/) | 대표 일러스트와 주제별 이미지 |
 | [data/index.json](data/index.json) · [data/papers/](data/papers/) | arXiv 색인과 ID별 한국어 해설, 요약, 세 단계 설명 |
+| [data/english.json](data/english.json) | 같은 논문·기술 글 ID에 대응하는 영문 해설 |
 | [data/technical-posts.json](data/technical-posts.json) | vLLM 공식 기술 글과 한국어 해설 |
 | [data/trending.json](data/trending.json) | 날짜별 전체 집계 수와 게시 완료 항목의 순위 |
 | [data/collections.json](data/collections.json) | 연구 흐름과 아카이브 목차 |
@@ -45,7 +48,7 @@ node scripts/export-papers.mjs --feed < ../feed.json
 node --test
 ```
 
-`--feed`는 검토가 끝난 항목만 선택합니다. 각 항목에서 공개 필드를 추리고 원문 날짜(`originalDate`)와 브리핑 게시일(`publishedAt`)을 분리합니다. arXiv 논문은 버전 접미사를 뺀 ID로 저장합니다. 기술 글과 순위는 별도 목록으로 관리합니다. 일부 자료만 입력해도 기존 논문을 삭제하지 않습니다.
+`--feed`는 검토가 끝난 항목만 선택합니다. 각 항목에서 공개 필드를 추리고 원문 날짜(`originalDate`)와 브리핑 게시일(`publishedAt`)을 분리합니다. arXiv 논문은 버전 접미사를 뺀 ID로 저장합니다. 기술 글과 순위는 별도 목록으로 관리합니다. 일부 자료만 입력해도 기존 논문을 삭제하지 않습니다. 테스트 전에 `data/english.json`의 동일 ID에 `question`, `answer`, `example`, `finding`, `limit`과 세 항목의 `steps` 배열을 영어로 작성합니다. 번역이 누락되면 영어 화면에 번역 대기 안내와 한국어 원문이 표시됩니다.
 
 확인한 arXiv 항목의 배열만 추가하려면 `node scripts/export-papers.mjs < ../verified.json`을 사용합니다. 필수 필드는 `id`, `title`, `category`, `summary`입니다. 새 브리핑은 날짜, `steps` 세 단계와 `guide`의 질문·답변·예시·결과·한계도 포함해야 저장소 검사를 통과합니다.
 
