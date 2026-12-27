@@ -1,5 +1,6 @@
 // Run from the repository root. Only pass verified publications on stdin.
 // --feed accepts the live publication response, never the candidates endpoint.
+// --feed --report adds sorted IDs and ranking dates, never the submitted text.
 import { readFileSync, writeFileSync, readdirSync, mkdirSync, lstatSync } from 'node:fs';
 import { isDeepStrictEqual } from 'node:util';
 
@@ -95,8 +96,9 @@ function ranking(day, published) {
 }
 
 function main() {
-  const feedMode = process.argv[2] === '--feed' && process.argv.length === 3;
-  check(process.argv.length === 2 || feedMode, 'Pass a JSON array or --feed and a JSON object on stdin');
+  const withReport = process.argv.length === 4 && process.argv[3] === '--report';
+  const feedMode = process.argv[2] === '--feed' && (process.argv.length === 3 || withReport);
+  check(process.argv.length === 2 || feedMode, 'Pass a JSON array or --feed [--report] and a JSON object on stdin');
   const input = read(0);
   const rows = feedMode ? input.papers : input;
   check(Array.isArray(rows), 'Expected a JSON array');
@@ -134,15 +136,17 @@ function main() {
     posts.set(post.id, post);
   }
   const changes = [];
+  const report = withReport ? { added: [], updated: [], rankingDates: [], skippedRankingDates: [] } : null;
   for (const item of incoming) {
-    if (item.id.startsWith('vllm:')) {
-      posts.set(item.id, normalize({ ...posts.get(item.id), ...item }, true));
-      continue;
+    const blog = item.id.startsWith('vllm:');
+    const records = blog ? posts : papers;
+    const prior = records.get(item.id);
+    const next = normalize({ ...prior, ...item }, blog);
+    if (!isDeepStrictEqual(next, prior)) {
+      if (!blog) changes.push(next);
+      if (report) (prior ? report.updated : report.added).push(next.id);
     }
-    const prior = papers.get(item.id);
-    const next = normalize({ ...prior, ...item });
-    if (!isDeepStrictEqual(next, prior)) changes.push(next);
-    papers.set(next.id, next);
+    records.set(next.id, next);
   }
   const published = new Set([...papers.keys(), ...posts.keys()]);
   for (const day of stat(daysFile) ? read(daysFile) : []) {
@@ -156,7 +160,12 @@ function main() {
       check(!seen.has(day.date), 'Duplicate ranking date');
       seen.add(day.date);
       const old = days.get(day.date);
-      if (!old || next.entries.length >= old.entries.length) days.set(day.date, next);
+      if (old && next.entries.length < old.entries.length) {
+        report?.skippedRankingDates.push(day.date);
+      } else if (!isDeepStrictEqual(next, old)) {
+        days.set(day.date, next);
+        report?.rankingDates.push(day.date);
+      }
     }
   }
   mkdirSync(directory, { recursive: true });
@@ -171,8 +180,9 @@ function main() {
     writeIfDifferent(blogFile, [...posts.values()].sort((a,b) => b.id.localeCompare(a.id)));
     writeIfDifferent(daysFile, [...days.values()].sort((a,b) => b.date.localeCompare(a.date)));
   }
+  if (report) for (const list of Object.values(report)) list.sort();
   console.log(JSON.stringify({ changed: changes.length, total: papers.size,
-    ...(feedMode ? { posts: posts.size, days: days.size } : {}) }));
+    ...(feedMode ? { posts: posts.size, days: days.size } : {}), ...(report ? { report } : {}) }));
 }
 
 try {

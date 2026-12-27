@@ -12,7 +12,7 @@ const pre = client.slice(client.indexOf('const requestedLanguage'),client.indexO
 function reader(href, saved = 'ko', embedded = false) {
   const env = { URL, location:new URL(href), localStorage:{getItem:()=>saved},
     document: {getElementById: () => embedded ? {textContent:'{}'} : null} };
-  return runInNewContext(pre + '\n({language, uiText, localizePaper, localLink, paperId, collectionText})',env);
+  return runInNewContext(pre + '\n({language, uiText, localizePaper, localLink, paperId, collectionText, hostedFigureLink})',env);
 }
 
 test('language preferences, deep links, and routing retain the same IDs', () => {
@@ -32,6 +32,33 @@ test('language preferences, deep links, and routing retain the same IDs', () => 
   assert.equal(reader('https://example.test/').localizePaper(p,{}),p);
 });
 
+test('incomplete translations fall back and original illustrations survive language changes', () => {
+  const en = reader('https://example.test/?lang=en');
+  const ko = reader('https://example.test/?lang=ko');
+  const mainFigure = {src:'illustration.png', caption:'Original caption', companion:{title:'Related result'}};
+  const paper = {id:'2508.03680', summary:'해설', concept:{mainFigure, steps:['가','나','다']}};
+  const entry = {question:'Why?', answer:'Answer', finding:'Result', example:'Example', limit:'Limit', steps:['a','b','c']};
+  for (const bad of [{steps:[]}, {steps:['a','b',' ']}, {example:''}, {limit:undefined}]) {
+    const result = en.localizePaper(paper,{[paper.id]:{...entry,...bad}});
+    assert.equal(result.untranslated,true);
+    assert.equal(result.concept.mainFigure,mainFigure);
+  }
+  for (const fig of [mainFigure, {drawingSrc:'/study-figure/2508.03680.svg', status:'reconstructed'}]) {
+    const source = {...paper,concept:{...paper.concept,mainFigure:fig}};
+    const result = en.localizePaper(source,{[paper.id]:entry});
+    assert.equal(result.concept.mainFigure,fig);
+    assert.equal(en.hostedFigureLink(result),'');
+    assert.equal(ko.localizePaper(source,{}),source);
+  }
+  const local = {archiveOnly:true,id:paper.id};
+  for (const view of [en,ko]) {
+    assert.equal(view.hostedFigureLink(local),
+      'https://research-briefing-papers.dsliner.chatgpt.site/paper/2508.03680?lang='+view.language+'#figure-guide');
+    assert.equal(view.hostedFigureLink({...local,id:'../outside'}),'');
+    assert.equal(view.hostedFigureLink({...local,archiveOnly:false}),'');
+  }
+});
+
 test('English records, tracks, font and snapshot are readable without changing the Korean feed',async t=>{
   const server=startPreview(undefined,0);
   t.after(()=>{server.close();server.closeAllConnections()});
@@ -48,6 +75,7 @@ test('English records, tracks, font and snapshot are readable without changing t
   for(const item of feed.papers){
     const p=en.localizePaper(item,translations);
     assert.equal(p.id,item.id);
+    assert.ok(en.hostedFigureLink(p).includes(encodeURIComponent(p.id)),p.id);
     assert.equal(p.url,item.url);
     assert.ok(!p.untranslated,p.id);
     assert.equal(p.concept.steps.length,3,p.id);
