@@ -6,7 +6,7 @@ Read daily summaries in English or Korean of AI papers selected from [Hugging Fa
 
 [Open the briefing](https://research-briefing-papers.dsliner.chatgpt.site/) · [Browse papers](data/papers/) · [Explore daily rankings](data/trending.json)
 
-The hosted site may require sign-in. The public archive works locally without an account. Select **English** or **한국어** in the reader. The local English edition includes each paper’s question, short answer, example, reported findings, limitations, and three method steps. Original illustrations, captions, and historical materials keep their source language. The hosted service is deployed separately and can lag behind this repository.
+The hosted site may require sign-in. The public archive works locally without an account. Select **English** or **한국어** in the reader. The local English edition includes each paper’s question, short answer, example, reported findings, limitations, and three method steps. For original figures, companion images, captions, and reconstructed diagrams, select **View figures on the live site** on a paper. The archive links to the same ID on the hosted reader. It does not bundle the illustrations. The hosted service is deployed separately and can lag behind this repository.
 
 ## Run locally
 
@@ -42,14 +42,23 @@ The frontend preserves the HTML, CSS, and JavaScript recovered from the deployed
 Keep any authorized `/api/feed` export outside the repository. Run these commands in Bash from the repository root.
 
 ```sh
-node scripts/export-papers.mjs --feed < ../feed.json
-node --test
+node scripts/export-papers.mjs --feed --report < ../feed.json
+node scripts/check-translations.mjs
 ```
 
 The importer selects reviewed entries and keeps only public fields. It separates the source date (`originalDate`) from the briefing date (`publishedAt`), removes version suffixes from arXiv IDs, and stores posts and rankings separately. Partial imports preserve existing papers. Add the matching English text to `data/english.json` before running the publication tests. Each ID needs `question`, `answer`, `example`, `finding`, `limit` and a three-item `steps` array. The English reader flags untranslated entries and preserves the original Korean content.
+
+The report lists added and edited IDs for papers and technical posts. It also lists ranking dates that changed or were skipped because the input was incomplete. The translation check returns a nonzero status if a translation is missing or a pair of texts has changed since its last review. Compare the affected entries in both languages, including examples, units, and limitations. After verifying each pair, record only the IDs you reviewed and run the tests. For example, for a change to Agent Lightning, run
+
+```sh
+node scripts/check-translations.mjs --reviewed 2508.03680
+node --test
+```
+
+Commit `data/translation-checks.json` with the corresponding text changes. The checks detect edits and missing fields. They cannot judge the accuracy of a translation.
 
 To import an array of verified arXiv records, run `node scripts/export-papers.mjs < ../verified.json`. The importer requires `id`, `title`, `category`, and `summary`. For new records, the publication tests also check the date, three `steps`, and a `guide` with `question`, `answer`, `example`, `finding`, and `limit`.
 
 ## Sync and releases
 
-The daily briefing task checks for code and publication updates at 09:00 Korea Standard Time. The hosted site is deployed separately. Under [Git Flow](AGENTS.md), feature branches go through pull request checks before merging into `develop`. Merging a `release/*` or `hotfix/*` branch into `main` creates a version tag.
+The daily task checks published code, corrections to existing briefings, translations, and rankings at 09:00 Korea Standard Time, even on days without new papers. The portfolio only links to the hosted reader. The hosted site is deployed separately. Under [Git Flow](AGENTS.md), feature branches go through pull request checks before merging into `develop`. Merging a `release/*` or `hotfix/*` branch into `main` creates a version tag.

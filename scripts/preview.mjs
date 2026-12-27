@@ -57,7 +57,7 @@ function asFeedItem(item, source) {
   const url = blog ? (/^https:\/\/(?:blog\.)?vllm\.ai\//i.test(text(item.url)) ? item.url : '')
     : 'https://arxiv.org/abs/' + id;
   return {
-    id, title: text(item.title) || id, source: text(item.source) || source, date, briefDate, url, concept,
+    archiveOnly: true, id, title: text(item.title) || id, source: text(item.source) || source, date, briefDate, url, concept,
     category: text(item.category) || (blog ? 'runtime' : 'other'), summary: text(item.summary),
     automatic: item.automatic === true,
   };

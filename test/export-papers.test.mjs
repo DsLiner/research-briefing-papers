@@ -20,6 +20,7 @@ function fixture(t) {
       cwd, encoding: 'utf8', input: typeof input === 'string' ? input : JSON.stringify(input),
     });
     assert.equal(result.status, expected, result.stderr);
+    if (expected) assert.equal(result.stdout, '');
     return expected ? result.stderr : JSON.parse(result.stdout);
   };
   return { cwd, read, run };
@@ -98,4 +99,43 @@ test('feed mode excludes nonpublic records, chapter notes, images and unknown me
   run({ papers: [], trendingDays: [{ ...day, entries: [item,item] }] }, 1, '--feed');
   run([{ ...sample, summary: '<b>invalid</b>' }], 1);
   assert.deepEqual(JSON.parse(read(path)), stored);
+});
+
+test('feed report lists only normalized public IDs and changed or skipped ranking dates', t => {
+  const { run, read } = fixture(t);
+  const report = feed => run(feed, 0, '--feed', '--report');
+  const empty = { added: [], updated: [], rankingDates: [], skippedRankingDates: [] };
+  const guide = { question: 'Why?', answer: 'Explanation', example: 'Example', finding: 'Result', limit: 'Limit' };
+  const paper = { ...sample, id: sample.id + 'v2', reviewed: true, date: '2026-10-03',
+    concept: { steps: ['A', 'B', 'C'], guide }, privateNote: 'Keep out of output' };
+  const post = { ...paper, id: 'vllm:2026-11-01-example', url: 'https://vllm.ai/blog/2026-11-01-example' };
+  const pending = { ...paper, reviewed: false, id: '2610.99999' };
+  const item = { id: sample.id, rank: 1, kind: 'new' };
+  const day = { date: '2026-11-02', total: 3, entries: [item, { ...item, id: pending.id, rank: 3 }] };
+  const feed = { papers: [post, pending, paper], trendingDays: [day] };
+  const totals = { changed: 0, total: 1, posts: 1, days: 1 };
+  assert.deepEqual(report(feed), { ...totals, changed: 1,
+    report: { ...empty, added: [sample.id, post.id], rankingDates: [day.date] } });
+  assert.deepEqual(report(feed), { ...totals, report: empty });
+  assert.deepEqual(run(feed, 0, '--feed'), totals);
+
+  const revision = { ...paper, id: sample.id + 'v3', privateNote: 'Untracked metadata' };
+  assert.deepEqual(report({ papers: [revision] }).report, empty);
+  const corrected = { ...revision, concept: { ...paper.concept, guide: { ...guide, finding: 'Correction' } } };
+  const revisedPost = { ...post, summary: 'Updated post' };
+  const moved = { ...day, entries: [{ ...item, rank: 2 }] };
+  const correction = { papers: [revisedPost, corrected], trendingDays: [moved] };
+  assert.deepEqual(report(correction), { ...totals, changed: 1,
+    report: { ...empty, updated: [sample.id, post.id], rankingDates: [day.date] } });
+  assert.deepEqual(report(correction).report, empty);
+  assert.deepEqual(report({ papers: [post] }), { ...totals, report: { ...empty, updated: [post.id] } });
+
+  const partial = { papers: [], trendingDays: [{ ...moved, entries: [] }] };
+  assert.deepEqual(report(partial), { ...totals, report: { ...empty, skippedRankingDates: [day.date] } });
+  assert.deepEqual(JSON.parse(read('data/trending.json')), [moved]);
+  assert.deepEqual(report({ papers: [], trendingDays: [day] }),
+    { ...totals, report: { ...empty, rankingDates: [day.date] } });
+  run(feed, 1, '--report');
+  run(feed, 1, '--feed', '--report', '--other');
+  run({ papers: [{ ...paper, summary: 'https://example.invalid' }] }, 1, '--feed', '--report');
 });
