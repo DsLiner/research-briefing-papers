@@ -1,0 +1,22 @@
+{
+  "id": "2612.35593",
+  "title": "MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction",
+  "category": "agents",
+  "url": "https://arxiv.org/abs/2612.35593",
+  "source": "Hugging Face Trending",
+  "originalDate": "2026-12-21",
+  "publishedAt": "2026-12-24",
+  "summary": "실시간 음성·화면 입력을 받는 컴퓨터 사용 에이전트가 끊김 없이 말하고 행동하면서도 장기 작업을 안정적으로 수행할 수 있는지를 묻는다. MiniSkydive는 지각과 실행을 분리하고, 하나의 시각언어모델 안에서 빠른 System 1 실행과 사후 System 2 검증·계획을 공유 문맥으로 결합하며, 오래된 기록은 압축·보관한다. 저자 보고에 따르면 OSWorld-Verified 47.5%를 기록하면서 숙고형 에이전트보다 단계 수를 18.4% 줄였고, Skydive-Arena 평균 453.0으로 Open-Skydive보다 226.2점 높았다. 다만 수식 중심 스프레드시트와 음악·운율 인식, 자발적 코칭은 약하며 두 시스템의 자원 경합도 관찰됐다.",
+  "steps": [
+    "음성 스트림과 실시간 화면을 실행 큐와 분리해 입력 중에도 행동을 이어간다.",
+    "공유 문맥에서 System 1이 빠르게 명령을 내리고 System 2가 행동 뒤 검증하거나 다음 계획을 세운다.",
+    "문맥 한도에 가까워지면 오래된 턴을 압축하고 원시 프레임·로그는 필요할 때 다시 불러온다."
+  ],
+  "guide": {
+    "question": "말을 끊어도 바로 반응하는 화면 에이전트는 어떻게 만들까?",
+    "answer": "MiniSkydive는 듣기·보기와 화면 조작을 분리하고, 빠른 반사 실행과 느린 사후 검증을 하나의 시각언어모델 문맥에서 조정한다. 오래된 기록은 압축하되 원본은 별도 기억에 남긴다.",
+    "example": "가상 예시: 사용자가 “논문을 열어”라고 말한 직후 “잠깐, 실험 표부터 보여줘”라고 끼어들면, 실행 큐는 남은 클릭을 취소하고 새 요청으로 전환한다. 이후 느린 검증기가 열린 탭이 맞는지 확인한다.",
+    "finding": "저자 보고: OSWorld-Verified에서 47.5%를 기록했고 숙고형 컴퓨터 사용 에이전트와 맞먹는 성능에서 행동 단계가 18.4% 적었다. 13개 과제의 Skydive-Arena 평균은 453.0으로 Open-Skydive보다 226.2점 높았고, OmniInteract의 Global IA-QTF1은 865 ms 지연에서 0.494였다.",
+    "limit": "LibreOffice Calc는 29.8%로 비교 기준 44.7%보다 낮았다. 음성 인식 표현은 음높이·리듬을 잃고, 지속적 비요청 코칭 점수는 모두 0.05 미만이어서 음악·수식 작업이나 완전 자율 동반자로 일반화할 수 없다."
+  }
+}

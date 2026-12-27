@@ -3,6 +3,20 @@
   "title": "Agent Lightning: Train ANY AI Agents with Reinforcement Learning",
   "category": "rl",
   "url": "https://arxiv.org/abs/2508.03680",
+  "source": "Hugging Face Trending",
+  "originalDate": "2025-08-06",
   "publishedAt": "2026-12-27",
-  "summary": "Agent Lightning은 에이전트 실행과 강화학습(Reinforcement Learning) 학습기를 분리하고, 실행 기록을 상태·행동·보상 전이로 바꾼다. LightningRL은 각 모델 호출에 공을 나눠 배분해 기존 단일 호출 학습 알고리즘을 재사용한다."
+  "summary": "이 연구는 서로 다른 프레임워크로 만든 기존 AI 에이전트를 다시 구현하지 않고도 대규모 언어 모델을 강화학습으로 개선할 수 있는지를 묻는다. 저자들은 에이전트 실행을 마르코프 결정 과정으로 보고 상태·행동·보상 전이로 통일한 뒤, LightningRL의 신용 할당 모듈과 Training-Agent Disaggregation 구조로 실행과 학습을 분리한다. 저자 보고에 따르면 LangChain·OpenAI Agents SDK·AutoGen으로 구현한 Spider, MuSiQue, Calc-X 과제에서 학습·시험 보상이 안정적으로 향상됐지만, 장기 구간 신용 할당·탐색·오프폴리시 학습과 롤아웃 병목은 향후 과제로 남는다.",
+  "steps": [
+    "에이전트 런타임이 기존 워크플로를 실행하며 각 호출의 상태, 출력, 보상과 관측 신호를 수집한다.",
+    "LightningRL의 신용 할당 모듈이 전체 궤적 보상을 개별 전이에 배분하고, 같은 과제의 전이들을 학습 그룹으로 묶는다.",
+    "분리된 강화학습 트레이너가 전이 단위로 모델을 갱신하고, 새 모델을 OpenAI 호환 API로 에이전트에 다시 제공한다."
+  ],
+  "guide": {
+    "question": "기존 에이전트를 뜯어고치지 않고도 학습시킬 수 있을까?",
+    "answer": "Agent Lightning은 에이전트 실행과 강화학습(Reinforcement Learning) 학습기를 분리하고, 실행 기록을 상태·행동·보상 전이로 바꾼다. LightningRL은 각 모델 호출에 공을 나눠 배분해 기존 단일 호출 학습 알고리즘을 재사용한다.",
+    "example": "예를 들어 여행 예약 에이전트가 검색어를 만들고 가격 조회 도구를 부른 뒤 답을 냈다고 하자. 최종 답이 좋았을 때 검색어 생성과 도구 호출 각각에 기여도를 나눠 주고, 에이전트 코드는 그대로 둔 채 언어 모델만 갱신하는 방식이다.",
+    "finding": "저자들은 동일한 Llama-3.2-3B-Instruct 기반 모델을 LangChain의 Spider 텍스트-SQL, OpenAI Agents SDK의 MuSiQue 검색 증강 생성, AutoGen의 Calc-X 계산기 사용 과제에 적용했다. 평가는 각각 최종 답 정확도 또는 정답 보상으로 수행됐고, 저자 보고로는 세 과제의 학습·시험 보상 곡선이 안정적이고 지속적으로 상승했다.",
+    "limit": "본문은 세 과제의 보상 곡선을 제시하지만 통계적 유의성이나 다양한 모델 규모·실서비스 부하에 대한 일반화 근거는 제한적이다. 저자들도 장기 구간 신용 할당, 탐색·오프폴리시 알고리즘, 롤아웃 병목과 효율적 서빙을 향후 과제로 적었다."
+  }
 }

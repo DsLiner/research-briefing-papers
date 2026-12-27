@@ -1,0 +1,22 @@
+{
+  "id": "2612.15631",
+  "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
+  "category": "other",
+  "url": "https://arxiv.org/abs/2612.15631",
+  "source": "Hugging Face Trending",
+  "originalDate": "2026-12-09",
+  "publishedAt": "2026-12-12",
+  "summary": "연구 질문은 언어·이미지·영상·오디오의 서로 다른 표현을 하나의 명시적이고 편집 가능한 생성 형식으로 통일할 수 있는가이다. Qwen-SVG는 CodeLanguage·CodeImage·CodeVideo·CodeAudio를 한 실행 가능한 코드 문서로 만들고, CodeAudio에서는 MDCT 기반 양자화 cosine 계수·gain·band energy를 JavaScript renderer가 overlap-add해 파형으로 복원한다. 저자들은 자연어·참조 이미지·참조 영상을 조건으로 하는 9개 생성 과제를 한 code-generation 문제로 시연했다. 다만 논문은 통합 표현의 가능성을 주로 사례로 보여 주며, 모달리티별 기존 생성기 대비 종합 정량 우위는 보고하지 않는다.",
+  "steps": [
+    "자연어와 선택적 이미지·영상 조건을 받아 언어·시각·오디오 요소를 하나의 코드 문서로 생성한다.",
+    "SVG path·gradient·keyframe으로 글자와 장면 및 움직임을, MDCT cosine·band 요소로 음향을 명시한다.",
+    "브라우저 renderer가 같은 문서를 실행해 자막·영상 frame·음성 waveform을 시간축에 맞춰 합성한다."
+  ],
+  "guide": {
+    "question": "그림과 움직임, 소리까지 한 파일로 만들 수 있을까?",
+    "answer": "글자의 모양, 그림의 움직임, 소리의 파형을 모두 코드로 적고 실행해 한 장면을 만듭니다. 필요한 부분을 골라 고칠 수 있는 공통 표현을 제안했습니다.",
+    "example": "인사 카드에서 글씨의 크기, 별이 움직이는 속도, 종소리의 크기를 같은 문서 안에서 각각 바꾸는 방식입니다.",
+    "finding": "Qwen-SVG는 글·이미지·영상 등을 입력으로 받아 결과물을 만드는 9가지 작업을 하나의 코드 생성 방식으로 시연했습니다.",
+    "limit": "여러 작업의 시연을 통해 가능성을 보여 줬습니다. 모든 분야에서 전용 생성 도구보다 품질이 높다는 근거는 없습니다."
+  }
+}

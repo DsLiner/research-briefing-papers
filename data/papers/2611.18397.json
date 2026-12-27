@@ -1,0 +1,22 @@
+{
+  "id": "2611.18397",
+  "title": "Gamer: A Generalist Vision-Language-Action Foundation Model for Long-Horizon Real-Time Game Agent",
+  "category": "rl",
+  "url": "https://arxiv.org/abs/2611.18397",
+  "source": "Hugging Face Trending",
+  "originalDate": "2026-11-13",
+  "publishedAt": "2026-11-17",
+  "summary": "연구 질문은 화면·키보드·마우스라는 사람과 같은 인터페이스만으로 여러 2D·3D 게임에서 장시간 실시간 과제를 수행하는 범용 정책을 만들 수 있는가이다. Gamer는 대규모 interaction CPT, sparse-reasoning SFT, memory-linked Temporal-Aware GRPO(TA-GRPO)를 순차 적용하고 Streaming-vLLM으로 지속 문맥과 실시간 행동 전송을 지원한다. 저자 보고로 두 보류 side quest에서 RL 모델은 80.0%와 83.6%의 milestone 정확도를 기록했고 특정 H200 설정에서 요청 지연을 1,306.00ms에서 65.12ms로 줄였지만, 이는 익숙한 게임 내 보류 목표와 특정 서빙 조건의 결과이지 미지 게임 일반화나 완주율을 뜻하지 않는다.",
+  "steps": [
+    "화면과 device-level action 궤적으로 CPT하고 reasoning·memory 주석으로 SFT한다",
+    "긴 rollout을 memory summary로 연결된 segment로 나눠 TA-GRPO를 수행한다",
+    "Streaming-vLLM이 문맥을 유지하고 행동 블록을 게임 환경에 조기 전송한다"
+  ],
+  "guide": {
+    "question": "게임 AI는 긴 임무의 다음 목표를 어떻게 기억할까?",
+    "answer": "긴 플레이를 짧은 구간으로 나누고, 앞서 끝낸 일과 남은 목표를 요약해 다음 구간에 전달합니다. 중간 목표를 얼마나 달성했는지 확인하며 조작법을 익힙니다.",
+    "example": "게임을 잠시 멈출 때 ‘열쇠는 얻었고 다음에는 북쪽 성문을 열기’라고 메모해 두면 돌아와 같은 장소를 뒤지는 일을 줄일 수 있습니다.",
+    "finding": "두 부가 임무에서 강화학습을 추가하자 중간 목표 수행 정확도가 각각 72.2%에서 80.0%로, 69.1%에서 83.6%로 높아졌습니다.",
+    "limit": "익숙한 게임에서 따로 남겨 둔 임무의 중간 목표를 평가해, 처음 보는 게임의 완주 가능성까지 보여 주지는 않습니다."
+  }
+}

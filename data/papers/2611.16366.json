@@ -1,0 +1,22 @@
+{
+  "id": "2611.16366",
+  "title": "CURATOR: Scalable Fine-grained Evidence Selection for Retrieval-Augmented Generation using Decision Models",
+  "category": "rag",
+  "url": "https://arxiv.org/abs/2611.16366",
+  "source": "arXiv",
+  "originalDate": "2026-11-12",
+  "publishedAt": "2026-11-13",
+  "summary": "여러 문장과 표 셀을 공동 판정하는 근거 선택 모델로, 전체 문단 입력과 같은 토큰 예산에서 근거 재현율과 질의별 판정 시간을 비교할 수 있다.",
+  "steps": [
+    "문장·표 셀 후보 검색",
+    "판정 모델로 근거의 조합 선택",
+    "근거 재현율과 지연 측정"
+  ],
+  "guide": {
+    "question": "긴 문서에서 답에 꼭 필요한 몇 줄을 어떻게 고를까?",
+    "answer": "여러 문장과 표의 칸을 함께 읽고 서로 보완하는 단서를 고릅니다. AI에 전달할 수 있는 글의 길이가 짧을 때 특히 답변 성능이 좋아졌습니다.",
+    "example": "여행 가방을 무료로 맡길 수 있는지 묻습니다. 항공권의 좌석 등급과 수하물 표에서 그 등급에 해당하는 한 칸을 함께 고르면 답이 보입니다.",
+    "finding": "512토큰 근거 예산에서 기존 공동 판정기 대비 근거 재현율이 상대 32.6% 높았습니다. 저자들은 제한된 컨텍스트에서 RAG 성능 개선도 보고했습니다.",
+    "limit": "검색한 자료에 핵심 단서가 처음부터 빠져 있다면 선별만으로는 복구할 수 없습니다."
+  }
+}

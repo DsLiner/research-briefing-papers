@@ -1,0 +1,22 @@
+{
+  "id": "2612.20556",
+  "title": "vHarness: Formally Verifying AI Agent Harnesses via a Microkernel Architecture",
+  "category": "agents",
+  "url": "https://arxiv.org/abs/2612.20556",
+  "source": "Hugging Face Trending",
+  "originalDate": "2026-12-13",
+  "publishedAt": "2026-12-22",
+  "summary": "이 연구는 비동기 입력·출력이 많은 인공지능 에이전트 harness에서 취소 뒤의 늦은 callback, 잘못 짝지어진 tool result, 재사용된 실행 권한을 어떻게 막을지 묻는다. 저자들은 빠르게 변하는 UI·plugin·운영체제 서비스와 작은 verified kernel을 분리하고, AgentTask·ContextSpace·ActionCap·ExtensionDomain 네 추상화와 세 계층 증명으로 async safety를 보장하는 vHarness를 제안한다. 저자 보고에 따르면 Pi와 DeepSeek Harness 통합에서 상류 테스트 17,719개를 모두 통과하고 평가한 63개 실패 시나리오를 모두 차단했으며, historical bug 846개 중 440개(52.0%)를 구조적으로 예방하고 warm-turn 중앙값 지연을 약 1 ms만 늘렸다. 해석상 이는 검증된 경계의 효과를 보여 주지만, 단일 event-loop thread 가정과 운영체제를 직접 호출하는 악성 plugin·subprocess는 보장 범위 밖이다.",
+  "steps": [
+    "host shim이 LLM·plugin·OS I/O 요청을 동기식 verified kernel 호출로 중개한다.",
+    "AgentTask epoch와 single-use ActionCap이 취소 뒤 늦은 callback과 재사용 권한을 차단한다.",
+    "per-call refinement, trace induction, host composition으로 kernel 보장을 외부 효과까지 확장한다."
+  ],
+  "guide": {
+    "question": "에이전트를 취소한 뒤에도 오래된 도구 호출이 실행되는 일을 막을 수 있을까?",
+    "answer": "vHarness는 비동기 서비스와 검증된 작은 kernel을 분리하고, 각 실행을 epoch와 한 번만 쓰는 ActionCap에 묶는다. 호출 단위·호출열·host 조합의 세 증명 계층으로 취소와 callback 사이의 인과관계를 보존한다.",
+    "example": "가상 예시: 파일 변환 도구를 실행하다 사용자가 취소하면, 늦게 도착한 변환 완료 callback은 이전 epoch의 것으로 판정되어 새 대화 기록에 들어가지 않고, 남은 실행 권한도 다시 쓸 수 없다.",
+    "finding": "저자들은 Pi 1.4.0과 DeepSeek Harness 0.2.2-rc.1에 적용해 상류 테스트 17,719개를 모두 통과했고 63개 executable failure scenario를 모두 차단했다고 보고한다. Historical stateful bug 846개 중 440개(52.0%)를 구조적으로 예방했으며, Node 환경 warm-turn 중앙값 추가 지연은 veriPi 1.01 ms, veriDSH 1.09 ms였다.",
+    "limit": "보장은 세션당 단일 event-loop thread와 점검된 host adapter 규칙에 의존한다. Plugin이나 subprocess가 kernel을 우회해 운영체제 system call을 직접 수행하는 악성 동작은 범위 밖이며 별도 OS sandbox가 필요하다."
+  }
+}

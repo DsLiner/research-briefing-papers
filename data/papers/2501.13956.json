@@ -1,0 +1,22 @@
+{
+  "id": "2501.13956",
+  "title": "Zep: A Temporal Knowledge Graph Architecture for Agent Memory",
+  "category": "rag",
+  "url": "https://arxiv.org/abs/2501.13956",
+  "source": "Hugging Face Trending",
+  "originalDate": "2025-01-21",
+  "publishedAt": "2026-11-17",
+  "summary": "연구 질문은 변화하는 대화·업무 데이터에서 사실의 현재 상태와 과거 유효 기간을 함께 보존하고 빠르게 검색할 수 있는 agent memory를 만들 수 있는가이다. Zep의 Graphiti는 Episode, Semantic Entity·Fact, Community의 3계층 그래프를 만들고 네 timestamp로 edge 유효성을 관리한 뒤 cosine·BM25·BFS 검색과 reranking을 수행한다. 저자 보고로 DMR 94.8%, LongMemEval GPT-4o 71.2%와 지연 2.58초를 기록했지만 DMR의 짧고 단순한 질문 구조와 비교 재현 한계가 있다.",
+  "steps": [
+    "원문과 timestamp를 Episode로 비손실 저장한다",
+    "entity·fact를 해소하고 모순 edge의 유효 기간을 갱신한다",
+    "hybrid search와 reranker로 날짜 범위가 포함된 context를 만든다"
+  ],
+  "guide": {
+    "question": "AI는 이사 전 주소와 현재 주소를 어떻게 구분할까?",
+    "answer": "사실이 언제부터 언제까지 맞았는지 대화 기록과 함께 저장합니다. 정보가 바뀌어도 이전 기록을 남겨 두면 질문의 시점에 맞는 내용을 찾아 답할 수 있습니다.",
+    "example": "지난해에는 부산에 살다가 올해 서울로 이사했다고 알려 줍니다. AI는 지난해 택배를 받은 도시를 물으면 부산을, 현재 거주지를 물으면 서울을 찾습니다.",
+    "finding": "이전 대화에서 사실을 찾는 DMR 평가에서 Zep의 정답률은 94.8%, 비교 대상인 MemGPT는 93.4%였습니다.",
+    "limit": "일부 시험은 대화가 짧고 질문도 단순해 복잡한 업무 기록에서도 같은 정확도를 기대하기는 어렵습니다."
+  }
+}

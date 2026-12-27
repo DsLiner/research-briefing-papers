@@ -1,0 +1,22 @@
+{
+  "id": "2606.03264",
+  "title": "PaddleOCR-VL-1.6: Expanding the Frontier of Document Parsing with Under-Optimized Region Refinement and Progressive Post-Training",
+  "category": "rl",
+  "url": "https://arxiv.org/abs/2606.03264",
+  "source": "Hugging Face Trending",
+  "originalDate": "2026-06-02",
+  "publishedAt": "2026-11-15",
+  "summary": "연구 질문은 문서 파싱 모델의 잔여 오류가 집중된 불안정·희소·저신뢰 영역을 표적 개선하면 무차별 데이터 증설보다 효과적인가이다. 저자들은 이전 0.9B 모델의 취약 영역을 식별해 데이터와 감독 신호를 보강하고, 선별 데이터와 강화학습을 이용한 단계적 사후학습을 적용한다. 저자 보고로 OmniDocBench v1.6에서 96.33%로 새로운 최고 성능을 달성했지만, 초록만으로는 강화학습의 보상 설계와 영역별 개선 폭을 판단하기 어렵다.",
+  "steps": [
+    "기존 모델의 오류를 분석해 취약 영역을 찾는다",
+    "취약 영역 데이터와 감독 신호를 정제하고 단계별 강화학습을 수행한다",
+    "OmniDocBench v1.6과 상위 VLM 대비 성능을 평가한다"
+  ],
+  "guide": {
+    "question": "AI가 자주 틀리는 부분을 집중해서 가르치면?",
+    "answer": "연구진은 문서에서 AI가 자주 헷갈리거나 학습 예시가 부족한 부분을 찾아 정답을 다시 확인했습니다. 이 자료로 단계별 훈련을 거쳐 문서 인식 점수를 높였습니다.",
+    "example": "영수증의 합계와 할인액을 자주 바꿔 읽는다면, 두 금액이 나란히 찍힌 영수증을 더 모으고 정답이 뒤바뀐 자료부터 고칩니다.",
+    "finding": "저자 보고 OmniDocBench v1.6 전체 점수는 96.33%였습니다.",
+    "limit": "96.33%는 여러 항목을 합친 점수입니다. 글자 100개 중 몇 개를 맞혔는지는 이 점수만으로 알 수 없습니다."
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "id": "2610.38355",
+  "title": "FlatCake: A Flat KVCache Storage Architecture for LLM Serving",
+  "category": "runtime",
+  "url": "https://arxiv.org/abs/2610.38355",
+  "source": "arXiv",
+  "originalDate": "2026-10-28",
+  "publishedAt": "2026-10-30",
+  "summary": "DRAM과 NVMe를 나란히 사용해 KV 캐시를 직접 배치하는 설계로, 긴 세션에서 스테이징 비용과 첫 토큰 지연을 자체 스토리지 조건으로 비교할 수 있다.",
+  "steps": [
+    "장문 세션에서 KV 캐시 생성",
+    "DRAM과 NVMe에 KV 직접 배치",
+    "재사용 시 중간 복사와 첫 토큰 지연 측정"
+  ],
+  "guide": {
+    "question": "AI가 긴 대화를 다시 읽는 시간을 줄이려면?",
+    "answer": "이전에 계산한 내용을 대화별로 모아 두고, 저장 장치에서 GPU로 바로 불러옵니다. 요청이 몰리는 실험에서도 답변을 시작하는 시간이 짧아졌습니다.",
+    "example": "지난 회의의 메모를 날짜별로 한 폴더에 모아 두고, 회의를 재개할 때 중간 복사 없이 그 폴더를 통째로 펼치는 것과 비슷합니다.",
+    "finding": "DeepSeek-V4-Flash의 Claude Code 트레이스에서 세션·레이어 순서로 저장해 읽기를 합쳤으며, 최대 부하의 평균 TTFT는 Mooncake 대비 약 1/1.6이었습니다.",
+    "limit": "저장 장치에서 GPU로 데이터를 직접 보낼 수 있는 환경에서 측정한 결과입니다."
+  }
+}

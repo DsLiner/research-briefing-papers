@@ -1,0 +1,22 @@
+{
+  "id": "2512.14692",
+  "title": "Native and Compact Structured Latents for 3D Generation",
+  "category": "other",
+  "url": "https://arxiv.org/abs/2512.14692",
+  "source": "Hugging Face Trending",
+  "originalDate": "2025-12-17",
+  "publishedAt": "2026-11-16",
+  "summary": "연구 질문은 open·non-manifold·밀폐 내부 구조와 PBR 외관을 함께 보존하면서 대규모 3D 생성에 충분히 압축된 native latent를 만들 수 있는가이다. TRELLIS.2는 mesh를 field-free O-Voxel로 양방향 변환하고 Sparse Compression VAE가 geometry와 material을 구조화 잠재로 압축한 뒤 4B flow-matching 모델이 shape와 material을 순차 생성한다. 저자 보고로 16배 공간 압축 시 1024³ 자산이 약 9.6K latent token이 되며 H100에서 1536³ PBR 자산 생성은 약 60초지만, 이 처리시간은 특정 GPU와 데이터 조건에 의존한다.",
+  "steps": [
+    "Mesh의 geometry와 PBR 속성을 O-Voxel로 변환한다",
+    "Sparse Compression VAE가 compact structured latent로 압축한다",
+    "flow-matching 모델이 shape와 material을 생성해 PBR asset으로 복원한다"
+  ],
+  "guide": {
+    "question": "AI는 3D 물체의 모양과 재질을 어떻게 그릴까?",
+    "answer": "공간을 작은 칸으로 나눠 물체의 표면이 있는 곳에 모양과 재질 정보를 함께 담습니다. AI는 먼저 형태를 만든 다음 그 위에 빛을 반사하는 성질 등을 채워 넣습니다.",
+    "example": "주전자를 만들 때는 속이 빈 주둥이와 손잡이의 굴곡을 먼저 잡고, 몸통에는 금속의 광택을, 손잡이에는 무광 질감을 입힙니다.",
+    "finding": "H100 GPU에서 1536³ 해상도의 재질을 갖춘 3D 물체를 생성하는 데 약 60초가 걸렸습니다.",
+    "limit": "한 칸보다 좁은 틈을 사이에 둔 두 표면은 서로 붙어 보이거나 재질이 뒤섞일 수 있습니다."
+  }
+}

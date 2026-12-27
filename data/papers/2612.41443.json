@@ -1,0 +1,22 @@
+{
+  "id": "2612.41443",
+  "title": "PixRenderer: VAE-Free Streaming Generative Reference Rendering",
+  "category": "runtime",
+  "url": "https://arxiv.org/abs/2612.41443",
+  "source": "Hugging Face Trending",
+  "originalDate": "2026-12-24",
+  "publishedAt": "2026-12-26",
+  "summary": "게임 엔진이나 시뮬레이터의 거친 구조 출력을 지연이 낮은 사실적 영상으로 바꾸면서, 3D VAE가 만드는 입력 색상 누출과 디코딩 병목을 없앨 수 있는지를 묻는다. 저자들은 색을 무작위 변형한 구조 참조를 인코딩해 4단계 causal DiT에 재사용하고, 동결된 백본 특징을 2D 합성곱과 시간 융합으로 바로 픽셀에 매핑하는 Feature-Coupled Streaming Decoder를 제안한다. 저자 보고에 따르면 동일한 WorldDraft Overall 60.38 조건에서 단일 GPU 응답 지연이 3.94초에서 1.71초로 줄었고, 두 워크스테이션 GPU에서는 25.65 FPS를 달성했다. 다만 이 결과는 5B 모델, 720p 출력과 지정된 렌더링 벤치마크·하드웨어 범위의 보고이므로 다른 해상도나 장치로 곧바로 일반화할 수 없다.",
+  "steps": [
+    "구조 참조의 색을 무작위로 바꾸고 인코딩해, 형태 정보와 참조 색을 분리한 조건 특징을 만든다.",
+    "EchoRoPE로 참조와 정렬한 구조 특징을 캐시하고, 4단계 causal DiT가 12프레임 청크를 순차 생성한다.",
+    "Feature-Coupled Streaming Decoder가 마지막 백본 특징을 2D 합성곱·시간 융합·업샘플링으로 720p 픽셀 영상으로 바꾼다."
+  ],
+  "guide": {
+    "question": "3D VAE 없이도 실시간에 가까운 참조 영상 렌더링이 가능할까?",
+    "answer": "PixRenderer는 변분 오토인코더(Variational Autoencoder, VAE)를 추론 경로에서 제거하고, 구조 조건을 재사용하는 causal DiT와 백본 특징을 직접 픽셀로 복원하는 스트리밍 디코더를 결합한다.",
+    "example": "예시: 회색 상자와 깊이 지도로 만든 거친 게임 장면을 넣으면, 상자의 배치는 유지하되 사용자가 지정한 ‘비 오는 밤거리’ 색감으로 12프레임씩 이어서 그리는 방식이다.",
+    "finding": "저자들은 1280×704, BF16, 12프레임 청크의 단일 GPU 비교에서 3D VAE 모델과 WorldDraft Overall 60.38을 맞춘 채 응답 지연을 3.94초에서 1.71초로 줄였다고 보고했다. 두 워크스테이션 GPU에서는 25.65 FPS였다.",
+    "limit": "저자 보고는 5B 모델, 720p 디코더와 WorldDraft·PROWBench 등 특정 조건에 집중한다. 따라서 모바일 GPU, 더 높은 해상도, 다른 생성 백본에서도 같은 속도·품질 균형이 유지된다고 해석해서는 안 된다."
+  }
+}

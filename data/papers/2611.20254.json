@@ -1,0 +1,22 @@
+{
+  "id": "2611.20254",
+  "title": "VoxMel TTS Technical Report",
+  "category": "other",
+  "url": "https://arxiv.org/abs/2611.20254",
+  "source": "Hugging Face Trending",
+  "originalDate": "2026-11-15",
+  "publishedAt": "2026-11-18",
+  "summary": "연구 질문은 학습된 acoustic tokenizer 없이도 mel-spectrogram을 안정적으로 autoregressive 생성하면서 세부 음향을 보존할 수 있는가이다. VoxMel은 고정·정확가역 two-axis Haar transform으로 Coarse-Mel과 시간·주파수 residual을 분리하고 coarse만 autoregressive하게 생성한 뒤 residual을 non-autoregressive tier로 복원한다. 저자 보고로 0.6B supervised 모델은 test-en 1.51% WER/0.738 SIM, test-zh 1.29% CER/0.755 SIM을 기록했고 GRPO 후 각각 1.15%/0.753, 1.17%/0.776으로 개선됐다. 해석상 핵심 수치는 영어·중국어 평가와 100K-hour Emilia 학습 범위에 집중돼 다언어 일반화는 추가 검증이 필요하다.",
+  "steps": [
+    "mel을 frequency average·frequency residual과 Coarse-Mel·temporal residual로 Haar 분해한다",
+    "text와 speaker prompt를 조건으로 Transformer와 flow head가 Coarse-Mel만 autoregressive 생성한다",
+    "두 residual을 차례로 병렬 예측해 inverse Haar와 vocoder로 waveform을 복원한다"
+  ],
+  "guide": {
+    "question": "AI가 목소리의 큰 흐름부터 만들면 어떨까?",
+    "answer": "소리를 시간과 음높이에 따라 나눠, 먼저 대략적인 소리의 흐름을 만들고 미세한 변화를 채웁니다. 소리 압축법을 따로 학습하는 과정도 생략했습니다.",
+    "example": "멜로디를 먼저 흥얼거리고, 그다음 강세와 가느다란 목소리 떨림을 더해 노래를 완성하는 것과 비슷합니다.",
+    "finding": "6억 개의 매개변수를 쓴 VoxMel을 추가로 강화학습하자 영어 합성 음성의 단어 오류율은 1.51%에서 1.15%로, 중국어의 글자 오류율은 1.29%에서 1.17%로 낮아졌습니다.",
+    "limit": "주요 결과는 영어와 중국어에서 측정해 한국어 등 다른 언어에서도 같은 효과가 날지는 알기 어렵습니다."
+  }
+}

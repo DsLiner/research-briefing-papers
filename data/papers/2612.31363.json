@@ -1,0 +1,22 @@
+{
+  "id": "2612.31363",
+  "title": "Delta3R: Delta Memory for Streaming 3D Reconstruction",
+  "category": "runtime",
+  "url": "https://arxiv.org/abs/2612.31363",
+  "source": "Hugging Face Trending",
+  "originalDate": "2026-12-18",
+  "publishedAt": "2026-12-23",
+  "summary": "연구 질문은 긴 영상 스트림에서 3차원 복원을 수행할 때 메모리가 계속 커지는 문제와 누적 자세 오차를 함께 줄일 수 있는가이다. Delta3R는 짧은 구간의 Anchored Sliding-window Attention과 고정 크기 장기 상태를 오류 교정식으로 갱신하는 Frame-wise Delta Attention을 결합하고, 중간층 카메라 감독과 상대 자세 잔차를 쓴다. 저자 보고로 119개 장면·16개 데이터셋의 확장 SpatialBench에서 가장 강한 비교법보다 AUC@30, 깊이 정확도, 점군 F-score가 각각 2.6·9.7·4.6%포인트 높았고, 모듈 최대 메모리는 token-wise KDA보다 약 40% 낮았다. 다만 Direct Mode는 긴 구간에서 누적 오차가 남아, VO Mode에서는 64프레임 창과 Sim(3) 정합·루프 폐쇄를 사용한다.",
+  "steps": [
+    "각 프레임을 ViT 토큰으로 바꾸고 앵커·최근 창에서 짧은 대응을 찾는다.",
+    "Frame-wise Delta Attention이 현재 키·값으로 고정 크기 장기 상태를 교정한다.",
+    "깊이와 상대 자세를 복원하고 긴 시퀀스는 창별 정합·루프 폐쇄로 잇는다."
+  ],
+  "guide": {
+    "question": "끝없이 들어오는 영상도 메모리를 늘리지 않고 3차원으로 복원할 수 있을까?",
+    "answer": "Delta3R는 가까운 프레임은 제한된 창에서 비교하고, 오래된 정보는 Frame-wise Delta Attention의 고정 크기 상태에 압축·교정해 스트리밍 3차원 복원을 수행한다.",
+    "example": "가상 예시: 집 안을 걷는 카메라가 최근 방 두세 장면은 직접 비교하고, 이전 방의 구조는 작은 메모장에 오류를 지우고 새 단서를 덧쓰듯 갱신한다.",
+    "finding": "저자들은 119개 장면·16개 데이터셋으로 확장한 SpatialBench Dense에서 Direct Mode를 비교했다. 가장 강한 경쟁법 대비 AUC@30은 2.6%포인트, 깊이 정확도는 9.7%포인트, 점군 F-score는 4.6%포인트 높았으며, 해당 모듈의 최대 메모리는 token-wise KDA보다 약 40% 낮았다.",
+    "limit": "Direct Mode의 상대 자세는 시간이 길어질수록 오차가 누적될 수 있다. VO Mode의 64프레임 창, Sim(3) 정합과 루프 폐쇄 결과는 별도 후처리를 포함하므로 순수 단일 패스와 동일하게 해석할 수 없다."
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "id": "2612.27404",
+  "title": "COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks",
+  "category": "benchmark",
+  "url": "https://arxiv.org/abs/2612.27404",
+  "source": "Hugging Face Trending",
+  "originalDate": "2026-12-17",
+  "publishedAt": "2026-12-19",
+  "summary": "이 연구는 인간과 로봇이 같은 주방 공간에서 장시간 협업할 때 로봇의 기여, 인간 지연, 통신·추론 지연을 함께 평가하는 벤치마크가 가능한지 묻는다. 저자들은 5개 kitchen task에 상태 엔진과 VLM 기반 adaptive simulated human을 넣고, latency-aware/free × communication on/off의 네 모드에서 400 agent 및 500 VLA episode를 평가한다. 저자 보고에 따르면 어떤 정책도 단독 인간 기준을 넘지 못했고 모든 종합 점수 S가 음수였으며, latency-free frontier model은 8.0–13.3%의 작업을 맡았지만 인간을 40–53% 지연시켰고 latency-aware 조건의 기여는 2.1% 이하로 떨어졌다. 해석상 이 결과는 조작·계획·통신 지연이 합성되는 현실적 경고지만, 실제 실험 참여자가 5명이고 provider API latency·열 종료·의도적 무자동회수 같은 제한이 있어 절대값 일반화에는 주의가 필요하다.",
+  "steps": [
+    "5개 주방 task와 상태 엔진을 만들고 camera·대화·robot action을 adaptive human에 넣는다.",
+    "지연 반영 여부와 통신 여부의 네 모드에서 인간 정책이 매 decision의 행동·발화를 갱신한다.",
+    "완료 시간·robot 기여·human delay·burden·점수 S를 단독 인간과 비교하고 실제 5인으로 확인한다."
+  ],
+  "guide": {
+    "question": "로봇이 주방에서 거들면 요리가 빨라질까?",
+    "answer": "연구진이 시험한 주방에서는 사람이 혼자 일할 때보다 로봇과 함께 일할 때 오히려 부담이 커졌습니다. 로봇이 작업대를 차지하거나 뒤늦게 움직여 사람이 기다려야 했기 때문입니다.",
+    "example": "로봇이 채소를 씻어 준다고 해도 싱크대 앞에서 다음 행동을 오래 고민하면 사람은 냄비에 물을 받을 수 없습니다.",
+    "finding": "모의 주방에서 AI의 판단 시간을 없앤 조건에서도 로봇은 일의 8.0~13.3%를 맡았고, 사람이 기다린 시간은 혼자 끝내는 데 드는 시간의 40~53%에 달했습니다.",
+    "limit": "다섯 가지 주방 과제와 소수의 실제 참가자를 대상으로 한 결과라 모든 주방 배치와 협업 방식에 적용하기는 어렵습니다."
+  }
+}

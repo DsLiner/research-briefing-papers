@@ -1,0 +1,22 @@
+{
+  "id": "2612.03216",
+  "title": "Beers: Unlocking Pixel-Space Generation in Pretrained Vision-Language Model",
+  "category": "other",
+  "url": "https://arxiv.org/abs/2612.03216",
+  "source": "Hugging Face Trending",
+  "originalDate": "2026-12-02",
+  "publishedAt": "2026-12-04",
+  "summary": "이 연구는 별도 대형 생성 모델 없이 하나의 VLM이 시각 이해와 직접 픽셀 생성을 함께 수행할 수 있는지를 탐구한다. Beers는 공유 Qwen3-VL-4B에 Dimension Bottleneck과 약 0.5B 매개변수의 픽셀 예측·3단계 정제 헤드를 붙이고 Mask I2I 학습을 사용한다. 저자 보고에서 Qwen Image Bench 종합은 중국어 48.97·영어 48.58이며, Mask I2I 절제에서 이해+생성 평균이 0.529→0.615로 올랐다. 다만 직접 픽셀 방식은 영어 텍스트 표현이 잠재공간 방식보다 높았지만(0.778 대 0.566) 정렬은 낮아(0.762 대 0.783) 능력 간 상충이 남는다.",
+  "steps": [
+    "이미지와 텍스트를 공유 Qwen3-VL-4B에 넣어 통합 멀티모달 표현을 만든다.",
+    "Dimension Bottleneck이 언어 표현을 픽셀 예측에 맞는 공간 표현으로 변환한다.",
+    "픽셀 예측 헤드와 세 개의 refinement block을 Mask I2I로 학습해 이미지를 점진적으로 복원한다."
+  ],
+  "guide": {
+    "question": "그림을 읽던 AI가 직접 그림까지 그릴 수 있을까?",
+    "answer": "Beers는 그림을 이해하는 AI에 픽셀의 색을 예측하고 다듬는 기능을 더했습니다. 그림 일부를 가리고 복원하는 연습을 함께 하자 그림 이해와 생성을 함께 평가한 평균 점수가 올랐습니다.",
+    "example": "사진 속 간판의 일부를 가리고 주변 글자와 모양을 보고 빈 곳을 복원하게 합니다. 같은 AI에 간판을 읽거나 새 문구로 바꿔 달라고 할 수 있습니다.",
+    "finding": "사진 일부를 가리고 복원하는 훈련을 더하자 그림 이해와 생성을 다루는 6개 평가의 평균이 0.529에서 0.615로 올랐습니다.",
+    "limit": "영어 글자를 그림에 표현하는 능력은 좋아졌지만 요청한 내용과 그림이 맞는 정도는 비교 방식보다 낮았습니다."
+  }
+}

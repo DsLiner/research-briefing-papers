@@ -1,0 +1,22 @@
+{
+  "id": "2612.27220",
+  "title": "DeFormer: Latent-Based Music Source Separation Beyond Four Stems",
+  "category": "other",
+  "url": "https://arxiv.org/abs/2612.27220",
+  "source": "Hugging Face Trending",
+  "originalDate": "2026-12-16",
+  "publishedAt": "2026-12-19",
+  "summary": "이 연구는 합성 데이터가 아니라 실제 음원에서 정의가 모호한 악기군까지 안정적으로 분리할 수 있는 단일 모델을 묻는다. 저자들은 혼합 스펙트로그램을 희소 다운샘플링한 뒤 병목에서 K개 stem 스트림으로 확장하고, De-Mix의 시간·주파수 공동 어텐션과 Fusion 모듈을 거쳐 공유 디코더로 각 stem을 복원하는 DeFormer를 제안한다. 저자 보고에 따르면 보류된 2,640개 4초 구간에서 평균 cSDR 6.59 dB로 가장 가까운 기준선 5.53 dB보다 1.06 dB 높았고, MoisesDB에서도 BS-RoFormer 대비 +0.58 dB였다. 다만 pitched percussion과 SFX처럼 내부 다양성이 큰 범주는 0 dB 부근에 머물며 침묵·아티팩트 또는 유사 음색 슬롯으로의 오배치가 나타나, 이는 방법의 일반적 우월성보다 분류 체계와 데이터 경계의 한계를 함께 보여 준다.",
+  "steps": [
+    "혼합 파형을 STFT로 바꾸고 SCNet의 sparse down-sampling encoder로 압축한다.",
+    "병목을 K개 stem 스트림으로 펼치고 De-Mix가 시간·주파수축에서 슬롯 정보를 교환한다.",
+    "Fusion·공유 decoder로 각 파형을 복원하고 재구성 손실과 cSDR·청취 평가로 검증한다."
+  ],
+  "guide": {
+    "question": "노래 한 곡에서 얼마나 많은 악기를 구분할까?",
+    "answer": "노래에서 보컬과 드럼 등을 뽑은 뒤 나머지를 한데 묶던 방식을 개선했습니다. 소리의 높낮이와 시간에 따른 변화를 함께 비교해 음악을 열두 종류의 소리로 나눕니다.",
+    "example": "밴드가 함께 녹음한 곡에서 피아노만 줄이고 기타를 크게 듣고 싶습니다. 두 소리가 같은 순간에 겹쳐도 음색의 차이를 좇아 따로 꺼냅니다.",
+    "finding": "4초 길이의 음원 2,640개에서 12개 소리의 평균 분리 품질(cSDR)은 DeFormer가 6.59dB, 가장 가까운 비교 모델이 5.53dB였습니다.",
+    "limit": "효과음이나 음높이가 있는 타악기처럼 소리의 종류가 다양한 묶음에서는 다른 악기 소리가 섞이거나 원래 소리가 사라지기도 했습니다."
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "id": "2612.12838",
+  "title": "RSI-Exam 1.0: Benchmarking Recursive Self-Improvement through Executable Research",
+  "category": "benchmark",
+  "url": "https://arxiv.org/abs/2612.12838",
+  "source": "Hugging Face Trending",
+  "originalDate": "2026-12-08",
+  "publishedAt": "2026-12-10",
+  "summary": "RSI-Exam 1.0은 에이전트가 연구 산출물을 반복 개선하면서 보이는 데이터에 과적합하지 않고 숨은 데이터에서도 일반화하는지를 묻는다. 저자들은 6개 영역 80과제(공개 35·비공개 45), 최대 12시간 실행, starter 0·reference 60·ceiling 100의 앵커 점수와 봉인 verifier를 구성했다. 저자 보고로 19개 시스템 중 GPT-6.2 Astra+Codex가 평균 48.7로 최고였으며 모든 시스템의 hidden 점수가 visible보다 낮아, 이 벤치마크는 개선 능력과 일반화를 함께 드러낸다.",
+  "steps": [
+    "에이전트에 과제 지침·기존 artifact·visible 데이터·연구 프로토콜을 준다.",
+    "제안·편집·실행·self-check를 반복하며 visible 점수가 오른 버전을 보존한다.",
+    "최종 artifact를 새 컨테이너의 hidden 데이터로 한 번 검증해 앵커 점수로 환산한다."
+  ],
+  "guide": {
+    "question": "AI가 고친 프로그램은 새 문제에도 강할까?",
+    "answer": "AI가 연구용 프로그램을 반복해서 개선하게 한 뒤 처음 보는 자료로 다시 채점했습니다. 평가한 모든 시스템이 연습 때 볼 수 있던 자료에서보다 낮은 점수를 받았습니다.",
+    "example": "공개된 예보 기록으로 날씨 예측 프로그램을 개선한 뒤, 연습 때 숨겨 둔 다른 날짜의 기록을 넣어 얼마나 잘 맞히는지 봅니다.",
+    "finding": "RSI-Exam 1.0의 80개 연구 과제에서 비교한 19개 시스템 중 GPT-6.2 Astra와 Codex 조합이 평균 48.7점으로 가장 높았습니다. 기준 해법에는 60점을 부여했습니다.",
+    "limit": "점수는 출발점과 기준 해법 사이의 개선 정도를 반영합니다. 50점이 문제 절반을 풀었다는 뜻은 아닙니다."
+  }
+}

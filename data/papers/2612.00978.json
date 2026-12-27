@@ -1,0 +1,22 @@
+{
+  "id": "2612.00978",
+  "title": "Kairos3.2: Steerability-Centric Scaling of World-Action Pretraining for Reliable Embodied Agents",
+  "category": "agents",
+  "url": "https://arxiv.org/abs/2612.00978",
+  "source": "Hugging Face Trending",
+  "originalDate": "2026-12-01",
+  "publishedAt": "2026-12-11",
+  "summary": "연구 질문은 로봇 정책이 대규모 비디오 사전학습의 세계 지식과 실시간 행동 생성을 함께 활용해 적은 실제 시연으로 일반화할 수 있는가이다. Kairos3.2는 Video DiT의 미래 토큰 특징을 한 번 계산해 캐시하고 Latent2Real Action DiT가 32차원 latent action과 256차원 OmniUAS action을 공동 denoising하며, 선택 단계에서는 action-conditioned world model이 8개 후보의 결과를 예측한다. 저자 보고로 20만 시간 비디오 사전학습을 사용했고, few-shot 실제 로봇 성공률은 46.4%에서 75.0%, 순차 하위과제는 46.7%에서 63.3%로 올랐다. 이는 저자 실험 환경의 결과이며 로봇·장면·과제 분포 밖의 신뢰성은 별도 검증이 필요하다.",
+  "steps": [
+    "첫 프레임·지시·로봇 상태를 인코딩하고 Video DiT가 미래 토큰 특징과 K/V를 계산한다.",
+    "Latent2Real Action DiT가 캐시를 재사용하며 latent action과 OmniUAS action을 공동 denoising한다.",
+    "8개 행동 후보의 예측 영상을 evaluator가 비교해 안정적 이득이 있는 후보만 실행하고 새 관측으로 반복한다."
+  ],
+  "guide": {
+    "question": "영상을 많이 본 로봇은 시범 몇 번으로 배울까?",
+    "answer": "로봇이 영상을 보며 동작에 따라 달라질 장면을 미리 익히게 했습니다. 연습에 쓰는 영상이 늘어나자 실제 시범을 조금만 보고도 작업을 더 자주 해냈습니다.",
+    "example": "컵을 집는 여러 장면을 미리 본 로봇이 새 컵을 만났을 때, 어느 쪽에서 손을 뻗어야 쓰러뜨리지 않을지 예상하는 식입니다.",
+    "finding": "사전학습 영상 분량을 5만 시간에서 20만 시간으로 늘리자, 적은 수의 시범을 제공한 실제 로봇 과제의 성공률이 46.4%에서 75.0%로 올랐습니다.",
+    "limit": "새 로봇이나 다른 작업장에서 같은 성공률을 기대하려면 그 환경에서 따로 시험해야 합니다."
+  }
+}

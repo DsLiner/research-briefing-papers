@@ -1,0 +1,22 @@
+{
+  "id": "2611.23143",
+  "title": "TCP4D: A Unified Tool-Center-Point Tracking and Generation Model for Robot Manipulation",
+  "category": "other",
+  "url": "https://arxiv.org/abs/2611.23143",
+  "source": "Hugging Face Trending",
+  "originalDate": "2026-11-17",
+  "publishedAt": "2026-11-19",
+  "summary": "이 연구는 로봇 팔의 과제를 관절 공간 대신 도구 중심점(TCP)의 4차원 궤적으로 표현하면 서로 다른 로봇·시점·행동 데이터 사이에서 전이 가능한 정책을 만들 수 있는지를 묻는다. TCP4D는 단안 영상과 초기 TCP 질의에서 장면 기하, SE(3) TCP 운동, 그리퍼 상태를 함께 추적하고, 이 궤적의 국소 특징과 로봇 상태·손목 영상·언어를 조건으로 DiT flow-matching 생성기가 미래 TCP 궤적을 낸다. 저자 보고에 따르면 추적 ATE는 DROID 7.60mm·RoboLab 16.07mm, 정책 성공률은 RoboTwin 69.19%였고 공동 학습은 목표 로봇 성능을 41.5% 높였다. 저자 한계는 주로 Franka·Robotiq 계열에 검증되었고 clean-to-random 일반화가 제한적이라는 점이다.",
+  "steps": [
+    "단안 비디오와 초기 2차원 TCP 질의를 공유 4차원 장면 표현에 넣어 장면 기하와 도구 위치를 함께 추정한다.",
+    "추적기가 SE(3) TCP 운동과 그리퍼 상태를 복원하고 궤적 주변의 국소 장면 특징을 샘플링한다.",
+    "DiT flow-matching 생성기가 국소 특징, 로봇 상태, 손목 RGB, 언어 지시를 조건으로 미래 TCP·그리퍼 궤적을 생성한다."
+  ],
+  "guide": {
+    "question": "모양이 다른 로봇끼리도 손동작을 배울 수 있을까?",
+    "answer": "영상에서 로봇 손끝이 어디로 움직이고 언제 물건을 집는지 추적합니다. 이 경로를 다른 로봇에 맞춰 바꾸면 팔의 구조가 달라도 시범을 학습에 활용할 수 있습니다.",
+    "example": "두 사람이 팔 길이가 달라도 컵을 잡고 선반에 놓는 손끝 경로는 비슷합니다. 팔꿈치 각도보다 컵을 잡는 위치와 순간을 알려 주는 방식입니다.",
+    "finding": "시뮬레이션 평가인 RoboTwin에서 평균 작업 성공률은 69.19%였습니다. 손끝 경로의 위치 오차는 DROID에서 7.60㎜, RoboLab에서 16.07㎜였습니다.",
+    "limit": "주로 특정 로봇 팔과 집게에서 검증했고, 물건 배치 등이 달라지는 환경에서는 성능이 제한됐습니다."
+  }
+}

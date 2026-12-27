@@ -1,0 +1,22 @@
+{
+  "id": "2612.13684",
+  "title": "AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent",
+  "category": "agents",
+  "url": "https://arxiv.org/abs/2612.13684",
+  "source": "Hugging Face Trending",
+  "originalDate": "2026-12-08",
+  "publishedAt": "2026-12-10",
+  "summary": "이 연구는 음성 대화를 계속 유지하면서 장기 작업과 도구 호출을 비동기 백엔드에 맡길 수 있는 완전 이중화 음성 에이전트를 묻는다. 저자들은 55.8k시간의 EmiliaDuplex와 1.7B·4B·9B Thinker–Talker 모델을 공개하고, 80ms마다 듣기·말하기·도구 호출·양보를 판단하도록 설계했다. 저자 보고로 9B 모델은 평균 응답 지연 1.00초와 백채널 지속률 92.9%를 보였지만, 합성 음성·영중 편중과 일부 조기 진행 보고가 한계다.",
+  "steps": [
+    "사용자 음성을 80ms 프레임으로 인코딩하고 입력 융합으로 Thinker에 넣는다.",
+    "Thinker가 PAD·응답 토큰·도구 호출을 내며 Yield head가 끼어들기를 감시한다.",
+    "Dots TTS와 비동기 도구가 병렬 실행되고, 양보 신호가 나면 음성 버퍼를 비운다."
+  ],
+  "guide": {
+    "question": "음성 AI가 일을 하면서 대화도 이어 가려면?",
+    "answer": "시간이 걸리는 일은 따로 처리하게 하고, 대화를 맡은 AI는 상대가 말을 시작하는지 계속 확인합니다. 짧은 맞장구에는 설명을 이어 가고 끼어들면 멈출 수 있습니다.",
+    "example": "열차 시간표를 찾는 중에도 ‘아, 출발지는 서울역이에요’라는 추가 조건을 듣고 대화를 이어 갑니다.",
+    "finding": "AmphionLive 9B는 Full-Duplex-Bench 1.5에서 사용자가 가볍게 맞장구친 경우의 92.9%에서 하던 말을 이어 갔습니다.",
+    "limit": "영어와 중국어 중심의 자료로 학습했고, 일이 끝나기 전에 진행 상황을 앞서 말하는 경우가 있었습니다."
+  }
+}

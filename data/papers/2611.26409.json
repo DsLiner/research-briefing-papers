@@ -1,0 +1,22 @@
+{
+  "id": "2611.26409",
+  "title": "WeMM-Video: Pushing the Frontiers of Open-Source Omni-Modal Video Understanding",
+  "category": "other",
+  "url": "https://arxiv.org/abs/2611.26409",
+  "source": "Hugging Face Trending",
+  "originalDate": "2026-11-19",
+  "publishedAt": "2026-11-21",
+  "summary": "이 연구는 영상·음성·이미지·텍스트를 한 모델에서 시간 정렬해 이해하면서 빠른 직접 응답과 명시적 추론을 모두 지원할 수 있는지를 묻는다. WeMM-Video는 기존 시각 인코더에 Whisper 음성 인코더와 0.1초 창 Q-Former를 붙이고, 시각·음성 토큰을 타임스탬프와 함께 시간순으로 섞어 2B부터 35B-A3B까지 학습한다. 저자 보고에 따르면 약 1.2조 토큰과 120개 이상 벤치마크에서 35B-A3B가 오픈소스 omni-modal video 최고 성능을 기록했고 9B가 Qwen3-Omni-30B-A3B-Instruct를 앞섰다. 이 결론은 논문이 선택한 대규모 벤치마크 묶음과 중국어·영어 설정에 기반한 저자 보고다.",
+  "steps": [
+    "영상 프레임은 기본 시각 인코더로, 16kHz 음성은 Whisper encoder로 각각 특징을 추출한다.",
+    "0.1초 창 Q-Former가 음성을 초당 10개 토큰으로 압축하고 시각·음성 토큰을 타임스탬프와 함께 시간순으로 교차 배치한다.",
+    "Qwen 계열 언어모델이 빠른 비사고 모드 또는 단계적 사고 모드로 텍스트 응답을 생성한다."
+  ],
+  "guide": {
+    "question": "영상 속 소리와 장면을 AI는 어떻게 연결할까?",
+    "answer": "소리를 0.1초 단위로 요약하고 화면과 함께 시간순으로 읽게 했습니다. 영상 속 사건과 소리를 연결하는 평가에서 상대적으로 작은 모델도 더 큰 비교 모델을 앞섰습니다.",
+    "example": "요리 영상에서 ‘이제 뒤집으세요’라는 말이 나오는 순간 화면 속 어느 팬을 가리키는지 확인해 무엇을 뒤집어야 할지 답합니다.",
+    "finding": "연구진이 사용한 영상·음성 통합 평가에서 WeMM-Video-9B는 규모가 더 큰 Qwen3-Omni-30B-A3B-Instruct보다 높은 점수를 받았습니다.",
+    "limit": "평가는 주로 중국어와 영어를 다뤄 한국어 영상에서도 같은 결과가 나올지는 알 수 없습니다."
+  }
+}
