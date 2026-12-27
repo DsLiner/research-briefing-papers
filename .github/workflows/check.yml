@@ -1,0 +1,41 @@
+name: Check pull request
+
+on:
+  pull_request:
+    branches: [develop, main]
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check Git Flow branches
+        env:
+          SOURCE: ${{ github.head_ref }}
+          TARGET: ${{ github.base_ref }}
+          SAME_REPO: ${{ github.event.pull_request.head.repo.full_name == github.repository }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [[ "$TARGET" == main ]]; then
+            [[ "$SAME_REPO" == true && "$SOURCE" =~ ^(release|hotfix)/[0-9]{4}\.[0-9]{2}\.[0-9]{2}(\.[1-9][0-9]*)?$ ]]
+          else
+            [[ "$SOURCE" =~ ^feature/.+ || ( "$SAME_REPO" == true && "$SOURCE" =~ ^(main|(release|hotfix)/.+)$ ) ]]
+          fi
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --test test/export-papers.test.mjs
+      - name: Check published records and index
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [[ -d data/papers || -f data/index.json ]]; then
+            printf '[]' | node scripts/export-papers.mjs
+            git diff --exit-code -- data/
+          fi
