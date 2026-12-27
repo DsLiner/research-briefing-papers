@@ -1081,13 +1081,21 @@ async function readData(path) {
 function localizePaper(p, translations) {
   if (!english) return p;
   const entry = translations?.[p.id];
-  if (!entry?.question || !entry.answer || !entry.finding || !Array.isArray(entry.steps)) {
+  const present = value => typeof value === 'string' && value.trim().length > 0;
+  if (!Array.isArray(entry?.steps) || entry.steps.length !== 3 ||
+      ![entry.question,entry.answer,entry.example,entry.finding,entry.limit,...entry.steps].every(present)) {
     return {...p,untranslated:true};
   }
   const {steps, ...guide} = entry;
   return {...p,originalSearch:p.summary,
     summary:guide.answer+' '+guide.finding,
     concept:{...p.concept,steps,guide}};
+}
+function hostedFigureLink(paper) {
+  if (!paper.archiveOnly || paper.concept?.mainFigure ||
+      !/^(?:\d{4}\.\d{4,5}|vllm:[a-z0-9-]+)$/.test(paper.id)) return '';
+  return 'https://research-briefing-papers.dsliner.chatgpt.site/paper/' +
+    encodeURIComponent(paper.id) + '?lang=' + language + '#figure-guide';
 }
 function paperId() {
   return embedded ? new URL(location.href).searchParams.get('paper') || ''
@@ -2433,6 +2441,8 @@ function renderDetail(id){
   const readFigure=element('button','source-btn goto-figure',uiText('그림 해설'));
   readFigure.onclick=()=>{const area=$('figure-guide');area.focus({preventScroll:true});area.scrollIntoView({block:'start'})};
   links.append(readFigure);
+ } else if (hostedFigureLink(p)) {
+  links.append(linkFor(hostedFigureLink(p),english?'View figures on the live site':'운영 사이트에서 그림 보기','source-btn goto-figure'));
  }
  const copy=element('button','source-btn copy-link',uiText('링크 복사'));copy.prepend(icon('copy',16));
  copy.onclick=async()=>{
