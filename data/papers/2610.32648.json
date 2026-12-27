@@ -1,0 +1,8 @@
+{
+  "id": "2610.32648",
+  "title": "StateMirror: Pre-Execution Detection of Hallucinated Tool Calls in Coding Agents",
+  "category": "agents",
+  "url": "https://arxiv.org/abs/2610.32648",
+  "publishedAt": "2026-10-30",
+  "summary": "AI가 명령을 실행하기 전에 필요한 파일과 기능이 실제로 있는지 대조합니다. 79개 과제에서 해결률을 유지하며 작업 시간을 15.8% 줄였습니다."
+}
