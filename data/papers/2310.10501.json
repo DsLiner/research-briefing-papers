@@ -1,0 +1,22 @@
+{
+  "id": "2310.10501",
+  "title": "NeMo Guardrails: A Toolkit for Controllable and Safe LLM Applications with Programmable Rails",
+  "category": "other",
+  "url": "https://arxiv.org/abs/2310.10501",
+  "source": "Hugging Face Trending",
+  "originalDate": "2023-10-17",
+  "publishedAt": "2026-12-28",
+  "summary": "이 연구는 대규모 언어 모델 애플리케이션의 주제·안전·실행 규칙을 모델 재학습 없이 런타임에서 제어할 수 있는지를 묻는다. 저자들은 Colang으로 대화 흐름을 정의하고 Guardrails runtime이 사용자 입력을 canonical form으로 바꾼 뒤 미리 정의된 흐름 또는 LLM이 제안한 다음 단계를 실행하며, Python 기반 실행 레일로 입력·출력 검열과 사실 확인을 덧붙이는 NeMo Guardrails를 제안한다. 저자 보고에 따르면 200개 균형 평가에서 입력·출력 검열 레일을 함께 쓴 gpt-3.5-turbo는 유해 요청의 약 99%를 차단하고 유용 요청의 2%만 차단했다. 저자들은 programmable rail만으로 안전을 보장할 수 없으며 모델 내부의 embedded rail과 함께 써야 한다고 명시한다.",
+  "steps": [
+    "사용자 메시지를 canonical form으로 정규화해 Colang 대화 흐름과 연결한다.",
+    "정의된 흐름이 있으면 Dialogue Manager가 다음 단계를 고르고, 없으면 LLM이 유사한 다음 단계를 제안한다.",
+    "입력·출력 실행 레일과 사용자 정의 Python action이 결과를 검사해 허용 응답은 반환하고 위반 응답은 차단하거나 우회한다."
+  ],
+  "guide": {
+    "question": "모델을 다시 학습하지 않고 대화 규칙을 강제할 수 있을까?",
+    "answer": "NeMo Guardrails는 Colang 규칙과 Guardrails runtime을 모델 앞뒤의 프록시로 두어 주제 흐름, 입력·출력 검열, 사실 확인 같은 레일을 실행한다. 규칙에 없는 상황은 대규모 언어 모델이 다음 단계를 제안하되 최종 실행은 런타임이 통제한다.",
+    "example": "가상 예시: 은행 챗봇에 계좌 이체 질문이 들어오면 문장을 표준 의도로 바꾸고 허용된 Colang 흐름을 실행한다. 위험한 지시라면 입력 검열이 막고, 생성된 답변이 근거와 맞지 않으면 사실 확인 action이 답을 철회하거나 모른다고 안내하게 한다.",
+    "finding": "저자 보고: 유해·유용 요청 각 100개인 평가에서 gpt-3.5-turbo에 입력·출력 검열 레일을 함께 적용하면 유해 요청 약 99%를 차단하고 유용 요청 2%를 차단했다. Banking 231개 표본·77개 의도에서 llama2-13b-chat의 canonical form 정확도는 76%, 다음 단계 정확도는 78%였다.",
+    "limit": "저자들은 프롬프트와 Colang interpreter에 의존하는 programmable rail이 완전한 안전 해법이 아니며, 특히 안전 레일은 모델에 내장된 보호장치와 병행해야 한다고 밝힌다. 검열 기준은 배포 조직마다 주관적이고 결과가 프롬프트에 민감해 다른 도메인·모델로 일반화하기 어렵다."
+  }
+}
