@@ -3383,6 +3383,30 @@
       "Use or adapt the model in a research project or application."
     ]
   },
+  "2407.04051": {
+    "question": "Can a system understand a voice and answer in a matching voice?",
+    "answer": "FunAudioLLM connects SenseVoice for multilingual transcription, language, emotion and audio-event understanding with CosyVoice for multilingual, zero-shot and instruction-controlled speech generation.",
+    "example": "For example, a caller speaks Korean in a sad tone. SenseVoice identifies the words and emotion, a language model drafts a reply, and CosyVoice uses a three-second reference clip to synthesize the reply in a similar voice.",
+    "finding": "The authors report 70 ms latency and a 0.007 real-time factor for SenseVoice-Small on ten-second audio, versus 518 ms for Whisper-Small and 1,281 ms for Whisper-Large-v3. Their overview reports CosyVoice samples below 2% word error rate and above 75% speaker similarity.",
+    "limit": "The authors report weaker recognition for low-resource languages, no streaming transcription, limited language and singing support in CosyVoice, and possible error propagation because the speech models and language model are not trained end to end.",
+    "steps": [
+      "Extract words, language, emotion and audio events from the input speech with SenseVoice.",
+      "Use the language model and user instructions to decide the reply text and speaking conditions.",
+      "Tokenize text and reference speech, reconstruct a mel spectrum with flow matching, and synthesize the waveform with HiFTNet."
+    ]
+  },
+  "2310.10501": {
+    "question": "Can developers enforce conversation rules without retraining the language model?",
+    "answer": "NeMo Guardrails places a programmable runtime around a language-model application. Colang flows control topics and next steps, while custom execution rails inspect inputs, outputs and factual grounding.",
+    "example": "For example, a banking assistant maps a transfer request to a standard intent and follows an approved flow. A risky input is blocked before generation, and an unsupported answer can be removed after a fact-checking action.",
+    "finding": "The authors report that, on a balanced set of 100 harmful and 100 helpful requests, combined input and output moderation with gpt-3.5-turbo blocked about 99% of harmful requests and 2% of helpful requests. On 231 Banking samples covering 77 intents, llama2-13b-chat reached 76% canonical-form accuracy and 78% next-step accuracy.",
+    "limit": "The authors state that prompt-based programmable rails are not a complete safety solution and should complement safeguards embedded in the model. Moderation criteria are subjective, and performance is sensitive to prompts, domains and models.",
+    "steps": [
+      "Map the user message to a canonical form that can trigger a Colang dialogue flow.",
+      "Use the dialogue manager for a defined flow or let the language model propose a similar next step.",
+      "Run input and output execution rails, then return an allowed response or block and deflect it."
+    ]
+  },
   "vllm:2026-11-11-encoder-disaggregation-epd": {
     "question": "When does it pay to run each stage of multimodal inference separately?",
     "answer": "vLLM can assign encoding, prompt processing, and token generation to separate workers so each stage can scale with demand.",
@@ -3420,3 +3444,4 @@
     ]
   }
 }
+

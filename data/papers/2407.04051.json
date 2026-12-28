@@ -1,0 +1,22 @@
+{
+  "id": "2407.04051",
+  "title": "FunAudioLLM: Voice Understanding and Generation Foundation Models for Natural Interaction Between Humans and LLMs",
+  "category": "other",
+  "url": "https://arxiv.org/abs/2407.04051",
+  "source": "Hugging Face Trending",
+  "originalDate": "2024-07-05",
+  "publishedAt": "2026-12-28",
+  "summary": "이 연구는 대규모 언어 모델과 자연스럽게 음성으로 상호작용하기 위해 음성 이해와 생성을 하나의 응용 파이프라인으로 묶을 수 있는지를 묻는다. 저자들은 다국어 자동 음성 인식·언어 식별·감정 및 사건 인식을 담당하는 SenseVoice와, 텍스트·참조 음성을 토큰화한 뒤 자기회귀 Transformer, flow matching, HiFTNet 보코더로 음성을 합성하는 CosyVoice를 제안한다. 저자 보고에 따르면 SenseVoice-Small은 10초 음성에서 70ms 지연을 기록했고, CosyVoice 샘플은 WER 2% 미만과 화자 유사도 75% 초과를 보였다. 다만 저자들은 저자원 언어·스트리밍 인식·노래 생성의 약점과 두 모델이 LLM과 종단간 학습되지 않아 오류가 전파될 수 있음을 한계로 든다.",
+  "steps": [
+    "SenseVoice가 입력 음성에서 전사·언어·감정·오디오 사건 정보를 추출한다.",
+    "LLM이 이해 결과와 사용자 지시를 바탕으로 응답 텍스트와 표현 조건을 정한다.",
+    "CosyVoice가 텍스트·참조 음성을 토큰화하고 flow matching과 HiFTNet을 거쳐 목표 음성을 생성한다."
+  ],
+  "guide": {
+    "question": "사람의 목소리를 이해하고 같은 목소리로 답할 수 있을까?",
+    "answer": "FunAudioLLM은 음성 이해 모델 SenseVoice와 음성 생성 모델 CosyVoice를 연결해, 말의 내용·언어·감정·사건을 읽고 지정한 화자와 스타일로 응답 음성을 만든다.",
+    "example": "가상 예시: 사용자가 슬픈 목소리로 한국어 질문을 하면 SenseVoice가 말과 감정을 읽고, 대화 모델이 답을 만든 뒤 CosyVoice가 3초 참조 음성의 화자 특성을 이용해 같은 화자에 가까운 한국어 답변을 합성한다.",
+    "finding": "저자 보고: 10초 음성 평가에서 SenseVoice-Small(234M)은 70ms 지연과 RTF 0.007을 기록해 Whisper-Small의 518ms, Whisper-Large-v3의 1,281ms보다 빨랐다. CosyVoice 개요 결과는 생성 샘플의 단어 오류율이 2% 미만, 화자 유사도가 75% 초과라고 보고한다.",
+    "limit": "저자들은 저자원 언어의 인식 성능이 낮고 SenseVoice가 스트리밍 전사용이 아니며, CosyVoice는 지원 언어·의미 기반 감정 추론·노래 생성에 제약이 있다고 밝힌다. 두 모델과 LLM이 종단간 학습되지 않아 파이프라인 오류가 누적될 수 있다."
+  }
+}
