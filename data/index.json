@@ -2457,6 +2457,15 @@
     "publishedAt": "2026-11-15"
   },
   {
+    "id": "2407.04051",
+    "title": "FunAudioLLM: Voice Understanding and Generation Foundation Models for Natural Interaction Between Humans and LLMs",
+    "category": "other",
+    "url": "https://arxiv.org/abs/2407.04051",
+    "source": "Hugging Face Trending",
+    "originalDate": "2024-07-05",
+    "publishedAt": "2026-12-28"
+  },
+  {
     "id": "2403.13372",
     "title": "LlamaFactory: Unified Efficient Fine-Tuning of 100+ Language Models",
     "category": "runtime",
@@ -2482,6 +2491,15 @@
     "source": "Hugging Face Trending",
     "originalDate": "2023-10-15",
     "publishedAt": "2026-11-16"
+  },
+  {
+    "id": "2310.10501",
+    "title": "NeMo Guardrails: A Toolkit for Controllable and Safe LLM Applications with Programmable Rails",
+    "category": "other",
+    "url": "https://arxiv.org/abs/2310.10501",
+    "source": "Hugging Face Trending",
+    "originalDate": "2023-10-17",
+    "publishedAt": "2026-12-28"
   },
   {
     "id": "2310.04027",
