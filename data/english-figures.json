@@ -1,0 +1,74 @@
+{
+  "2407.04051": {
+    "title": "FunAudioLLM voice understanding and generation overview",
+    "alt": "Overview comparing the SenseVoice speech-understanding family with the CosyVoice speech-generation family, including their inputs, capabilities and reported training scale.",
+    "reason": "The figure places the paper's two foundation models side by side and shows how their capabilities form the complete speech interaction pipeline.",
+    "panels": [
+      {
+        "title": "Understand speech",
+        "body": "SenseVoice-Small or SenseVoice-Large turns speech into transcription, language, emotion and audio-event information."
+      },
+      {
+        "title": "Choose a reply",
+        "body": "A language model uses the interpreted speech and user instructions to determine reply text and speaking conditions."
+      },
+      {
+        "title": "Generate speech",
+        "body": "CosyVoice applies multilingual, zero-shot, cross-lingual or instruction-controlled synthesis to produce the output voice."
+      }
+    ],
+    "examples": [
+      {
+        "term": "SenseVoice-Small",
+        "body": "The overview reports five supported languages and substantially lower recognition latency than the two Whisper baselines shown."
+      },
+      {
+        "term": "CosyVoice",
+        "body": "The overview reports training on more than 170,000 hours across five languages, with word error rate below 2% and speaker similarity above 75%."
+      }
+    ],
+    "companion": {
+      "title": "CosyVoice token-to-waveform path",
+      "alt": "Text and reference speech pass through tokenizers, an autoregressive Transformer, flow matching and a HiFTNet vocoder to generate speech.",
+      "detail": "This companion explains the internal generation path that is summarized but not expanded in the main overview."
+    }
+  },
+  "2310.10501": {
+    "title": "Programmable topical and execution rails",
+    "alt": "AI-reconstructed two-panel diagram showing Colang flow selection in the topical rail and input-output moderation in the execution rail.",
+    "reason": "The reconstruction separates the runtime's two central control paths so readers can see where a predefined flow, language-model fallback and custom moderation action change an application's behavior.",
+    "caption": "The upper panel follows a message from canonical-form matching to a predefined Colang flow or a language-model-proposed next step. The lower panel shows how custom input and output rails return, block or deflect a response.",
+    "panels": [
+      {
+        "title": "Normalize the message",
+        "body": "The runtime maps the user message to a canonical form and consults nearest examples before matching a developer-defined Colang flow."
+      },
+      {
+        "title": "Select the next step",
+        "body": "A dialogue manager follows a defined flow; otherwise the language model proposes a related step for the Colang runtime to execute."
+      },
+      {
+        "title": "Inspect input and output",
+        "body": "Execution rails can call custom Python actions before the model receives an input and after it produces a response."
+      },
+      {
+        "title": "Allow or deflect",
+        "body": "A passed result is returned to the user, while a failed result is blocked or replaced with a controlled response."
+      }
+    ],
+    "methodNote": "AI reconstruction based on arXiv:2310.10501v1 Figure 3 and Sections 3.2-3.3; exact experimental values remain in the written finding rather than the generated image.",
+    "graph": {
+      "nodes": [
+        {"label": "User message", "detail": "Incoming request"},
+        {"label": "Canonical form", "detail": "Normalized intent"},
+        {"label": "Defined Colang flow?", "detail": "Developer rule match"},
+        {"label": "Dialogue Manager or LLM", "detail": "Choose or propose the next step"},
+        {"label": "Execute flow", "detail": "Run Colang and custom actions"},
+        {"label": "Input moderation", "detail": "Pre-generation check"},
+        {"label": "Output moderation", "detail": "Post-generation check"},
+        {"label": "Return or deflect", "detail": "Controlled output"}
+      ],
+      "edges": ["normalize", "match", "defined or fallback", "execute", "inspect input", "inspect output", "allow or block"]
+    }
+  }
+}
