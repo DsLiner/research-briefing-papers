@@ -1,0 +1,22 @@
+{
+  "id": "2612.41456",
+  "title": "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction",
+  "category": "agents",
+  "url": "https://arxiv.org/abs/2612.41456",
+  "source": "Hugging Face Trending",
+  "originalDate": "2026-12-24",
+  "publishedAt": "2026-12-29",
+  "summary": "스트리밍 비디오의 3차원 복원과 공간 질의를 하나의 모델로 처리하는 방법을 제안하고 평가했다.",
+  "steps": [
+    "프레임을 인코딩한다.",
+    "시간 정보를 통합한다.",
+    "깊이·자세·답변을 출력한다."
+  ],
+  "guide": {
+    "question": "영상 속 공간을 이해할 수 있을까?",
+    "answer": "모델이 프레임별 기하와 답변을 함께 계산한다.",
+    "example": "카메라가 방을 훑으며 책상 위치를 답하는 경우다.",
+    "finding": "저자는 VSI-Bench 74.2와 Stream3D-Bench 응답 시점 정확도 96.1%를 보고했다.",
+    "limit": "큰 시점 변화와 긴 스트림의 메모리 증가가 한계다."
+  }
+}

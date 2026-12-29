@@ -1,5 +1,14 @@
 [
   {
+    "id": "2612.41456",
+    "title": "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction",
+    "category": "agents",
+    "url": "https://arxiv.org/abs/2612.41456",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-12-24",
+    "publishedAt": "2026-12-29"
+  },
+  {
     "id": "2612.41443",
     "title": "PixRenderer: VAE-Free Streaming Generative Reference Rendering",
     "category": "runtime",
@@ -151,6 +160,24 @@
     "source": "Hugging Face Trending",
     "originalDate": "2026-12-21",
     "publishedAt": "2026-12-23"
+  },
+  {
+    "id": "2612.34357",
+    "title": "Angle-Scheduled Muon: Replacing Implicit Step Decay with an Explicit Schedule",
+    "category": "runtime",
+    "url": "https://arxiv.org/abs/2612.34357",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-12-21",
+    "publishedAt": "2026-12-29"
+  },
+  {
+    "id": "2612.32252",
+    "title": "Riemann-8K: Mining a Riemann Hypothesis Formalization for High-Quality Verified Training Data",
+    "category": "benchmark",
+    "url": "https://arxiv.org/abs/2612.32252",
+    "source": "Hugging Face Trending",
+    "originalDate": "2026-12-19",
+    "publishedAt": "2026-12-29"
   },
   {
     "id": "2612.31967",

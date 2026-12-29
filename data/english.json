@@ -1,4 +1,40 @@
 {
+  "2612.41456": {
+    "question": "Can one video model reconstruct 3D space and answer while frames arrive?",
+    "answer": "Uspace is a native multimodal large language model that predicts dense depth, camera pose and answer timing from the same causal stream. StreamLink adds patch-level links to an anchor, recent frames and camera memory before the language model.",
+    "example": "As a camera scans a room, the model updates wall depth and camera motion, then answers where the desk is once enough evidence has arrived.",
+    "finding": "The authors report Uspace-4B Co3Dv2 camera-pose AUC@30 of 75.8 versus CUT3R 75.4, KITTI video-depth AbsRel 0.077 versus 0.111, VSI-Bench 74.2, Stream3D-Bench answer-timing accuracy 96.1%, and about 33 ms per streamed frame.",
+    "limit": "The results cover the reported benchmarks and 4B/9B settings. Very large viewpoint changes hurt relative pose, and the full-attention key-value cache grows with stream length.",
+    "steps": [
+      "Encode each frame and link patches to temporal memory.",
+      "Read frames, camera queries and dialogue in one causal stream.",
+      "Decode depth, pose, scale and the response state together."
+    ]
+  },
+  "2612.34357": {
+    "question": "Can an optimizer keep its effective step from shrinking as weights grow?",
+    "answer": "Angle-Scheduled Muon keeps Muon’s orthogonalized direction but rescales the update using the current weight and direction norms. A chosen angular-step schedule replaces the hidden decay caused by weight growth.",
+    "example": "It is like keeping a bicycle handlebar’s direction but increasing its movement as the rider grows so the turn ratio stays the same.",
+    "finding": "The authors report FineWeb validation NLL of 2.8725 for ASM versus 3.0086 for Muon on a 300M GPT. On ImageNet-100 ViT-S/16, three-seed linear top-1 accuracy was 0.17 percentage points higher and each H20 step was 0.94% slower.",
+    "limit": "The comparison uses selected model sizes, recipes and tuning budgets. Changing the schedule or budget may change the gain, so the result is not universal across optimizers and models.",
+    "steps": [
+      "Form Muon momentum and its orthogonalized direction.",
+      "Measure weight and direction norms and rescale the update to the target angle.",
+      "Apply the update while following the explicit angular-step schedule."
+    ]
+  },
+  "2612.32252": {
+    "question": "Can verified fragments of formal proofs make theorem provers stronger?",
+    "answer": "Riemann-8K replays Lean proofs to create exercises with different contexts, then keeps teacher solutions only when Lean reconstructs and accepts the full theorem. Fine-tuning on these verified demonstrations improves proof success on four public benchmarks.",
+    "example": "Instead of memorizing a whole proof, a student fills a missing middle step and keeps the solution only if it still reaches the original theorem exactly.",
+    "finding": "The authors report 8,058 demonstrations from 4,139 parent theorems. Qwen3.8-27B mean pass@4 rose from 22.45% to 46.38%; miniF2F rose 39.34% to 70.49% and ProofNet 8.60% to 22.04%, across 890 theorems with four attempts and a 32,768-token budget per attempt.",
+    "limit": "Extraction focused on independently replayable modules in the Riemann-hypothesis Lean formalization. Internal imports and transfer to other mathematics, longer proofs or other verifiers remain uncertain.",
+    "steps": [
+      "Replay Lean proofs and create whole-proof and process exercises.",
+      "Reconstruct teacher answers and retain only Lean-verified solutions.",
+      "Fine-tune three open models and compare pass@1 and pass@4."
+    ]
+  },
   "2612.41443": {
     "question": "Can a simulator turn rough scenes into realistic video without copying the input colors?",
     "answer": "PixRenderer varies reference colors to separate shape from color, then combines features across frames and converts them directly into pixels.",
