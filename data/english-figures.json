@@ -1,4 +1,42 @@
 {
+  "2612.41456": {
+    "title": "Uspace architecture overview",
+    "alt": "StreamLink links incoming frame patches to temporal memory before a causal language model emits geometry and answers.",
+    "reason": "Figure 2 directly shows the proposed temporal links, causal stream and joint geometry outputs.",
+    "panels": [
+      {"title":"Temporal links","body":"StreamLink connects each frame’s patches to an anchor, recent frames and camera memory."},
+      {"title":"Causal stream","body":"Visual tokens, camera queries and dialogue enter the language model in arrival order."},
+      {"title":"Joint outputs","body":"The same hidden states produce depth, camera pose, scale and a response state."}
+    ],
+    "examples": [{"term":"StreamLink","body":"The paper uses a window of eight recent frames, the first-frame anchor and camera memory."}],
+    "graph": {"nodes":[{"label":"Incoming frames","detail":"Streaming video"},{"label":"StreamLink","detail":"Temporal patch links"},{"label":"Causal LLM","detail":"One interleaved stream"},{"label":"Geometry + answer","detail":"Depth, pose, scale and reply"}],"edges":["frames → StreamLink","StreamLink → causal LLM","causal LLM → geometry and answer"]}
+  },
+  "2612.34357": {
+    "title": "ASM changes only update length",
+    "alt": "Muon keeps its orthogonalized direction while ASM scales update length to the target angular step.",
+    "reason": "Figure 2 isolates the contribution: keep Muon’s direction and replace only the update length.",
+    "panels": [
+      {"title":"Shared direction","body":"Muon and ASM form the same momentum and orthogonalized direction."},
+      {"title":"Norm-relative length","body":"ASM uses the current weight and direction norms to reach θₜ‖W‖F."},
+      {"title":"Explicit schedule","body":"The applied update follows the prescribed angular-step schedule instead of hidden weight-growth decay."}
+    ],
+    "limits":"The schedule and optimizer controls are evaluated on selected language and vision recipes.",
+    "methodNote":"The source algorithm adds norm calculations and scalar rescaling without another orthogonalization or gradient evaluation.",
+    "examples":[{"term":"implicit step decay","body":"The paper reports a 59.2% angular-step drop during a constant-learning-rate phase in a 127M language model."}],
+    "graph":{"nodes":[{"label":"Gradient and momentum","detail":"Muon input"},{"label":"Orthogonalized direction","detail":"Keep Y"},{"label":"Norm rescaling","detail":"Set θₜ‖W‖F"},{"label":"Updated weights","detail":"Apply ΔW"}],"edges":["gradient → direction","direction + norms → rescaling","rescaling → updated weights"]}
+  },
+  "2612.32252": {
+    "title": "Mining verified Lean exercises",
+    "alt": "A Lean theorem becomes multiple exercise prompts and only reconstructed proofs accepted by Lean remain as training demonstrations.",
+    "reason": "Figure 1 directly depicts the paper’s distinctive transformation from one theorem to varied prompts and verified solutions.",
+    "panels": [
+      {"title":"Recover context","body":"Replay the source proof to expose the goal and available facts while hiding the target segment."},
+      {"title":"Vary the prompt","body":"Create whole-proof, continuation and hinted exercises with different supplied context."},
+      {"title":"Verify and retain","body":"Reconstruct the complete theorem proof and keep distinct answers accepted by Lean."}
+    ],
+    "examples":[{"term":"Riemann-8K","body":"The dataset contains 8,058 demonstrations from 4,139 parent theorems and 4,782 exercises."}],
+    "graph":{"nodes":[{"label":"Lean library","detail":"Parent theorem and proof"},{"label":"Exercise variants","detail":"Whole, continuation, hint and repair"},{"label":"Teacher answers","detail":"Reasoning and formal code"},{"label":"Lean-verified data","detail":"Accepted demonstrations"}],"edges":["library → exercise variants","variants → teacher answers","answers → Lean-verified data"]}
+  },
   "2407.04051": {
     "title": "FunAudioLLM voice understanding and generation overview",
     "alt": "Overview comparing the SenseVoice speech-understanding family with the CosyVoice speech-generation family, including their inputs, capabilities and reported training scale.",
