@@ -2295,6 +2295,15 @@
     "publishedAt": "2026-11-15"
   },
   {
+    "id": "2509.18154",
+    "title": "MiniCPM-V 4.5: Cooking Efficient MLLMs via Architecture, Data, and Training Recipe",
+    "category": "benchmark",
+    "url": "https://arxiv.org/abs/2509.18154",
+    "source": "Hugging Face Trending",
+    "originalDate": "2025-09-17",
+    "publishedAt": "2026-12-30"
+  },
+  {
     "id": "2508.19205",
     "title": "VibeVoice Technical Report",
     "category": "other",
