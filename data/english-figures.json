@@ -108,5 +108,18 @@
       ],
       "edges": ["normalize", "match", "defined or fallback", "execute", "inspect input", "inspect output", "allow or block"]
     }
+  },
+  "2509.18154": {
+    "title": "An overview of the MiniCPM-V 4.5 architecture",
+    "alt": "Original Figure 1 showing image and video inputs, the visual encoder, unified 3D-Resampler and language decoder with short and long reasoning outputs.",
+    "reason": "Figure 1 directly shows the paper's central path from partitioned image or packed video input through the unified 3D-Resampler to the decoder's two reasoning modes.",
+    "caption": "Figure 1 is the original author figure; its verbatim caption is preserved in the Korean publication.",
+    "panels": [
+      {"title":"Visual input","body":"High-resolution images are partitioned and high-frame-rate videos are packed before entering the visual encoder."},
+      {"title":"Unified compression","body":"The unified 3D-Resampler compresses spatial and temporal features into a compact token sequence."},
+      {"title":"Reasoning output","body":"The language decoder produces either concise short reasoning or step-by-step long reasoning."}
+    ],
+    "examples":[{"term":"Evaluation","body":"The paper evaluates the model on OpenCompass and Video-MME and compares memory and runtime on eight A100 GPUs."}],
+    "graph":{"nodes":[{"label":"Image/video input","detail":"Partition or pack visual data"},{"label":"Visual encoder","detail":"Encode visual features"},{"label":"3D-Resampler","detail":"Joint spatial-temporal compression"},{"label":"LLM decoder","detail":"Short or long reasoning output"}],"edges":["partition/pack","encode","compress","generate"]}
   }
 }

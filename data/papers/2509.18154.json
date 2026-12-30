@@ -1,0 +1,22 @@
+{
+  "id": "2509.18154",
+  "title": "MiniCPM-V 4.5: Cooking Efficient MLLMs via Architecture, Data, and Training Recipe",
+  "category": "benchmark",
+  "url": "https://arxiv.org/abs/2509.18154",
+  "source": "Hugging Face Trending",
+  "originalDate": "2025-09-17",
+  "publishedAt": "2026-12-30",
+  "summary": "연구 질문은 8B 멀티모달 모델이 이미지·영상·문서를 효율적으로 처리할 수 있는가이다. MiniCPM-V 4.5는 unified 3D-Resampler, 문서·OCR 통합 학습, 짧고 긴 추론을 섞는 hybrid 강화학습을 결합했다. 저자들은 OpenCompass 77.0과 Video-MME 73.5를 보고했고 8 A100에서 28G 메모리·0.26시간을 기록했다. 결과는 공개 벤치마크와 특정 하드웨어에 한정된다.",
+  "steps": [
+    "이미지를 분할하고 영상을 시간 패키지로 묶어 시각 인코더에 넣는다.",
+    "unified 3D-Resampler가 공간·시간 특징을 압축한다.",
+    "LLM decoder가 짧은 답변 또는 단계별 긴 추론을 생성한다."
+  ],
+  "guide": {
+    "question": "작은 멀티모달 모델이 긴 영상을 효율적으로 처리할까?",
+    "answer": "MLLM은 텍스트·이미지·영상을 함께 다루는 멀티모달 대형언어모델이다. 3차원 리샘플러가 공간과 시간 정보를 함께 압축한다.",
+    "example": "여러 사진과 영상을 모두 저장하지 않고 중요한 장면을 압축 앨범으로 만든 뒤 질문에 답하는 방식이다.",
+    "finding": "OpenCompass 평균 77.0, Video-MME 73.5점·28G·0.26시간을 저자들이 보고했다.",
+    "limit": "공개 벤치마크와 8 A100 설정 중심이며 실제 사용자 자료 전반을 보장하지 않는다."
+  }
+}
