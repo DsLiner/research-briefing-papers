@@ -1,4 +1,635 @@
+Warning: truncated output (original token count: 56493)
+Total output lines: 12331
+
 [
+  {
+    "date": "2027-01-02",
+    "total": 50,
+    "entries": [
+      {
+        "id": "2509.22186",
+        "rank": 1,
+        "kind": "continuing"
+      },
+      {
+        "id": "2607.23687",
+        "rank": 2,
+        "kind": "continuing"
+      },
+      {
+        "id": "2612.10354",
+        "rank": 4,
+        "kind": "continuing"
+      },
+      {
+        "id": "2610.14224",
+        "rank": 5,
+        "kind": "continuing"
+      },
+      {
+        "id": "2509.18154",
+        "rank": 7,
+        "kind": "continuing"
+      },
+      {
+        "id": "2612.02442",
+        "rank": 8,
+        "kind": "continuing"
+      },
+      {
+        "id": "2412.20138",
+        "rank": 10,
+        "kind": "continuing"
+      },
+      {
+        "id": "2609.18063",
+        "rank": 11,
+        "kind": "continuing"
+      },
+      {
+        "id": "2612.35593",
+        "rank": 12,
+        "kind": "continuing"
+      },
+      {
+        "id": "2309.06180",
+        "rank": 13,
+        "kind": "continuing"
+      },
+      {
+        "id": "2407.16741",
+        "rank": 18,
+        "kind": "continuing"
+      },
+      {
+        "id": "2611.21339",
+        "rank": 19,
+        "kind": "continuing"
+      },
+      {
+        "id": "2602.15989",
+        "rank": 20,
+        "kind": "returning"
+      },
+      {
+        "id": "2612.27220",
+        "rank": 21,
+        "kind": "continuing"
+      },
+      {
+        "id": "2612.00985",
+        "rank": 22,
+        "kind": "continuing"
+      },
+      {
+        "id": "2611.26603",
+        "rank": 24,
+        "kind": "continuing"
+      },
+      {
+        "id": "2512.14692",
+        "rank": 25,
+        "kind": "continuing"
+      },
+      {
+        "id": "2504.19413",
+        "rank": 26,
+        "kind": "continuing"
+      },
+      {
+        "id": "2605.03042",
+        "rank": 27,
+        "kind": "continuing"
+      },
+      {
+        "id": "1910.03771",
+        "rank": 28,
+        "kind": "continuing"
+      },
+      {
+        "id": "2612.04209",
+        "rank": 29,
+        "kind": "continuing"
+      },
+      {
+        "id": "2612.03822",
+        "rank": 30,
+        "kind": "continuing"
+      },
+      {
+        "id": "2612.41456",
+        "rank": 31,
+        "kind": "continuing"
+      },
+      {
+        "id": "2503.11576",
+        "rank": 32,
+        "kind": "continuing"
+      },
+      {
+        "id": "2610.08699",
+        "rank": 33,
+        "kind": "continuing"
+      },
+      {
+        "id": "2504.12451",
+        "rank": 34,
+        "kind": "continuing"
+      },
+      {
+        "id": "2604.05018",
+        "rank": 35,
+        "kind": "continuing"
+      },
+      {
+        "id": "2502.11880",
+        "rank": 36,
+        "kind": "continuing"
+      },
+      {
+        "id": "2612.24780",
+        "rank": 37,
+        "kind": "continuing"
+      },
+      {
+        "id": "2612.41443",
+        "rank": 38,
+        "kind": "continuing"
+      },
+      {
+        "id": "2609.23088",
+        "rank": 39,
+        "kind": "continuing"
+      },
+      {
+        "id": "2006.15704",
+        "rank": 40,
+        "kind": "continuing"
+      },
+      {
+        "id": "2612.12697",
+        "rank": 41,
+        "kind": "continuing"
+      },
+      {
+        "id": "2612.29558",
+        "rank": 42,
+        "kind": "continuing"
+      },
+      {
+        "id": "2501.12202",
+        "rank": 44,
+        "kind": "continuing"
+      },
+      {
+        "id": "2508.02739",
+        "rank": 45,
+        "kind": "continuing"
+      },
+      {
+        "id": "2601.15621",
+        "rank": 46,
+        "kind": "continuing"
+      },
+      {
+        "id": "2611.30844",
+        "rank": 47,
+        "kind": "continuing"
+      },
+      {
+        "id": "2508.16279",
+        "rank": 50,
+        "kind": "returning"
+      }
+    ]
+  },
+  {
+    "date": "2027-01-01",
+    "total": 50,
+    "entries": [
+      {
+        "id": "2509.22186",
+        "rank": 1,
+        "kind": "continuing"
+      },
+      {
+        "id": "2607.23687",
+        "rank": 2,
+        "kind": "continuing"
+      },
+      {
+        "id": "2612.10354",
+        "rank": 3,
+        "kind": "continuing"
+      },
+      {
+        "id": "2610.14224",
+        "rank": 4,
+        "kind": "continuing"
+      },
+      {
+        "id": "2612.02442",
+        "rank": 6,
+        "kind": "continuing"
+      },
+      {
+        "id": "2412.20138",
+        "rank": 8,
+        "kind": "continuing"
+      },
+      {
+        "id": "2612.35593",
+        "rank": 9,
+        "kind": "continuing"
+      },
+      {
+        "id": "2509.18154",
+        "rank": 12,
+        "kind": "continuing"
+      },
+      {
+        "id": "2309.06180",
+        "rank": 15,
+        "kind": "continuing"
+      },
+      {
+        "id": "2609.18063",
+        "rank": 16,
+        "kind": "continuing"
+      },
+      {
+        "id": "2407.16741",
+        "rank": 17,
+        "kind": "continuing"
+      },
+      {
+        "id": "2611.26603",
+        "rank": 18,
+        "kind": "continuing"
+      },
+      {
+        "id": "2612.27220",
+        "rank": 19,
+        "kind": "continuing"
+      },
+      {
+        "id": "2612.41456",
+        "rank": 20,
+        "kind": "continuing"
+      },
+      {
+        "id": "2512.14692",
+        "rank": 21,
+        "kind": "continuing"
+      },
+      {
+        "id": "2611.21339",
+        "rank": 22,
+        "kind": "continuing"
+      },
+      {
+        "id": "2605.03042",
+        "rank": 23,
+        "kind": "continuing"
+      },
+      {
+        "id": "2612.41443",
+        "rank": 26,
+        "kind": "continuing"
+      },
+      {
+        "id": "2612.04209",
+        "rank": 27,
+        "kind": "continuing"
+      },
+      {
+        "id": "2612.00985",
+        "rank": 28,
+        "kind": "continuing"
+      },
+      {
+        "id": "2504.19413",
+        "rank": 29,
+        "kind": "continuing"
+      },
+      {
+        "id": "2504.12451",
+        "rank": 30,
+        "kind": "continuing"
+      },
+      {
+        "id": "2612.24780",
+        "rank": 32,
+        "kind": "continuing"
+      },
+      {
+        "id": "1910.03771",
+        "rank": 33,
+        "kind": "continuing"
+      },
+      {
+        "id": "2610.08699",
+        "rank": 34,
+        "kind": "continuing"
+      },
+      {
+        "id": "2502.11880",
+        "rank": 35,
+        "kind": "continuing"
+      },
+      {
+        "id": "2612.29558",
+        "rank": 36,
+        "kind": "continuing"
+      },
+      {
+        "id": "2604.05018",
+        "rank": 37,
+        "kind": "continuing"
+      },
+      {
+        "id": "2508.02739",
+        "rank": 38,
+        "kind": "continuing"
+      },
+      {
+        "id": "2503.11576",
+        "rank": 40,
+        "kind": "continuing"
+      },
+      {
+        "id": "2006.15704",
+        "rank": 41,
+        "kind": "continuing"
+      },
+      {
+        "id": "2612.32252",
+        "rank": 42,
+        "kind": "continuing"
+      },
+      {
+        "id": "2612.12697",
+        "rank": 43,
+        "kind": "continuing"
+      },
+      {
+        "id": "2612.03822",
+        "rank": 44,
+        "kind": "returning"
+      },
+      {
+        "id": "2501.13956",
+        "rank": 45,
+        "kind": "continuing"
+      },
+      {
+        "id": "2601.15621",
+        "rank": 46,
+        "kind": "continuing"
+      },
+      {
+        "id": "2501.12202",
+        "rank": 47,
+        "kind": "continuing"
+      },
+      {
+        "id": "2609.23088",
+        "rank": 48,
+        "kind": "returning"
+      },
+      {
+        "id": "2611.30844",
+        "rank": 49,
+        "kind": "continuing"
+      },
+      {
+        "id": "2407.17789",
+        "rank": 50,
+        "kind": "continuing"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-31",
+    "total": 50,
+    "entries": [
+      {
+        "id": "2509.22186",
+        "rank": 1,
+        "kind": "continuing"
+      },
+      {
+        "id": "2607.23687",
+        "rank": 2,
+        "kind": "continuing"
+      },
+      {
+        "id": "2612.10354",
+        "rank": 3,
+        "kind": "continuing"
+      },
+      {
+        "id": "2610.14224",
+        "rank": 5,
+        "kind": "continuing"
+      },
+      {
+        "id": "2612.02442",
+        "rank": 6,
+        "kind": "continuing"
+      },
+      {
+        "id": "2612.35593",
+        "rank": 9,
+        "kind": "continuing"
+      },
+      {
+        "id": "2412.20138",
+        "rank": 10,
+        "kind": "continuing"
+      },
+      {
+        "id": "2309.06180",
+        "rank": 12,
+        "kind": "continuing"
+      },
+      {
+        "id": "2612.41456",
+        "rank": 13,
+        "kind": "continuing"
+      },
+      {
+        "id": "2611.26603",
+        "rank": 14,
+        "kind": "continuing"
+      },
+      {
+        "id": "2612.27220",
+        "rank": 15,
+        "kind": "continuing"
+      },
+      {
+        "id": "2407.16741",
+        "rank": 16,
+        "kind": "continuing"
+      },
+      {
+        "id": "2609.18063",
+        "rank": 17,
+        "kind": "continuing"
+      },
+      {
+        "id": "2612.41443",
+        "rank": 19,
+        "kind": "continuing"
+      },
+      {
+        "id": "2509.18154",
+        "rank": 20,
+        "kind": "continuing"
+      },
+      {
+        "id": "2512.14692",
+        "rank": 21,
+        "kind": "continuing"
+      },
+      {
+        "id": "2612.04209",
+        "rank": 22,
+        "kind": "continuing"
+      },
+      {
+        "id": "2605.03042",
+        "rank": 23,
+        "kind": "continuing"
+      },
+      {
+        "id": "2612.32252",
+        "rank": 24,
+        "kind": "continuing"
+      },
+      {
+        "id": "2504.12451",
+        "rank": 25,
+        "kind": "continuing"
+      },
+      {
+        "id": "2612.24780",
+        "rank": 26,
+        "kind": "continuing"
+      },
+      {
+        "id": "2612.29558",
+        "rank": 27,
+        "kind": "continuing"
+      },
+      {
+        "id": "1910.03771",
+        "rank": 28,
+        "kind": "continuing"
+      },
+      {
+        "id": "2604.05018",
+        "rank": 29,
+        "kind": "continuing"
+      },
+      {
+        "id": "2504.19413",
+        "rank": 30,
+        "kind": "continuing"
+      },
+      {
+        "id": "2508.02739",
+        "rank": 31,
+        "kind": "continuing"
+      },
+      {
+        "id": "2610.08699",
+        "rank": 32,
+        "kind": "continuing"
+      },
+      {
+        "id": "2611.21339",
+        "rank": 33,
+        "kind": "returning"
+      },
+      {
+        "id": "2502.11880",
+        "rank": 34,
+        "kind": "continuing"
+      },
+      {
+        "id": "2006.15704",
+        "rank": 35,
+        "kind": "continuing"
+      },
+      {
+        "id": "2612.20556",
+        "rank": 36,
+        "kind": "continuing"
+      },
+      {
+        "id": "2503.11576",
+        "rank": 37,
+        "kind": "continuing"
+      },
+      {
+        "id": "2612.34357",
+        "rank": 38,
+        "kind": "continuing"
+      },
+      {
+        "id": "2612.12697",
+        "rank": 39,
+        "kind": "continuing"
+      },
+      {
+        "id": "2501.13956",
+        "rank": 40,
+        "kind": "continuing"
+      },
+      {
+        "id": "2612.00985",
+        "rank": 41,
+        "kind": "returning"
+      },
+      {
+        "id": "2407.17789",
+        "rank": 43,
+        "kind": "continuing"
+      },
+      {
+        "id": "2508.16279",
+        "rank": 44,
+        "kind": "continuing"
+      },
+      {
+        "id": "2611.30844",
+        "rank": 45,
+        "kind": "continuing"
+      },
+      {
+        "id": "2501.12202",
+        "rank": 46,
+        "kind": "continuing"
+      },
+      {
+        "id": "2612.28290",
+        "rank": 47,
+        "kind": "continuing"
+      },
+      {
+        "id": "2601.15621",
+        "rank": 49,
+        "kind": "continuing"
+      },
+      {
+        "id": "2607.26056",
+        "rank": 50,
+        "kind": "continuing"
+      }
+    ]
+  },
   {
     "date": "2026-12-30",
     "total": 50,
@@ -4807,1433 +5438,7 @@
         "kind": "continuing"
       },
       {
-        "id": "2605.23904",
-        "rank": 41,
-        "kind": "continuing"
-      },
-      {
-        "id": "2606.03748",
-        "rank": 42,
-        "kind": "continuing"
-      },
-      {
-        "id": "2612.11715",
-        "rank": 43,
-        "kind": "new"
-      },
-      {
-        "id": "2310.10688",
-        "rank": 44,
-        "kind": "returning"
-      },
-      {
-        "id": "2612.14021",
-        "rank": 45,
-        "kind": "new"
-      },
-      {
-        "id": "2612.13082",
-        "rank": 46,
-        "kind": "new"
-      },
-      {
-        "id": "2612.14607",
-        "rank": 47,
-        "kind": "new"
-      },
-      {
-        "id": "2612.12838",
-        "rank": 48,
-        "kind": "new"
-      },
-      {
-        "id": "2510.12323",
-        "rank": 49,
-        "kind": "continuing"
-      },
-      {
-        "id": "2612.11533",
-        "rank": 50,
-        "kind": "new"
-      }
-    ]
-  },
-  {
-    "date": "2026-12-11",
-    "total": 50,
-    "entries": [
-      {
-        "id": "2612.02442",
-        "rank": 1,
-        "kind": "continuing"
-      },
-      {
-        "id": "2612.05429",
-        "rank": 2,
-        "kind": "continuing"
-      },
-      {
-        "id": "2612.10354",
-        "rank": 3,
-        "kind": "new"
-      },
-      {
-        "id": "2612.02332",
-        "rank": 4,
-        "kind": "continuing"
-      },
-      {
-        "id": "2610.14224",
-        "rank": 5,
-        "kind": "continuing"
-      },
-      {
-        "id": "2412.20138",
-        "rank": 6,
-        "kind": "continuing"
-      },
-      {
-        "id": "2609.18063",
-        "rank": 7,
-        "kind": "continuing"
-      },
-      {
-        "id": "2612.13684",
-        "rank": 8,
-        "kind": "new"
-      },
-      {
-        "id": "2612.13700",
-        "rank": 9,
-        "kind": "new"
-      },
-      {
-        "id": "2612.15097",
-        "rank": 10,
-        "kind": "new"
-      },
-      {
-        "id": "2309.06180",
-        "rank": 11,
-        "kind": "continuing"
-      },
-      {
-        "id": "2610.08699",
-        "rank": 12,
-        "kind": "continuing"
-      },
-      {
-        "id": "2612.09310",
-        "rank": 13,
-        "kind": "new"
-      },
-      {
-        "id": "2407.16741",
-        "rank": 14,
-        "kind": "continuing"
-      },
-      {
-        "id": "2612.04209",
-        "rank": 15,
-        "kind": "continuing"
-      },
-      {
-        "id": "2503.11576",
-        "rank": 16,
-        "kind": "continuing"
-      },
-      {
-        "id": "2509.22186",
-        "rank": 17,
-        "kind": "continuing"
-      },
-      {
-        "id": "2612.03822",
-        "rank": 18,
-        "kind": "continuing"
-      },
-      {
-        "id": "2612.11416",
-        "rank": 19,
-        "kind": "new"
-      },
-      {
-        "id": "2610.22732",
-        "rank": 20,
-        "kind": "continuing"
-      },
-      {
-        "id": "2605.03042",
-        "rank": 21,
-        "kind": "continuing"
-      },
-      {
-        "id": "2612.11567",
-        "rank": 22,
-        "kind": "new"
-      },
-      {
-        "id": "2612.04855",
-        "rank": 23,
-        "kind": "continuing"
-      },
-      {
-        "id": "2504.19413",
-        "rank": 24,
-        "kind": "continuing"
-      },
-      {
-        "id": "2604.05018",
-        "rank": 25,
-        "kind": "continuing"
-      },
-      {
-        "id": "2612.00978",
-        "rank": 26,
-        "kind": "older"
-      },
-      {
-        "id": "2508.16279",
-        "rank": 27,
-        "kind": "continuing"
-      },
-      {
-        "id": "2612.00985",
-        "rank": 28,
-        "kind": "continuing"
-      },
-      {
-        "id": "2612.11715",
-        "rank": 29,
-        "kind": "new"
-      },
-      {
-        "id": "2612.13082",
-        "rank": 30,
-        "kind": "new"
-      },
-      {
-        "id": "2407.17789",
-        "rank": 31,
-        "kind": "continuing"
-      },
-      {
-        "id": "2605.23904",
-        "rank": 32,
-        "kind": "continuing"
-      },
-      {
-        "id": "2508.02739",
-        "rank": 33,
-        "kind": "continuing"
-      },
-      {
-        "id": "2612.11712",
-        "rank": 34,
-        "kind": "new"
-      },
-      {
-        "id": "2612.12838",
-        "rank": 35,
-        "kind": "new"
-      },
-      {
-        "id": "2612.14021",
-        "rank": 36,
-        "kind": "new"
-      },
-      {
-        "id": "2612.11533",
-        "rank": 37,
-        "kind": "new"
-      },
-      {
-        "id": "2510.12323",
-        "rank": 38,
-        "kind": "continuing"
-      },
-      {
-        "id": "2612.11222",
-        "rank": 39,
-        "kind": "new"
-      },
-      {
-        "id": "2612.11698",
-        "rank": 40,
-        "kind": "new"
-      },
-      {
-        "id": "2612.12517",
-        "rank": 41,
-        "kind": "new"
-      },
-      {
-        "id": "2606.23050",
-        "rank": 42,
-        "kind": "continuing"
-      },
-      {
-        "id": "2606.03748",
-        "rank": 43,
-        "kind": "continuing"
-      },
-      {
-        "id": "2512.14692",
-        "rank": 44,
-        "kind": "continuing"
-      },
-      {
-        "id": "2612.09708",
-        "rank": 45,
-        "kind": "new"
-      },
-      {
-        "id": "2612.11702",
-        "rank": 46,
-        "kind": "new"
-      },
-      {
-        "id": "2612.03411",
-        "rank": 47,
-        "kind": "continuing"
-      },
-      {
-        "id": "2410.17799",
-        "rank": 48,
-        "kind": "continuing"
-      },
-      {
-        "id": "2612.02018",
-        "rank": 50,
-        "kind": "continuing"
-      }
-    ]
-  },
-  {
-    "date": "2026-12-10",
-    "total": 50,
-    "entries": [
-      {
-        "id": "2612.02442",
-        "rank": 1,
-        "kind": "continuing"
-      },
-      {
-        "id": "2612.05429",
-        "rank": 2,
-        "kind": "continuing"
-      },
-      {
-        "id": "2612.10354",
-        "rank": 3,
-        "kind": "new"
-      },
-      {
-        "id": "2612.02332",
-        "rank": 4,
-        "kind": "continuing"
-      },
-      {
-        "id": "2609.18063",
-        "rank": 5,
-        "kind": "continuing"
-      },
-      {
-        "id": "2412.20138",
-        "rank": 6,
-        "kind": "continuing"
-      },
-      {
-        "id": "2610.14224",
-        "rank": 7,
-        "kind": "continuing"
-      },
-      {
-        "id": "2612.13684",
-        "rank": 8,
-        "kind": "new"
-      },
-      {
-        "id": "2612.09310",
-        "rank": 9,
-        "kind": "new"
-      },
-      {
-        "id": "2612.13700",
-        "rank": 10,
-        "kind": "new"
-      },
-      {
-        "id": "2309.06180",
-        "rank": 11,
-        "kind": "continuing"
-      },
-      {
-        "id": "2612.04209",
-        "rank": 12,
-        "kind": "continuing"
-      },
-      {
-        "id": "2610.08699",
-        "rank": 13,
-        "kind": "continuing"
-      },
-      {
-        "id": "2407.16741",
-        "rank": 14,
-        "kind": "continuing"
-      },
-      {
-        "id": "2503.11576",
-        "rank": 15,
-        "kind": "continuing"
-      },
-      {
-        "id": "2612.04855",
-        "rank": 16,
-        "kind": "continuing"
-      },
-      {
-        "id": "2612.11567",
-        "rank": 17,
-        "kind": "new"
-      },
-      {
-        "id": "2605.03042",
-        "rank": 18,
-        "kind": "continuing"
-      },
-      {
-        "id": "2604.05018",
-        "rank": 19,
-        "kind": "continuing"
-      },
-      {
-        "id": "2504.19413",
-        "rank": 20,
-        "kind": "continuing"
-      },
-      {
-        "id": "2612.03822",
-        "rank": 21,
-        "kind": "continuing"
-      },
-      {
-        "id": "2509.22186",
-        "rank": 22,
-        "kind": "continuing"
-      },
-      {
-        "id": "2612.11222",
-        "rank": 23,
-        "kind": "new"
-      },
-      {
-        "id": "2612.12838",
-        "rank": 24,
-        "kind": "new"
-      },
-      {
-        "id": "2612.11715",
-        "rank": 25,
-        "kind": "new"
-      },
-      {
-        "id": "2605.23904",
-        "rank": 26,
-        "kind": "continuing"
-      },
-      {
-        "id": "2612.11698",
-        "rank": 27,
-        "kind": "new"
-      },
-      {
-        "id": "2510.12323",
-        "rank": 28,
-        "kind": "continuing"
-      },
-      {
-        "id": "2612.11533",
-        "rank": 29,
-        "kind": "new"
-      },
-      {
-        "id": "2407.17789",
-        "rank": 30,
-        "kind": "continuing"
-      },
-      {
-        "id": "2508.16279",
-        "rank": 31,
-        "kind": "continuing"
-      },
-      {
-        "id": "2508.02739",
-        "rank": 32,
-        "kind": "continuing"
-      },
-      {
-        "id": "2606.23050",
-        "rank": 33,
-        "kind": "continuing"
-      },
-      {
-        "id": "2612.11712",
-        "rank": 34,
-        "kind": "new"
-      },
-      {
-        "id": "2612.00985",
-        "rank": 35,
-        "kind": "continuing"
-      },
-      {
-        "id": "2612.12517",
-        "rank": 36,
-        "kind": "new"
-      },
-      {
-        "id": "2612.02018",
-        "rank": 37,
-        "kind": "continuing"
-      },
-      {
-        "id": "2612.03411",
-        "rank": 38,
-        "kind": "continuing"
-      },
-      {
-        "id": "2612.11702",
-        "rank": 40,
-        "kind": "new"
-      },
-      {
-        "id": "2512.14692",
-        "rank": 41,
-        "kind": "continuing"
-      },
-      {
-        "id": "2606.03748",
-        "rank": 42,
-        "kind": "continuing"
-      },
-      {
-        "id": "2410.17799",
-        "rank": 43,
-        "kind": "continuing"
-      },
-      {
-        "id": "2611.36099",
-        "rank": 44,
-        "kind": "continuing"
-      },
-      {
-        "id": "2610.22732",
-        "rank": 45,
-        "kind": "continuing"
-      },
-      {
-        "id": "2501.13956",
-        "rank": 47,
-        "kind": "continuing"
-      },
-      {
-        "id": "2612.09708",
-        "rank": 48,
-        "kind": "new"
-      },
-      {
-        "id": "2612.02557",
-        "rank": 49,
-        "kind": "continuing"
-      },
-      {
-        "id": "2611.21339",
-        "rank": 50,
-        "kind": "continuing"
-      }
-    ]
-  },
-  {
-    "date": "2026-12-09",
-    "total": 50,
-    "entries": [
-      {
-        "id": "2612.02442",
-        "rank": 1,
-        "kind": "continuing"
-      },
-      {
-        "id": "2612.05429",
-        "rank": 2,
-        "kind": "new"
-      },
-      {
-        "id": "2612.10354",
-        "rank": 3,
-        "kind": "new"
-      },
-      {
-        "id": "2612.02332",
-        "rank": 4,
-        "kind": "continuing"
-      },
-      {
-        "id": "2609.18063",
-        "rank": 5,
-        "kind": "continuing"
-      },
-      {
-        "id": "2412.20138",
-        "rank": 6,
-        "kind": "continuing"
-      },
-      {
-        "id": "2610.14224",
-        "rank": 7,
-        "kind": "continuing"
-      },
-      {
-        "id": "2309.06180",
-        "rank": 8,
-        "kind": "continuing"
-      },
-      {
-        "id": "2612.04209",
-        "rank": 9,
-        "kind": "continuing"
-      },
-      {
-        "id": "2407.16741",
-        "rank": 10,
-        "kind": "continuing"
-      },
-      {
-        "id": "2610.08699",
-        "rank": 11,
-        "kind": "continuing"
-      },
-      {
-        "id": "2612.11222",
-        "rank": 12,
-        "kind": "new"
-      },
-      {
-        "id": "2612.04855",
-        "rank": 13,
-        "kind": "new"
-      },
-      {
-        "id": "2604.05018",
-        "rank": 14,
-        "kind": "continuing"
-      },
-      {
-        "id": "2503.11576",
-        "rank": 15,
-        "kind": "continuing"
-      },
-      {
-        "id": "2504.19413",
-        "rank": 16,
-        "kind": "continuing"
-      },
-      {
-        "id": "2605.03042",
-        "rank": 17,
-        "kind": "continuing"
-      },
-      {
-        "id": "2612.11533",
-        "rank": 18,
-        "kind": "new"
-      },
-      {
-        "id": "2510.12323",
-        "rank": 19,
-        "kind": "continuing"
-      },
-      {
-        "id": "2612.02018",
-        "rank": 20,
-        "kind": "continuing"
-      },
-      {
-        "id": "2605.23904",
-        "rank": 21,
-        "kind": "continuing"
-      },
-      {
-        "id": "2606.23050",
-        "rank": 22,
-        "kind": "continuing"
-      },
-      {
-        "id": "2509.22186",
-        "rank": 23,
-        "kind": "continuing"
-      },
-      {
-        "id": "2612.03822",
-        "rank": 24,
-        "kind": "continuing"
-      },
-      {
-        "id": "2612.03411",
-        "rank": 25,
-        "kind": "continuing"
-      },
-      {
-        "id": "2407.17789",
-        "rank": 26,
-        "kind": "continuing"
-      },
-      {
-        "id": "2508.02739",
-        "rank": 27,
-        "kind": "continuing"
-      },
-      {
-        "id": "2508.16279",
-        "rank": 28,
-        "kind": "continuing"
-      },
-      {
-        "id": "1910.03771",
-        "rank": 29,
-        "kind": "continuing"
-      },
-      {
-        "id": "2611.36099",
-        "rank": 30,
-        "kind": "continuing"
-      },
-      {
-        "id": "2612.00985",
-        "rank": 31,
-        "kind": "continuing"
-      },
-      {
-        "id": "2612.02557",
-        "rank": 32,
-        "kind": "continuing"
-      },
-      {
-        "id": "2512.14692",
-        "rank": 33,
-        "kind": "continuing"
-      },
-      {
-        "id": "2410.17799",
-        "rank": 34,
-        "kind": "continuing"
-      },
-      {
-        "id": "2610.22732",
-        "rank": 35,
-        "kind": "continuing"
-      },
-      {
-        "id": "2612.03907",
-        "rank": 36,
-        "kind": "continuing"
-      },
-      {
-        "id": "2612.02428",
-        "rank": 37,
-        "kind": "continuing"
-      },
-      {
-        "id": "2612.05654",
-        "rank": 38,
-        "kind": "new"
-      },
-      {
-        "id": "2612.04362",
-        "rank": 39,
-        "kind": "returning"
-      },
-      {
-        "id": "2606.03748",
-        "rank": 40,
-        "kind": "continuing"
-      },
-      {
-        "id": "2502.11880",
-        "rank": 41,
-        "kind": "continuing"
-      },
-      {
-        "id": "2604.14141",
-        "rank": 42,
-        "kind": "continuing"
-      },
-      {
-        "id": "2611.21339",
-        "rank": 43,
-        "kind": "continuing"
-      },
-      {
-        "id": "2310.10688",
-        "rank": 44,
-        "kind": "continuing"
-      },
-      {
-        "id": "2612.05086",
-        "rank": 45,
-        "kind": "new"
-      },
-      {
-        "id": "2501.13956",
-        "rank": 46,
-        "kind": "continuing"
-      },
-      {
-        "id": "2601.15621",
-        "rank": 47,
-        "kind": "continuing"
-      },
-      {
-        "id": "2506.13771",
-        "rank": 48,
-        "kind": "continuing"
-      },
-      {
-        "id": "2601.18491",
-        "rank": 49,
-        "kind": "continuing"
-      },
-      {
-        "id": "2612.07890",
-        "rank": 50,
-        "kind": "new"
-      }
-    ]
-  },
-  {
-    "date": "2026-12-08",
-    "total": 50,
-    "entries": [
-      {
-        "id": "2612.02442",
-        "rank": 1,
-        "kind": "continuing"
-      },
-      {
-        "id": "2609.18063",
-        "rank": 2,
-        "kind": "continuing"
-      },
-      {
-        "id": "2412.20138",
-        "rank": 3,
-        "kind": "continuing"
-      },
-      {
-        "id": "2612.02332",
-        "rank": 4,
-        "kind": "continuing"
-      },
-      {
-        "id": "2610.14224",
-        "rank": 5,
-        "kind": "continuing"
-      },
-      {
-        "id": "2309.06180",
-        "rank": 6,
-        "kind": "continuing"
-      },
-      {
-        "id": "2612.04209",
-        "rank": 7,
-        "kind": "new"
-      },
-      {
-        "id": "2407.16741",
-        "rank": 8,
-        "kind": "continuing"
-      },
-      {
-        "id": "2604.05018",
-        "rank": 9,
-        "kind": "continuing"
-      },
-      {
-        "id": "2610.08699",
-        "rank": 10,
-        "kind": "continuing"
-      },
-      {
-        "id": "2612.02018",
-        "rank": 11,
-        "kind": "continuing"
-      },
-      {
-        "id": "2510.12323",
-        "rank": 12,
-        "kind": "continuing"
-      },
-      {
-        "id": "2504.19413",
-        "rank": 13,
-        "kind": "continuing"
-      },
-      {
-        "id": "2612.03411",
-        "rank": 14,
-        "kind": "new"
-      },
-      {
-        "id": "2612.03822",
-        "rank": 15,
-        "kind": "new"
-      },
-      {
-        "id": "2605.03042",
-        "rank": 16,
-        "kind": "continuing"
-      },
-      {
-        "id": "2503.11576",
-        "rank": 17,
-        "kind": "continuing"
-      },
-      {
-        "id": "2606.23050",
-        "rank": 18,
-        "kind": "continuing"
-      },
-      {
-        "id": "2612.04855",
-        "rank": 19,
-        "kind": "new"
-      },
-      {
-        "id": "2605.23904",
-        "rank": 20,
-        "kind": "continuing"
-      },
-      {
-        "id": "2612.02557",
-        "rank": 21,
-        "kind": "continuing"
-      },
-      {
-        "id": "2407.17789",
-        "rank": 22,
-        "kind": "continuing"
-      },
-      {
-        "id": "2508.16279",
-        "rank": 23,
-        "kind": "continuing"
-      },
-      {
-        "id": "2611.36099",
-        "rank": 24,
-        "kind": "continuing"
-      },
-      {
-        "id": "2509.22186",
-        "rank": 25,
-        "kind": "continuing"
-      },
-      {
-        "id": "2612.03907",
-        "rank": 26,
-        "kind": "new"
-      },
-      {
-        "id": "2612.00985",
-        "rank": 27,
-        "kind": "continuing"
-      },
-      {
-        "id": "2612.02428",
-        "rank": 28,
-        "kind": "continuing"
-      },
-      {
-        "id": "2612.05654",
-        "rank": 29,
-        "kind": "new"
-      },
-      {
-        "id": "2604.14141",
-        "rank": 30,
-        "kind": "continuing"
-      },
-      {
-        "id": "2610.22732",
-        "rank": 31,
-        "kind": "continuing"
-      },
-      {
-        "id": "1910.03771",
-        "rank": 32,
-        "kind": "continuing"
-      },
-      {
-        "id": "2508.02739",
-        "rank": 33,
-        "kind": "continuing"
-      },
-      {
-        "id": "2611.38151",
-        "rank": 34,
-        "kind": "continuing"
-      },
-      {
-        "id": "2310.10688",
-        "rank": 35,
-        "kind": "continuing"
-      },
-      {
-        "id": "2410.17799",
-        "rank": 36,
-        "kind": "continuing"
-      },
-      {
-        "id": "2610.22471",
-        "rank": 37,
-        "kind": "continuing"
-      },
-      {
-        "id": "2506.13771",
-        "rank": 38,
-        "kind": "continuing"
-      },
-      {
-        "id": "2612.05086",
-        "rank": 39,
-        "kind": "new"
-      },
-      {
-        "id": "2611.21339",
-        "rank": 40,
-        "kind": "continuing"
-      },
-      {
-        "id": "2604.18394",
-        "rank": 41,
-        "kind": "continuing"
-      },
-      {
-        "id": "2512.14692",
-        "rank": 42,
-        "kind": "continuing"
-      },
-      {
-        "id": "2601.15621",
-        "rank": 43,
-        "kind": "continuing"
-      },
-      {
-        "id": "2501.13956",
-        "rank": 44,
-        "kind": "continuing"
-      },
-      {
-        "id": "2502.11880",
-        "rank": 45,
-        "kind": "continuing"
-      },
-      {
-        "id": "2612.06392",
-        "rank": 46,
-        "kind": "new"
-      },
-      {
-        "id": "2606.03748",
-        "rank": 47,
-        "kind": "continuing"
-      },
-      {
-        "id": "2611.26603",
-        "rank": 48,
-        "kind": "returning"
-      },
-      {
-        "id": "2611.37432",
-        "rank": 49,
-        "kind": "continuing"
-      },
-      {
-        "id": "2601.18491",
-        "rank": 50,
-        "kind": "continuing"
-      }
-    ]
-  },
-  {
-    "date": "2026-12-07",
-    "total": 50,
-    "entries": [
-      {
-        "id": "2612.02442",
-        "rank": 1,
-        "kind": "new"
-      },
-      {
-        "id": "2412.20138",
-        "rank": 2,
-        "kind": "continuing"
-      },
-      {
-        "id": "2610.14224",
-        "rank": 3,
-        "kind": "continuing"
-      },
-      {
-        "id": "2609.18063",
-        "rank": 4,
-        "kind": "continuing"
-      },
-      {
-        "id": "2612.02332",
-        "rank": 5,
-        "kind": "new"
-      },
-      {
-        "id": "2309.06180",
-        "rank": 6,
-        "kind": "continuing"
-      },
-      {
-        "id": "2612.04209",
-        "rank": 7,
-        "kind": "new"
-      },
-      {
-        "id": "2604.05018",
-        "rank": 8,
-        "kind": "continuing"
-      },
-      {
-        "id": "2407.16741",
-        "rank": 9,
-        "kind": "continuing"
-      },
-      {
-        "id": "2612.02018",
-        "rank": 10,
-        "kind": "new"
-      },
-      {
-        "id": "2612.02557",
-        "rank": 11,
-        "kind": "new"
-      },
-      {
-        "id": "2510.12323",
-        "rank": 12,
-        "kind": "continuing"
-      },
-      {
-        "id": "2504.19413",
-        "rank": 13,
-        "kind": "continuing"
-      },
-      {
-        "id": "2605.03042",
-        "rank": 14,
-        "kind": "continuing"
-      },
-      {
-        "id": "2612.03411",
-        "rank": 15,
-        "kind": "new"
-      },
-      {
-        "id": "2611.36099",
-        "rank": 16,
-        "kind": "continuing"
-      },
-      {
-        "id": "2606.23050",
-        "rank": 17,
-        "kind": "continuing"
-      },
-      {
-        "id": "2503.11576",
-        "rank": 18,
-        "kind": "continuing"
-      },
-      {
-        "id": "2610.08699",
-        "rank": 19,
-        "kind": "returning"
-      },
-      {
-        "id": "2612.03907",
-        "rank": 20,
-        "kind": "new"
-      },
-      {
-        "id": "2407.17789",
-        "rank": 21,
-        "kind": "continuing"
-      },
-      {
-        "id": "2508.16279",
-        "rank": 22,
-        "kind": "continuing"
-      },
-      {
-        "id": "2612.02428",
-        "rank": 23,
-        "kind": "new"
-      },
-      {
-        "id": "1910.03771",
-        "rank": 24,
-        "kind": "continuing"
-      },
-      {
-        "id": "2605.23904",
-        "rank": 25,
-        "kind": "continuing"
-      },
-      {
-        "id": "2509.22186",
-        "rank": 26,
-        "kind": "continuing"
-      },
-      {
-        "id": "2612.05654",
-        "rank": 27,
-        "kind": "new"
-      },
-      {
-        "id": "2612.00985",
-        "rank": 28,
-        "kind": "new"
-      },
-      {
-        "id": "2611.38151",
-        "rank": 29,
-        "kind": "continuing"
-      },
-      {
-        "id": "2604.14141",
-        "rank": 30,
-        "kind": "continuing"
-      },
-      {
-        "id": "2610.22471",
-        "rank": 31,
-        "kind": "continuing"
-      },
-      {
-        "id": "2604.18394",
-        "rank": 32,
-        "kind": "continuing"
-      },
-      {
-        "id": "2610.22732",
-        "rank": 33,
-        "kind": "continuing"
-      },
-      {
-        "id": "2506.13771",
-        "rank": 34,
-        "kind": "continuing"
-      },
-      {
-        "id": "2006.15704",
-        "rank": 35,
-        "kind": "continuing"
-      },
-      {
-        "id": "2612.05086",
-        "rank": 36,
-        "kind": "new"
-      },
-      {
-        "id": "2611.38800",
-        "rank": 37,
-        "kind": "continuing"
-      },
-      {
-        "id": "2310.10688",
-        "rank": 38,
-        "kind": "continuing"
-      },
-      {
-        "id": "2502.11880",
-        "rank": 39,
-        "kind": "continuing"
-      },
-      {
-        "id": "2612.06207",
-        "rank": 40,
-        "kind": "new"
-      },
-      {
-        "id": "2508.02739",
-        "rank": 41,
-        "kind": "continuing"
-      },
-      {
-        "id": "2611.21339",
-        "rank": 42,
-        "kind": "continuing"
-      },
-      {
-        "id": "2410.17799",
-        "rank": 43,
-        "kind": "continuing"
-      },
-      {
-        "id": "2611.37432",
-        "rank": 44,
-        "kind": "continuing"
-      },
-      {
-        "id": "2601.15621",
-        "rank": 45,
-        "kind": "returning"
-      },
-      {
-        "id": "2606.03748",
-        "rank": 46,
-        "kind": "continuing"
-      },
-      {
-        "id": "2612.03329",
-        "rank": 47,
-        "kind": "new"
-      },
-      {
-        "id": "2512.14692",
-        "rank": 48,
-        "kind": "continuing"
-      },
-      {
-        "id": "2501.13956",
-        "rank": 49,
-        "kind": "returning"
-      },
-      {
-        "id": "2601.18491",
-        "rank": 50,
-        "kind": "older"
-      }
-    ]
-  },
-  {
-    "date": "2026-12-06",
-    "total": 50,
-    "entries": [
-      {
-        "id": "2612.02442",
-        "rank": 1,
-        "kind": "new"
-      },
-      {
-        "id": "2412.20138",
-        "rank": 2,
-        "kind": "continuing"
-      },
-      {
-        "id": "2610.14224",
-        "rank": 3,
-        "kind": "continuing"
-      },
-      {
-        "id": "2609.18063",
-        "rank": 4,
-        "kind": "continuing"
-      },
-      {
-        "id": "2612.04209",
-        "rank": 5,
-        "kind": "new"
-      },
-      {
-        "id": "2309.06180",
-        "rank": 6,
-        "kind": "continuing"
-      },
-      {
-        "id": "2604.05018",
-        "rank": 7,
-        "kind": "continuing"
-      },
-      {
-        "id": "2612.02557",
-        "rank": 8,
-        "kind": "new"
-      },
-      {
-        "id": "2612.02018",
-        "rank": 9,
-        "kind": "new"
-      },
-      {
-        "id": "2612.02332",
-        "rank": 10,
-        "kind": "new"
-      },
-      {
-        "id": "2611.36099",
-        "rank": 11,
-        "kind": "continuing"
-      },
-      {
-        "id": "2407.16741",
-        "rank": 12,
-        "kind": "continuing"
-      },
-      {
-        "id": "2612.03907",
-        "rank": 13,
-        "kind": "new"
-      },
-      {
-        "id": "2504.19413",
-        "rank": 14,
-        "kind": "continuing"
-      },
-      {
-        "id": "2612.02428",
-        "rank": 15,
-        "kind": "new"
-      },
-      {
-        "id": "2605.03042",
-        "rank": 16,
-        "kind": "continuing"
-      },
-      {
-        "id": "2510.12323",
-        "rank": 17,
-        "kind": "continuing"
-      },
-      {
-        "id": "2612.03411",
-        "rank": 18,
-        "kind": "new"
-      },
-      {
-        "id": "2407.17789",
-        "rank": 19,
-        "kind": "continuing"
-      },
-      {
-        "id": "2508.16279",
-        "rank": 20,
-        "kind": "continuing"
-      },
-      {
-        "id": "2612.05654",
-        "rank": 21,
-        "kind": "new"
-      },
-      {
-        "id": "2611.38151",
+        "id": "…6493 tokens truncated…: "2611.38151",
         "rank": 22,
         "kind": "continuing"
       },
